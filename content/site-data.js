@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "game-mario-mix-kunio",
-      "title": "混合马里奥 · 热血格斗传说",
-      "summary": "国夫一行闯进蘑菇王国，挑战双虎道场、热血足球、街篮和大运动会。",
-      "updatedAt": "2026-11-21",
-      "href": "/games/mario-mix-kunio/",
-      "entryLabel": "混合马里奥 · 热血格斗传说",
+      "sourceId": "game-mario-mix-changban",
+      "title": "【混合马里奥】吞食天地2：长坂之战",
+      "summary": "关羽鸣锣上马，黄忠开弓。带五位武将闯过蘑菇王国，从水管进入长坂坡与长坂桥。",
+      "updatedAt": "2026-11-29",
+      "href": "/games/mario-mix-changban/",
+      "entryLabel": "【混合马里奥】吞食天地2：长坂之战",
       "items": []
     },
     "copy": {
@@ -61,6 +61,13 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
+        "title": "【混合马里奥】吞食天地2：长坂之战",
+        "href": "/games/mario-mix-changban/",
+        "date": "2026-11-29",
+        "cover": "/games/mario-mix-changban/cover.webp",
+        "linkLabel": "查看作品"
+      },
+      {
         "title": "【杂交游戏】黑神话 · 只狼 （搞笑版）",
         "href": "/games/black-myth-sekiro/",
         "date": "2026-11-28",
@@ -72,16 +79,54 @@ globalThis.SITE_DATA = {
         "href": "/notes/lab/docs/little-nightmares-dont-let-go/",
         "date": "2026-11-27",
         "cover": "/assets/lab/little-nightmares-dont-let-go-cover.webp"
-      },
-      {
-        "title": "【米塔/Miside混剪】mita mita oo ee oo",
-        "href": "/notes/lab/docs/miside-mita-oo-ee-oo/",
-        "date": "2026-11-26",
-        "cover": "/assets/lab/miside-mita-oo-ee-oo-cover.webp"
       }
     ]
   },
   "items": [
+    {
+      "id": "game-mario-mix-changban",
+      "slug": "mario-mix-changban",
+      "primaryType": "game",
+      "relatedIds": [],
+      "title": "【混合马里奥】吞食天地2：长坂之战",
+      "summary": "关羽鸣锣上马，黄忠开弓。带五位武将闯过蘑菇王国，从水管进入长坂坡与长坂桥。",
+      "lifecycleStatus": "active",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "displayOrder": 131,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "吞食天地Ⅱ",
+        "五将出阵",
+        "长坂之战"
+      ],
+      "cover": "games/mario-mix-changban/cover.webp",
+      "evidenceIds": [],
+      "detailUrl": "/games/mario-mix-changban/",
+      "localUrl": "/games/mario-mix-classic-adventure/changban.html?v=bfbcb1c34a0d63d5",
+      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-changban-20261129/MarioMix-Changban.html",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1xP11zTE4y/",
+      "searchTags": [
+        "吞食天地2",
+        "长坂坡",
+        "长坂桥",
+        "关羽",
+        "张飞",
+        "赵云",
+        "黄忠",
+        "魏延",
+        "Warriors of Fate",
+        "Changban"
+      ],
+      "publishedTime": "19:00"
+    },
     {
       "id": "project-ai-character-atlas",
       "slug": "ai-character-atlas",
