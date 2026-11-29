@@ -64,7 +64,7 @@ globalThis.SITE_DATA = {
         "title": "【混合马里奥】吞食天地2：长坂之战",
         "href": "/games/mario-mix-changban/",
         "date": "2026-11-29",
-        "cover": "/games/mario-mix-changban/cover.webp",
+        "cover": "/games/mario-mix-changban/cover.webp?v=0b70897115fc06b3",
         "linkLabel": "查看作品"
       },
       {
@@ -104,7 +104,7 @@ globalThis.SITE_DATA = {
         "五将出阵",
         "长坂之战"
       ],
-      "cover": "games/mario-mix-changban/cover.webp",
+      "cover": "games/mario-mix-changban/cover.webp?v=0b70897115fc06b3",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-changban/",
       "localUrl": "/games/mario-mix-classic-adventure/changban.html?v=bfbcb1c34a0d63d5",
