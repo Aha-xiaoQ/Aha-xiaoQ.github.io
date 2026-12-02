@@ -214,6 +214,20 @@ globalThis.SITE_PRESENTATION = {
       "rendering": "auto",
       "tone": "dark",
       "categoryLabel": "角色图鉴"
+    },
+    "game-mario-world-hop-cut-man": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-cut-man.jpg",
+      "alt": "马里奥站在首领房的台阶上，剪刀人在下方等着他。",
+      "fit": "contain"
+    },
+    "game-mario-world-hop-contra": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-contra.jpg",
+      "alt": "马里奥跃过丛林里的士兵，河岸下方露出武器箱。",
+      "fit": "contain"
     }
   }
 };

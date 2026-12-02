@@ -38,6 +38,10 @@ to content additions, generated pages, layout repairs and publishing work.
   of visitor pages and downloads. Preserve useful usage instructions, provenance
   and third-party notices. Changes to these repository rules are part of source
   review, not visible visitor UI.
+- Use current play, download, feedback and credit information in both languages.
+  Check the search index, guide payloads, old URLs and downloadable readmes as
+  well as the rendered pages. Expand related links on desktop and mobile and
+  verify that each list fits inside its card above the next section.
 - For every website video and asset upload, review the actual visitor-facing
   page, translations, titles, covers, captions, download labels and filenames.
   Keep internal revision codes, production-stage notes, test results and local
@@ -55,11 +59,22 @@ to content additions, generated pages, layout repairs and publishing work.
   release once in the combined updates feed. All cards share the responsive
   grid and its equal-height rows. Verify both language settings at narrow and
   wide widths. The overview links to the original video.
-  A development entry, source, download or playable build needs a separately
-  requested public project. Put updates to existing development projects under
+  Keep recordings designated video-only in that format. Publishing a new
+  development project or its source needs a separate request. Put updates to existing development projects under
   their owner and lab works under the lab. Verify both the owner's updates and the combined
   recent-updates page list each title once and link to its own work. Check the
   home latest/featured links, search and both prerendered and hydrated routes.
+
+For a game video, check the game project's playable deliveries as well as the
+Bilibili post. For an episode with an approved web game, wire Play and Download
+HTML on both the shelf and the detail page, then enter its own level and open the
+saved download offline. Keep the video-only choice for works delivered that way.
+Reverse Mario Mix follows Mario Mix's two-edition practice. The website and HTML
+download use the ordinary Mario edition, titled 反向混合马里奥. The separate Bilibili
+Toy package is titled 红帽子大战街机厅. Preserve the models from each source package.
+Bind each episode to the archived build that matches the footage. For the first
+two Reverse Mario Mix videos, both the live game and offline download must list
+exactly the Contra and Cut Man cabinets, in that order.
 
 When installed, use `q-html-interface-design` for targeted rendered checks and
 `q-code-lifecycle` website release checks. Video-related updates also use

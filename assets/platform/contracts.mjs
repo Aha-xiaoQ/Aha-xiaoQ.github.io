@@ -21,7 +21,7 @@ export function validateExperimentResources(record) {
   if (record.resources === undefined) return record;
   if (record.kind !== 'video' || !Array.isArray(record.resources) || record.resources.length < 1 || record.resources.length > 3) throw Error('Invalid experiment resources');
   const roles = new Set(), paths = new Set();
-  const suffixes = {html:'.html',video:'.mp4',source:'.zip'};
+  const suffixes = {html:'.html',video:'.mp4'};
   for (const resource of record.resources) {
     if (!resource || !Object.hasOwn(suffixes,resource.role) || roles.has(resource.role)) throw Error('Duplicate or invalid release role');
     assertText(resource.label,'release label',48);

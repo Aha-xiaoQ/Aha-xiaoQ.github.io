@@ -13,7 +13,7 @@ export function labSpotlight(){
  return `<section class="section q-lab-spotlight">${head('LAB / 001','一句提示词，可以做出什么？','打开作品，看看实际效果。')}<a class="entry q-lab-strip" href="/notes/lab/docs/${esc(e.id)}/"><div class="q-lab-mark" aria-hidden="true">${esc(e.medium||'HTML')}<span>01</span></div><div><span class="j-meta">实验室 · 交互动画</span><h3>${esc(e.title)}</h3><p>${esc(e.spotlight||e.subtitle)}</p></div><span class="q-lab-go">查看实验 <span aria-hidden="true">↗</span></span></a></section>`;
 }
 export function websiteOverview(p){
- return `<section class="section q-site-overview">${head('WEBSITE','先找到你需要的资料')}<p class="j-lead">${esc(p.intro)}</p><div class="actions">${a('浏览网站','/','button')}${a('查看源代码','https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io','button button--quiet','target="_blank" rel="noopener noreferrer"')}</div></section><section class="section">${head('GUIDES','按目标开始')}<div class="j-shortcuts">${(p.startDocuments||['start','content','publishing']).map(id=>p.docs.find(d=>d.id===id&&!d.archived)).filter(Boolean).map(d=>docCard(p,d)).join('')}</div><div class="j-section-footer">${a('浏览全部网站资料',url(p)+'docs/')}</div></section><section class="section">${head('FEEDBACK','一起改进网站')}<p>${esc(p.participation.summary)}</p>${a('反馈问题',p.participation.issueUrl,'button button--quiet','target="_blank" rel="noopener noreferrer"')}</section>`;
+ return `<section class="section q-site-overview">${head('WEBSITE','先找到你需要的资料')}<p class="j-lead">${esc(p.intro)}</p><div class="actions">${a('浏览网站','/','button')}</div></section><section class="section">${head('GUIDES','按目标开始')}<div class="j-shortcuts">${(p.startDocuments||['start','content','publishing']).map(id=>p.docs.find(d=>d.id===id&&!d.archived)).filter(Boolean).map(d=>docCard(p,d)).join('')}</div><div class="j-section-footer">${a('浏览全部网站资料',url(p)+'docs/')}</div></section><section class="section">${head('FEEDBACK','一起改进网站')}<p>${esc(p.participation.summary)}</p>${a('反馈问题',p.participation.issueUrl,'button button--quiet')}</section>`;
 }
 function docCard(p,d){
  const video=d.kind==='lab-video';
@@ -31,7 +31,7 @@ export function documentDirectory(p){
  const rest=docs.filter(d=>!used.has(d.id));if(rest.length)blocks.push(`<section class="section q-doc-group">${head('REFERENCE','项目说明与参考')}<div class="j-shortcuts">${rest.map(d=>docCard(p,d)).join('')}</div></section>`);
  const standalone=p.docs.filter(d=>d.readingDocument&&!d.versioned&&!docs.some(parent=>parent.id===d.parentDoc));
  if(standalone.length)blocks.push(`<section class="section">${head('READING','参考资料')}<ul class="q-doc-index">${standalone.map(d=>`<li>${a(d.title,url(p,d.id))}</li>`).join('')}</ul></section>`);
- if(history.length)blocks.push(`<section class="section"><details class="j-legacy-details" data-history-docs><summary>历史版本与过程资料 · ${history.length}</summary><p>保留旧版本和原链接。当前开发请从上方指南开始。</p><ul>${history.map(d=>`<li>${a(d.title,url(p,d.id))}</li>`).join('')}</ul></details></section>`);
+ if(history.length)blocks.push(`<section class="section"><details class="j-legacy-details" data-history-docs><summary>各期素材说明 · ${history.length}</summary><ul>${history.map(d=>`<li>${a(d.title,url(p,d.id))}</li>`).join('')}</ul></details></section>`);
  return `<div class="q-doc-directory" data-current-docs>${blocks.join('')}</div>`;
 }
 const videoAction=e=>!experimentVideoURL(e.video)?'<span class="button q-video-pending" aria-disabled="true">观看视频 · 待发布</span>':a('观看视频',experimentVideoURL(e.video),'button','target="_blank" rel="noopener noreferrer" aria-label="'+esc('观看 '+e.title+' 视频（在新标签页打开）')+'"');
@@ -41,7 +41,7 @@ function releaseAction(resource) {
 }
 function releaseSection(e) {
  if(!e.resources?.length)return '';
- return `<section class="section" data-lab-release="${esc(e.id)}">${head('FILES','作品文件与制作资料')}<p>打开或下载以下作品文件。</p><div class="actions">${e.resources.map(releaseAction).join('')}</div><p class="j-small">${e.video.status==='pending'?'完整视频将在哔哩哔哩发布，链接待补充。':'完整视频可通过上方哔哩哔哩入口观看。'}</p></section>`;
+ return `<section class="section" data-lab-release="${esc(e.id)}">${head('FILES','作品文件')}<p>打开或下载以下作品文件。</p><div class="actions">${e.resources.map(releaseAction).join('')}</div><p class="j-small">${e.video.status==='pending'?'完整视频将在哔哩哔哩发布，链接待补充。':'完整视频可通过上方哔哩哔哩入口观看。'}</p></section>`;
 }
 function experimentCover(e){
  return `<a class="q-lab-cover" href="/notes/lab/docs/${esc(e.id)}/"><img src="${esc(e.cover.src)}" alt="${esc(e.cover.alt)}" width="1920" height="1080" loading="lazy"></a>`;

@@ -25,24 +25,6 @@
       "evidence": ""
     },
     {
-      "id": "M02-WINDOWS",
-      "title": "Windows 原生开发与悬空 junction 验收",
-      "summary": "在 Windows 上完成启动、构建、源码打包和链接防护测试，并记录系统及 Node.js 版本。",
-      "area": "平台验收",
-      "status": "ready",
-      "priority": "P0",
-      "acceptance": [
-        "记录 Windows/Node 版本与候选 SHA",
-        "安全用例不可跳过",
-        "CLI/构建/源码打包完整通过"
-      ],
-      "dependsOn": [],
-      "owner": "",
-      "issueUrl": "",
-      "audience": "public",
-      "evidence": ""
-    },
-    {
       "id": "M02-ASSETS",
       "title": "核实一组资源的许可依据",
       "summary": "为一组图像或音频核实来源、权利方和许可依据，未知项继续标为待确认。",
@@ -73,68 +55,6 @@
         "不改默认键位与全局监听"
       ],
       "dependsOn": [],
-      "owner": "",
-      "issueUrl": "",
-      "audience": "public",
-      "evidence": ""
-    },
-    {
-      "id": "M02-PR",
-      "title": "第一位外部贡献者完成小 PR",
-      "summary": "新贡献者完成一项小改动，提交测试和 PR；记录上手过程中的阻碍。",
-      "area": "协作验证",
-      "status": "ready",
-      "priority": "P1",
-      "acceptance": [
-        "提供真实 PR 链接、测试与审阅记录",
-        "提供实际提交、测试与审阅记录",
-        "分别记录代码合并与发布状态"
-      ],
-      "dependsOn": [],
-      "owner": "",
-      "issueUrl": "",
-      "audience": "public",
-      "evidence": ""
-    },
-    {
-      "id": "M03-OUTSIDER",
-      "title": "非作者从空白副本完成关卡内容PR",
-      "summary": "新贡献者按教程创建关卡草稿，记录步骤、遇到的问题与 PR。",
-      "area": "协作验证",
-      "status": "ready",
-      "priority": "P1",
-      "acceptance": [
-        "只依文档完成新ID和房间",
-        "列出阻碍、真实PR和审阅",
-        "由参与者填写上手记录与验收结果"
-      ],
-      "dependsOn": [
-        "M03-CONTRACT"
-      ],
-      "owner": "",
-      "issueUrl": "",
-      "audience": "public",
-      "evidence": ""
-    },
-    {
-      "id": "M04-PUBLISH",
-      "title": "当前开发源码的实机验收与发布",
-      "summary": "核对 Windows、浏览器加载、设备操作、通关、音频和素材许可，完成后记录提交与发布结果。",
-      "area": "发布验收",
-      "status": "blocked",
-      "priority": "P0",
-      "acceptance": [
-        "Windows与真实HTTP/资源加载记录",
-        "实体设备、自然通关和音频验收",
-        "源码下载与构建SHA对应，手动审查权利和审批",
-        "记录实际提交、人工审批和上线结果"
-      ],
-      "dependsOn": [
-        "M04-LOOT",
-        "M04-LIFECYCLE",
-        "M02-WINDOWS",
-        "M02-DEVICE"
-      ],
       "owner": "",
       "issueUrl": "",
       "audience": "public",

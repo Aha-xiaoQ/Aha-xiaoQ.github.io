@@ -34,6 +34,6 @@ export function filesForPack(pack){
  for(const s of pack.stages)files['stages/'+s.id+'/stage.json']=JSON.stringify(s,null,2);
  for(const a of pack.audio)files['audio/'+a.id+'/audio.json']=JSON.stringify(a,null,2);
  // Existing lab-runner is already included in the host; never overwrite it.
- files['README.txt']='地图工坊开发数据包\n\nmaps、stages、audio、characters 目录对应第三期开发源码 content/extensions/。\n请在开发源码副本中合并目录；同名文件请先备份，勿直接覆盖线上试玩。\n包附带 workshop-mario 基础角色配置（跳跃与踩敌）；贴图与原版音频请使用离线试玩导出。运行源码的构建与检查后，在开发关卡试验场勾选显示草稿，选择 '+pack.stages[0].id+'。\n不同工程有独立标识，同一工程重复导出代表修订；不支持的机制仍需开发。\n工程备份请另存 qmap.json，开发包不包含参考数据或编辑器图层。\n';
+ files['README.txt']='地图工坊开发数据包\n\nmaps、stages、audio、characters 目录分别保存地图、关卡、音频和角色配置。\n包附带 workshop-mario 基础角色配置（跳跃与踩敌）；贴图与原版音频请使用离线试玩导出。在支持这些数据的运行器中选择关卡 '+pack.stages[0].id+'。\n不同工程有独立标识，同一工程重复导出代表修订；不支持的机制仍需开发。\n工程备份请另存 qmap.json，开发包不包含参考数据或编辑器图层。\n';
  return files;
 }

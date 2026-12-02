@@ -16,6 +16,6 @@
 
 欢迎分享体验和作品。遇到问题时，请提供页面地址、设备、浏览器与复现步骤，方便定位。
 
-[留言墙](https://aha-xiaoq.github.io/guestbook/) · [提交问题](https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/issues)
+[留言墙](https://aha-xiaoq.github.io/guestbook/) · [提交问题](https://aha-xiaoq.github.io/guestbook/)
 
 作品中的第三方素材与通用组件保留各自的版权、许可和署名，具体见作品说明与 [版权说明](RIGHTS.md)。

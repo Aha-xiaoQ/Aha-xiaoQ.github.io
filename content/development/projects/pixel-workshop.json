@@ -10,7 +10,7 @@
   "intro": "浏览网站作品、阅读使用说明，查找素材来源与更新记录。欢迎反馈体验问题和内容建议。",
   "highlights": [
     "访客入口与开发资料分开组织，先找到内容，再深入实现。",
-    "各项目共用导航与视觉规范，保留独立的内容、源码与更新记录。",
+    "各项目共用导航与视觉规范，保留独立的内容与更新记录。",
     "实验室记录提示词、模型信息与可直接运行的作品。"
   ],
   "links": [
@@ -30,8 +30,7 @@
   "participation": {
     "mode": "open",
     "summary": "欢迎反馈链接、阅读和移动端体验问题，也欢迎提出作品或内容建议。",
-    "issueUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/issues/new",
-    "repository": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io"
+    "issueUrl": "/guestbook/"
   },
   "state": {
     "adapter": "project-v1",
@@ -45,41 +44,9 @@
       "status": "released",
       "summary": "便签墙迁至新服务，留言审核后公开；新增页面浏览与标签页会话估算。整理作品说明和更新记录，补齐便签墙英文提示。",
       "public": true
-    },
-    {
-      "id": "bilingual-docs-20261002",
-      "date": "2026-10-02",
-      "title": "补齐双语贡献与开源说明",
-      "summary": "贡献指南、本地启动和原创开源文档补齐英文，修正语言入口与过时的本地交付说明。许可范围与历史验收边界保留。",
-      "kind": "docs",
-      "href": "/notes/pixel-workshop/docs/contributing/",
-      "status": "released",
-      "public": true
     }
   ],
   "docs": [
-    {
-      "id": "source-distributions",
-      "title": "源码开放范围",
-      "summary": "源码包暂停提供，试玩与 HTML 下载保留。",
-      "category": "reference",
-      "archived": false,
-      "sections": [
-        {
-          "title": "源码暂不提供下载",
-          "paragraphs": [
-            "网站已撤下源码包及其下载入口，在线试玩与 HTML 游戏下载保留。代码和素材的来源与许可正在逐项核实，后续是否重新开放将以明确的文件范围和许可说明为准。",
-            "保留试玩或下载不代表其全部内容可作为原创开源代码复用；第三方内容仍受各自权利与许可约束。"
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "label": "许可与权利说明",
-          "href": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/blob/main/RIGHTS.md"
-        }
-      ]
-    },
     {
       "id": "start",
       "title": "浏览与反馈",
@@ -109,7 +76,7 @@
         },
         {
           "label": "问题反馈",
-          "href": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/issues/new"
+          "href": "/guestbook/"
         }
       ]
     },
@@ -136,38 +103,12 @@
     {
       "id": "architecture",
       "title": "网站结构",
-      "summary": "了解页面、内容与脚本的职责，按模块查找源码。",
+      "summary": "从游戏、工具、项目与实验室找到作品，也可查看字体署名。",
       "sections": [
         {
-          "title": "页面与共享界面",
+          "title": "按栏目浏览",
           "paragraphs": [
-            "index.html、projects/、games/、tools/、about/ 和 notes/ 提供可直接访问的页面。assets/ 维护共享样式、交互与站内导航。原有页面地址保留。"
-          ]
-        },
-        {
-          "title": "内容来源",
-          "paragraphs": [
-            "content/ 保存作品、项目与状态数据；config/ 保存资料登记和发布配置。notes/ 与搜索索引主要由脚本生成，不作为文案的首选编辑位置。"
-          ]
-        },
-        {
-          "title": "开发页加载",
-          "paragraphs": [
-            "目录与摘要在构建时合并；文章正文在打开文章时读取。导航意图预加载尊重节省流量设置，动画不会随目录页面自动启动。"
-          ]
-        },
-        {
-          "title": "项目工程",
-          "paragraphs": [
-            "packages/ 保存游戏和工具的独立工程；games/ 保存对应介绍与试玩入口。各工程的素材、依赖和运行方式以自身说明为准。"
-          ]
-        },
-        {
-          "title": "框架、内容与发布",
-          "paragraphs": [
-            "运行、构建、校验和打包的入口由 config/site-platform.json 统一登记。旧命令继续有效；模块职责和生成文件归属见源码中的 docs/platform/。",
-            "语言与字体由共享模块处理；新增内容先登记译文，再生成页面并检查缺字与回退。",
-            "站内导航由一个路由模块负责，搜索与资料模块只管理自身内容和资源。异步结果只更新当前页面；离开页面后，旧事件和回调不得改写地址、抢走焦点或重新挂载内容。"
+            "游戏栏目提供试玩与操作说明，工具栏目可进入地图工坊。实验室收录视频与交互动画。"
           ]
         }
       ],
@@ -235,7 +176,7 @@
         {
           "title": "先写用途",
           "paragraphs": [
-            "标题说明页面内容；简介说明可做的事。按钮使用“打开作品”“阅读指南”“下载源码”等明确动作，避免交付口吻和空泛评价。"
+            "标题写清作品名称，简介说明玩法或用途。按钮标明可进行的操作，如试玩、下载或观看视频。"
           ]
         },
         {
@@ -292,7 +233,7 @@
       "sources": [
         {
           "label": "安全反馈",
-          "href": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/blob/main/SECURITY.md"
+          "href": "/SECURITY.md"
         },
         {
           "label": "AI角色素材使用说明",
@@ -330,7 +271,7 @@
   "documentationGroups": [
     {
       "label": "01 / START",
-      "title": "入门与结构",
+      "title": "浏览与说明",
       "documents": [
         "start",
         "architecture",
@@ -339,7 +280,7 @@
     },
     {
       "label": "02 / EDIT",
-      "title": "内容与扩展",
+      "title": "内容与建议",
       "documents": [
         "content",
         "add-project",
@@ -348,7 +289,7 @@
     },
     {
       "label": "03 / PUBLISH",
-      "title": "构建与发布",
+      "title": "作品与更新",
       "documents": [
         "publishing"
       ]

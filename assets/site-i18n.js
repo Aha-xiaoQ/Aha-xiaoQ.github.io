@@ -47,7 +47,7 @@
     if ((m = value.match(/^(\d+) (?:项记录|个项目) · 第 (\d+) \/ (\d+) 页$/))) return `${m[1]} entries · Page ${m[2]} / ${m[3]}`;
     if ((m = value.match(/^显示全部 (\d+) 款游戏$/))) return `Showing all ${m[1]} games`;
     if ((m = value.match(/^(.+) · (\d+) 款$/))) return `${next(m[1])} · ${m[2]} games`;
-    if ((m = value.match(/^(相关参考|历史版本与过程资料) · (\d+)$/))) return `${next(m[1])} · ${m[2]}`;
+    if ((m = value.match(/^(相关参考|各期素材说明) · (\d+)$/))) return `${next(m[1])} · ${m[2]}`;
     if ((m = value.match(/^查看项目[：:]\s*(.+)$/))) return `View project: ${next(m[1])}`;
     // Only localize complete action labels, not the first word of an untranslated article.
     if ((m = value.match(/^(查看|打开) (.+)$/))) {
@@ -57,7 +57,7 @@
     }
     if ((m = value.match(/^共享记录更新于 (\d{4}-\d{2}-\d{2}) · 非 GitHub 实时看板$/))) return `Shared records updated ${m[1]} · Not a live GitHub board`;
     if ((m = value.match(/^世界 (\d{1,2})$/))) return `World ${m[1]}`;
-    if ((m = value.match(/^开发源码 ([0-9]+(?:\.[0-9]+)+)$/))) return `Development source ${m[1]}`;
+
     if ((m = value.match(/^观看 (.+) 视频$/))) {
       const subject = next(m[1]);
       if (!/[\u3400-\u9fff]/u.test(subject)) return `Watch ${subject} video`;
@@ -66,7 +66,7 @@
       const subject = next(m[1]);
       if (!/[\u3400-\u9fff]/u.test(subject)) return `${subject}: video coming soon`;
     }
-    if ((m = value.match(/^下载源码（(.+)）$/))) return `Download source (${m[1]})`;
+
     if ((m = value.match(/^开发版 ([0-9.]+) · (.+)$/))) return `Development ${m[1]} · ${next(m[2])}`;
     if ((m = value.match(/^记录日期：\s*(\d{4}-\d{2}-\d{2})$/))) return `Updated: ${m[1]}`;
     if ((m = value.match(/^收录日期：(.+) · 原始文件：(\d+) 字节$/))) return `Recorded: ${m[1]} · Original file: ${m[2]} bytes`;
@@ -277,8 +277,8 @@
     const descriptions = {
       home:'做项目，也做工具，偶尔做点游戏。', projects:'从想法到作品，记录每一次动手实践。',
       games:'从经典关卡到跨界角色，选择一款开始冒险。', tools:'实用小工具与可亲手操作的实验。',
-      notes:'项目进展、开发源码、地图模板与参与方式。', dev:'项目进展与开发资料，了解当前计划和参与方式。',
-      about:'在下_小Q。做项目，也做工具，偶尔做点游戏。', journal:'项目进展、开发源码、地图模板与参与方式。',
+      notes:'项目近况、地图模板与玩法指南。', dev:'项目进展与开发资料，了解当前计划和参与方式。',
+      about:'在下_小Q。做项目，也做工具，偶尔做点游戏。', journal:'项目近况、地图模板与玩法指南。',
       visitorHelp:'试玩作品、查看操作说明与反馈问题。', search:'查找游戏、工具、项目与开发资料。',
       notFound:'此地址没有对应的公开页面，可返回首页、查找作品或查看开发资料。',
     };

@@ -25,25 +25,25 @@ export const DOCUMENTS=[
     "title": "后续路线",
     "parent": "terra-stages",
     "historical": false,
-    "markdown": "# 后续路线\n\n更新于 2026-09-20。地图工坊实现已合入主分支；测试版不等同于原版保真认证。\n\n## 已有\n\n32 关参考底图、63 个区域与循环分段视图；地图绘制、工程保存、组件尺寸调整和管道连接；马里奥试玩、键盘/触屏/手柄输入；单关和连续版离线导出，初始生命设置及开发者复活。\n\n试玩已接入奖励、敌人、弹簧、平衡与升降平台、游泳、管道、藤蔓、旗杆和城堡结算。地图模板的 M06 通用运行器与工坊试玩是不同路径。\n\n## 待继续核验\n\n1. 全部关卡自然通关、隐藏路线往返与原作地形对照；循环城堡仍有有限地图回退实现，尚非连续场景复现。\n2. 移动端横屏、实体手柄、音频与离线导出的设备复验。\n3. 复用前三期真实角色的动作、攻击和奖励；魂斗罗 1-2 原型仅保留本地，暂不发布。\n4. 外部贡献者从模板到完整交付的实际演练。\n\n奥日 1-4 与正式角色关卡独立开发，不因地图工坊功能增加而标为完成。\n"
+    "markdown": "# 后续路线\n\n更新于 2026-09-20。\n\n## 已有\n\n32 关参考底图、63 个区域与循环分段视图；地图绘制、工程保存、组件尺寸调整和管道连接；马里奥试玩、键盘/触屏/手柄输入；单关和连续版离线导出，初始生命设置及开发者复活。\n\n试玩已接入奖励、敌人、弹簧、平衡与升降平台、游泳、管道、藤蔓、旗杆和城堡结算。地图模板的 M06 通用运行器与工坊试玩是不同路径。\n\n## 待继续核验\n\n1. 全部关卡自然通关、隐藏路线往返与原作地形对照；循环城堡仍有有限地图回退实现，尚非连续场景复现。\n2. 移动端横屏、实体手柄、音频与离线导出的设备复验。\n3. 复用前三期真实角色的动作、攻击和奖励；魂斗罗 1-2 原型仅保留本地，暂不发布。\n\n奥日 1-4 与正式角色关卡独立开发，不因地图工坊功能增加而标为完成。\n"
   },
   {
     "source": "packages/mario-mix-terra/upstream/NOTICE.txt",
     "projectId": "mario-mix",
     "id": "terra-upstream-notice",
-    "title": "NOTICE.txt",
+    "title": "第三期 · 素材与使用说明",
     "parent": "reference",
     "historical": true,
-    "markdown": "混合马里奥 1-3 · 使用说明与版权声明\n\n本作品为非官方同人作品，免费体验，仅供娱乐。\n角色、图像、音乐、音效、名称及其他第三方素材的权利归各自权利人所有。\n程序代码中引用或改编的上游部分继续适用其原有许可证；请保留源码中的版权与许可信息。\n本站网站代码的 MIT 许可不覆盖整个游戏、第三方素材或本下载包；未明确许可的部分不应推定可以复用。\n如需复用，请逐项核对原许可证及权利人的许可。\n如有权利异议，请联系 hfutqdm@163.com，我们会及时核查并移除相关内容或下架试玩。\n作品网站：https://aha-xiaoq.github.io/\n\n使用：解压后用电脑浏览器打开 index.html。\n"
+    "markdown": "# 第三期 · 素材与使用说明\n\n本作为非官方同人游戏，可免费体验。\n\n下载后解压，用浏览器打开 index.html。\n\n角色、图像、音乐和音效归各自权利人所有。引用素材时，请保留原作者署名，并遵守相应的使用条件。\n\n素材使用问题可发邮件至 hfutqdm@163.com。\n"
   },
   {
     "source": "packages/mario-mix/docs/LICENSING.md",
     "projectId": "mario-mix",
     "id": "episode-one-licensing",
-    "title": "许可与素材：未决项仍然是未决项",
+    "title": "第一期 · 素材与使用说明",
     "parent": "reference",
     "historical": true,
-    "markdown": "# 许可与素材：未决项仍然是未决项\n\n本包不扩展根 LICENSE / RIGHTS.md 的授权范围，不把整个游戏改成 MIT，不移植上游图像/音频，也不附带字体。\n新增工程源码与旧片段的用途是用户项目维护；对外采用何种游戏源码许可，仍需维护者确认可授权范围和上游条件。**开放 PR 不等于第三方资源已授权。**\n\n来源片段：`games/mario-mix/bill-controls.js`，Git blob `a4247d3fd62066c875d6f7bf36a4a1bd7e89770d`；同块实际存在于 `classic-mix.js` 的 462–472 行。golden fixture 保留来源；新桥接/纯函数是在这一块基础上的等价拆分，不声称重新发明或取得全部素材权利。\n\ngame:audit 生成第一期资产清单，每条默认 permission=pending、evidence=null；它是盘点，不是许可证。二/三期内嵌资源仍需单独解析审计，不能因为表里没有就说没有风险。不要提交未经核验的新素材。\n\n下一步由维护者确认原创游戏代码/工具/文档分别的许可，再逐项审查上游依赖及图像、音乐、音效的分发依据。在完成前对外使用“协作开发试点”，不要宣传“全部资源自由开源”。\n\n权威参考：GitHub Licensing a repository，https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository\n"
+    "markdown": "# 第一期 · 素材与使用说明\n\n角色、图像、音乐和音效归各自权利人所有。引用素材时，请保留原作者署名，并遵守相应的使用条件。\n\n素材使用问题可发邮件至 hfutqdm@163.com。\n"
   },
   {
     "source": "assets/FONT_LICENSES.md",

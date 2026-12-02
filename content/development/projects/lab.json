@@ -5,15 +5,18 @@
   "category": "experiment",
   "visibility": "public",
   "stage": "交互动画与视频作品",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "summary": "交互动画、音乐影像与主题节目。看作品，也看创作记录。",
-  "intro": "这里收录交互动画、音乐影像与主题节目。原始代码实验提供在线体验与源文件；视频作品提供完整成片的观看入口。",
+  "intro": "在这里观看音乐影像、主题节目，也可以直接体验交互动画。",
   "highlights": [
-    "交互作品可在线体验，保留原始输入和独立文件。",
-    "音乐动画与主题节目在哔哩哔哩观看。",
-    "视频成片与原始代码实验分别展示。"
+    "交互动画可直接在浏览器中播放。",
+    "音乐动画与主题节目在哔哩哔哩观看。"
   ],
   "links": [
+    {
+      "label": "【AI娘MMD】热爱105℃的你",
+      "href": "/notes/lab/docs/ai-girls-105c/"
+    },
     {
       "label": "【小小梦魇混剪】别松手",
       "href": "/notes/lab/docs/little-nightmares-dont-let-go/"
@@ -126,14 +129,23 @@
   "participation": {
     "mode": "open",
     "summary": "欢迎提出新的实验题目，或反馈作品在不同设备上的实际表现。",
-    "issueUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/issues/new",
-    "repository": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io"
+    "issueUrl": "/guestbook/"
   },
   "state": {
     "adapter": "project-v1",
     "path": "content/development/states/lab-public.json"
   },
   "updates": [
+    {
+      "id": "ai-girls-105c",
+      "date": "2026-12-01",
+      "publishedTime": "21:30",
+      "href": "/notes/lab/docs/ai-girls-105c/",
+      "title": "【AI娘MMD】热爱105℃的你",
+      "status": "released",
+      "summary": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",
+      "public": true
+    },
     {
       "id": "little-nightmares-dont-let-go",
       "date": "2026-11-27",
@@ -300,7 +312,7 @@
       "date": "2026-10-01",
       "title": "GPT6程序动画·小小梦魇",
       "status": "released",
-      "summary": "视频已在哔哩哔哩发布，实时 HTML 动画与 R13 制作源码一并收录。小六与诺姆们一起走向门外的港湾。",
+      "summary": "视频和实时 HTML 动画已收录。小六与诺姆们一起走向门外的港湾。",
       "public": true
     },
     {
@@ -308,7 +320,7 @@
       "date": "2026-09-30",
       "title": "音乐 MV：Bad Apple!! 与 world.execute(me);",
       "status": "released",
-      "summary": "新增两部音乐 MV，提供哔哩哔哩成片、交互 HTML 与制作源码。",
+      "summary": "新增两部音乐 MV，可观看成片或打开交互 HTML。",
       "public": true
     },
     {
@@ -329,6 +341,34 @@
     }
   ],
   "docs": [
+    {
+      "id": "ai-girls-105c",
+      "title": "【AI娘MMD】热爱105℃的你",
+      "summary": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1V51qztEva/"
+      },
+      "searchType": "video",
+      "searchTags": [
+        "AI娘",
+        "MMD",
+        "热爱105℃的你",
+        "105°C",
+        "海风站",
+        "大肥鱼",
+        "豆包",
+        "Claude",
+        "阿肆",
+        "Super Idol",
+        "Seabreeze Station",
+        "BV1V51qztEva"
+      ]
+    },
     {
       "id": "little-nightmares-dont-let-go",
       "title": "【小小梦魇混剪】别松手",
@@ -379,6 +419,123 @@
       "action": {
         "label": "观看视频",
         "href": "https://www.bilibili.com/video/BV15RygzHEdo/"
+      }
+    },
+    {
+      "id": "mita-kill-me-baby-ed",
+      "title": "米塔MMD · 爱杀宝贝ED",
+      "summary": "两位米塔跳起《爱杀宝贝》的片尾舞。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1fZytzGEZC/"
+      }
+    },
+    {
+      "id": "six-mono-best-friends",
+      "title": "小六和Mono才是天下第一好~",
+      "summary": "小六和 Mono 在银杏庭院牵手跳舞，背景里藏着《小小梦魇》的道具彩蛋。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1rgyxzqE5c/"
+      }
+    },
+    {
+      "id": "doubao-dafeiyu-best-friends",
+      "title": "【Astra 6.2】AI区天下第一好 | 豆包 x 大肥鱼",
+      "summary": "系红围巾的豆包和蓝裙大肥鱼在银杏庭院跳起双人舞。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1deypzWEZV/"
+      }
+    },
+    {
+      "id": "pelican-6000-gpt-6-2-sol",
+      "title": "鹈鹕骑车六千年 · GPT-6.2 Sol",
+      "summary": "一条路穿过二十道画框。鹈鹕从撒哈拉岩壁骑到代码编辑器。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1tAsS6DEU5/"
+      }
+    },
+    {
+      "id": "pelican-6000-gpt-6-2-astra",
+      "title": "鹈鹕骑车六千年 · GPT-6.2 Astra",
+      "summary": "带前灯和货架的旅行车，把鹈鹕从岩壁一路载到电脑屏幕。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1eXsU6tEMR/"
+      }
+    },
+    {
+      "id": "pelican-6000-gpt-6-astra",
+      "title": "鹈鹕骑车六千年 · GPT-6 Astra",
+      "summary": "沿路的鱼、星星和围观者，一起见证这部虚构的骑行艺术史。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1JHsS6BExY/"
+      }
+    },
+    {
+      "id": "no-ordinary-love-tom-jerry",
+      "title": "非凡之爱 | 猫和老鼠混剪",
+      "summary": "把《猫和老鼠》的镜头剪进《No Ordinary Love》，让追逐、错愕和温情跟着歌曲接力。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1iMsN6zEht/"
+      }
+    },
+    {
+      "id": "no-ordinary-love",
+      "title": "非凡之爱 ｜ 大肥鱼x豆包",
+      "summary": "大肥鱼与豆包一起演绎《No Ordinary Love》，一段音乐短片。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1u2s76wEEe/"
+      }
+    },
+    {
+      "id": "sekiro-six",
+      "title": "只狼MOD | 小六大战苇名弦一郎",
+      "summary": "黄色雨衣与巨大旧钥匙来到苇名城。观看小六挑战弦一郎，并下载配套角色与武器 MOD。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1C4sG6zE9X/"
       }
     },
     {
@@ -553,6 +710,45 @@
       "action": {
         "label": "观看视频",
         "href": "https://www.bilibili.com/video/BV1rHh16CE3T/"
+      }
+    },
+    {
+      "id": "badapple-mario",
+      "title": "自制马里奥3 | Bad Apple!! 音乐小剧场",
+      "summary": "跟着 Bad Apple!! 的节拍跳跃、下蹲与发射火球，看金币和砖块把平面舞台展开成立体音乐剧。",
+      "sections": [],
+      "sources": [],
+      "archived": true,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1L1p36DETJ/"
+      }
+    },
+    {
+      "id": "mario-midnight-kitchen",
+      "title": "自制马里奥2 | 小小梦魇 · 午夜厨房",
+      "summary": "误入小小梦魇的厨房：引开厨师、躲进桌底、推箱开门，再与小六一起乘吊钩离开。",
+      "sections": [],
+      "sources": [],
+      "archived": true,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV18BpG6LEaF/"
+      }
+    },
+    {
+      "id": "xiaoq-website-tour",
+      "title": "在下_小Q的个人网站 · 导览",
+      "summary": "走一遍小 Q 个人网站当时的首页、项目和游戏入口。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1jyhh6aECk/"
       }
     }
   ],

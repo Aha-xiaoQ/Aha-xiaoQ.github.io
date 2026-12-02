@@ -12,6 +12,49 @@
   const initialRoot = document.querySelector("#app");
   let activeRoot = initialRoot;
   if (!data || !taxonomy || !initialRoot) return;
+  // A single-entry ZIP is a native download on every browser. Browsers with a
+  // streaming inflater can save the enclosed standalone HTML in one click.
+  const pendingDownloads = new Set();
+  document.addEventListener('click', async event => {
+    const link = event.target.closest?.('a[download]:not([data-native-download])');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !window.DecompressionStream) return;
+    const item = data.items.find(work => work.offlineDocument && new URL(work.downloadUrl, location.href).href === link.href);
+    if (!item) return;
+    let inflater;
+    try { inflater = new DecompressionStream('deflate-raw'); } catch { return; }
+    event.preventDefault();
+    if (pendingDownloads.has(link.href)) return;
+    pendingDownloads.add(link.href);
+    const label = link.querySelector('.q-action-label');
+    const oldLabel = label?.textContent;
+    if (label) label.textContent = document.documentElement.lang.startsWith('en') ? 'Preparing download…' : '正在准备下载…';
+    link.setAttribute('aria-busy', 'true');
+    const save = document.createElement('a');
+    save.dataset.nativeDownload = '';
+    try {
+      const response = await fetch(link.href);
+      if (!response.ok) throw Error('Download failed');
+      const archive = await response.blob();
+      const {name, start, deflated, bytes} = item.offlineDocument;
+      if (start + deflated > archive.size) throw Error('Incomplete archive');
+      const html = await new Response(archive.slice(start, start + deflated).stream().pipeThrough(inflater)).blob();
+      if (html.size !== bytes) throw Error('Incomplete game');
+      const url = URL.createObjectURL(new Blob([html], {type:'text/html;charset=utf-8'}));
+      save.href = url;
+      save.download = name;
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+    } catch {
+      save.href = link.href;
+      save.download = link.pathname.split('/').pop();
+    } finally {
+      pendingDownloads.delete(link.href);
+      link.removeAttribute('aria-busy');
+      if (label) label.textContent = oldLabel;
+    }
+    document.body.append(save);
+    save.click();
+    save.remove();
+  });
   const esc = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" })[char]);
   // Local file previews must never depend on a browser treating a directory as
   // its index document. Keep protocol URLs intact; make every internal route
@@ -64,7 +107,7 @@
     const proof = (data.evidence || []).find(entry => (item.evidenceIds || []).includes(entry.id));
     return head(item.accessMode === 'video' ? 'VIDEO' : 'GAME',item.title,item.summary) + globalThis.SITE_JOURNEY.gameMain(item, proof);
   };
-  const renderVisitorHelp = () => head('GET STARTED','试玩帮助','体验作品、查看源码，遇到问题也有去处。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.helpPage()+'</div></main>';
+  const renderVisitorHelp = () => head('GET STARTED','试玩帮助','查看游戏操作、离线游玩与常见问题。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.helpPage()+'</div></main>';
   const renderNotFound = () => head('NOT FOUND','页面未找到','这个地址没有对应的公开页面。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.notFound()+'</div></main>';
   // JOURNAL-R04: data-driven content, shared header/head/footer stay authoritative.
   const renderJournal = routeMeta => {

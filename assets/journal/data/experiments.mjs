@@ -2,6 +2,43 @@ export const EXPERIMENTS = [
   {
     "schemaVersion": 1,
     "kind": "video",
+    "id": "ai-girls-105c",
+    "title": "【AI娘MMD】热爱105℃的你",
+    "subtitle": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",
+    "visibility": "public",
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "medium": "VIDEO",
+    "format": "MMD 舞蹈短片",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1V51qztEva"
+    },
+    "cover": {
+      "src": "/assets/lab/ai-girls-105c-cover.jpg",
+      "alt": "海风站的站牌下，三位舞者面朝镜头，身后是蓝色海面。"
+    },
+    "provenance": "申旭阔编舞，兰若_Ruo 制作动作、表情与镜头。歌曲原唱为阿肆，本片使用动作配布包所附音频。",
+    "verification": "AI 娘形象来自 @ZipZipPipe，角色模型使用 Tripo 制作。在下_小Q 搭建海风站，用 Blender、MMD 和 Codex 为三人适配舞蹈，并参照奶蛙双手扶肚的造型制作了长椅公仔。远岸与天空由 ImageGen 辅助绘制。",
+    "sourceCreditLabel": "动作、编舞与音乐",
+    "sourceVideos": [
+      {
+        "label": "兰若_Ruo 的动作配布",
+        "bvid": "BV15f4y1L7CA"
+      },
+      {
+        "label": "申旭阔的原编舞",
+        "bvid": "BV1FK4y1V7wS"
+      },
+      {
+        "label": "阿肆的吉他弹唱",
+        "bvid": "BV1Eg411G7Rn"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
     "id": "little-nightmares-dont-let-go",
     "title": "【小小梦魇混剪】别松手",
     "subtitle": "从贪颚号到苍白之城，再到《小小梦魇Ⅲ》，三部游戏里那些伸向同伴的手，剪进了同一首歌。含剧情剧透与双语字幕。",
@@ -198,13 +235,6 @@ export const EXPERIMENTS = [
         "href": "/experiments/releases/pelican-6000-gpt-6-2-sol/pelican-6000-gpt-6-2-sol.html",
         "bytes": 1365686,
         "sha256": "6368bd0c4b88ff15afef5cc520e2b6fd3d63d3fd7f975f35142be386044ebef0"
-      },
-      {
-        "role": "source",
-        "label": "下载源码 ZIP",
-        "href": "/experiments/releases/pelican-6000-gpt-6-2-sol/pelican-6000-gpt-6-2-sol-source.zip",
-        "bytes": 1648502,
-        "sha256": "c0c8751c3eaff2ee2efa4195c32eac28af9a45766c68e4e5c987b361faade3df"
       }
     ],
     "sourceCreditLabel": "创意参考"
@@ -241,15 +271,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "打开 HTML 播放器",
         "href": "/experiments/releases/pelican-6000-gpt-6-2-astra/pelican-6000-gpt-6-2-astra.html",
-        "bytes": 1838279,
-        "sha256": "8e59d8d003125f8c7b542401e7cedf16b34e5d0ee4fe08abca33b327101cd776"
-      },
-      {
-        "role": "source",
-        "label": "下载源码 ZIP",
-        "href": "/experiments/releases/pelican-6000-gpt-6-2-astra/pelican-6000-gpt-6-2-astra-source.zip",
-        "bytes": 2045317,
-        "sha256": "d4107c7a2212554a89d8b6884053b81a1856bdb32539f220271b6c679ca908a0"
+        "bytes": 1838316,
+        "sha256": "06c947a4e3c5c6813ae1571d69602177ed78a183b8928480244a409b4de64924"
       }
     ],
     "sourceCreditLabel": "创意参考"
@@ -286,15 +309,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "打开 HTML 播放器",
         "href": "/experiments/releases/pelican-6000-gpt-6-astra/pelican-6000-gpt-6-astra.html",
-        "bytes": 1730430,
-        "sha256": "f11278406d0dca2ef60d01cb047bc8327de8777dbdda149de0a704e164fc833d"
-      },
-      {
-        "role": "source",
-        "label": "下载源码 ZIP",
-        "href": "/experiments/releases/pelican-6000-gpt-6-astra/pelican-6000-gpt-6-astra-source.zip",
-        "bytes": 1951046,
-        "sha256": "ac1150222a9e4cccbd0a54e882af232245c84dd91d3cb99011658c84694d2d28"
+        "bytes": 1730467,
+        "sha256": "876b98e754007796e44853a13e9a8d75882164b605e502d87745073b0fa93614"
       }
     ],
     "sourceCreditLabel": "创意参考"
@@ -531,8 +547,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "打开音乐关",
         "href": "/experiments/releases/badapple-mario/game.html",
-        "bytes": 8692636,
-        "sha256": "1368ef1ab5b47d9f2eb72301d0429e40afcf8984868debccbb5ba2e60be0f899"
+        "bytes": 8692617,
+        "sha256": "252a45a76c7b2de85a9f22c94c1255628d83eb4700007c4bcc304cf616cf2523"
       }
     ]
   },
@@ -562,8 +578,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "打开 3D 游戏",
         "href": "/experiments/releases/mario-midnight-kitchen/game.html",
-        "bytes": 8556466,
-        "sha256": "97aaa7509c2c87883d75702b2c276826842e812f2057a06061b56bc93b66581c"
+        "bytes": 8563969,
+        "sha256": "e5c168d928e5dccd6c48d62094dba93cb8e3b2b6edd48d4adc4f0b8ee4182a70"
       }
     ]
   },
@@ -782,8 +798,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "HTML 直接播放",
         "href": "/experiments/releases/pipa-pelican/animation.html",
-        "bytes": 2152089,
-        "sha256": "ab2475d945cea10e3c465f61e3651e89d1615bce2dd7f37aeeabbfa04977bd88"
+        "bytes": 2152969,
+        "sha256": "f050999084eb6f813e44a5b689e6bf8420619d463f9fb1d3fd64f12fd9695e37"
       },
       {
         "role": "video",
@@ -819,8 +835,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "HTML 直接播放",
         "href": "/experiments/releases/mid-autumn-special/index.html",
-        "bytes": 10327,
-        "sha256": "90f4d922640902d4d7c3e154a041bfc491e43e01695ee58b1b672b4ce5c44dcc"
+        "bytes": 10338,
+        "sha256": "75a6262cb1283633e17c9b17f49df431db35a87bdff8a732c4effa05f30c16ba"
       },
       {
         "role": "video",

@@ -65,7 +65,7 @@
 .studio [data-latest-videos] .entry:hover{transform:translateY(-4px);border-color:var(--paper)}
 .studio [data-latest-videos] a:focus-visible{outline:3px solid var(--paper);outline-offset:5px}
 .studio [data-latest-videos] .entry__kind{font-size:13px;letter-spacing:1px;color:var(--muted);margin:0 0 12px}
-.studio [data-latest-videos] h3{font-size:22px;line-height:1.45;margin:0 0 24px;text-wrap:balance}
+.studio [data-latest-videos] h3{font-size:22px;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere;margin:0 0 24px;text-wrap:balance}
 .studio [data-latest-videos] .entry__link{display:flex;justify-content:space-between;align-items:center;margin-top:auto;color:#ff687b;font-size:16px}
 .studio [data-latest-videos] .entry__link>span{font-family:sans-serif;font-size:22px}
 .studio>.footer{border-top:1px solid var(--line)}

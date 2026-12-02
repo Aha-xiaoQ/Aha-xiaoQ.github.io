@@ -37,7 +37,7 @@ export function readingLink(href,source=''){
  let url;try{url=new URL(href,'https://reading.invalid/'+source);}catch{return '';}
  if(url.origin!=='https://reading.invalid')return '';
  const d=bySource.get(url.pathname);if(d)return documentURL(d)+url.search+url.hash;
- if(url.pathname.startsWith('/packages/')&&!/\.(?:html|zip|svg|png|webp|tmj)$/.test(url.pathname))return 'https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/blob/main'+url.pathname+url.hash;
+ if(url.pathname.startsWith('/packages/')&&!/\.(?:html|zip|svg|png|webp|tmj)$/.test(url.pathname))return '';
  return url.pathname+url.search+url.hash;
 }
 export function withDocuments(input){

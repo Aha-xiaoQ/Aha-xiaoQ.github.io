@@ -36,7 +36,7 @@
   const name=label(text);if(!name)throw Error('An action needs a descriptive label');
   const info=inspect(href),blank=!!options.newTab&&info.kind==='external';
   let meta=options.meta;
-  if(meta===undefined)meta=options.download?'ZIP':blank?'新标签页':'';
+  if(meta===undefined)meta=options.download?(href.split(/[?#]/)[0].match(/\.([a-z0-9]+)$/i)?.[1]?.toUpperCase()||''):blank?'新标签页':'';
   return `<a ${attributes(href,options)}><span class="q-action-label">${esc(name)}</span>${meta?`<span class="q-action-meta"${options.download?' lang="en"':''}>${esc(meta)}</span>`:''}${blank&&meta!=='新标签页'&&!options.ariaLabel?'<span class="q-action-sr">（在新标签页打开）</span>':''}</a>`;
  }
  function videoPanel(item,{cover='',eager=false}={}){

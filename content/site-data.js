@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "game-mario-mix-changban",
-      "title": "【混合马里奥】吞食天地2：长坂之战",
-      "summary": "关羽鸣锣上马，黄忠开弓。带五位武将闯过蘑菇王国，从水管进入长坂坡与长坂桥。",
-      "updatedAt": "2026-11-29",
-      "href": "/games/mario-mix-changban/",
-      "entryLabel": "【混合马里奥】吞食天地2：长坂之战",
+      "sourceId": "ai-girls-105c",
+      "title": "【AI娘MMD】热爱105℃的你",
+      "summary": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",
+      "updatedAt": "2026-12-01",
+      "href": "/notes/lab/docs/ai-girls-105c/",
+      "entryLabel": "【AI娘MMD】热爱105℃的你",
       "items": []
     },
     "copy": {
@@ -27,7 +27,7 @@ globalThis.SITE_DATA = {
       },
       "worksIntro": {
         "role": "worksIntro",
-        "text": "浏览作品，查看源码与开发记录。"
+        "text": "浏览作品与制作记录。"
       },
       "viewpoint": {
         "role": "viewpoint",
@@ -61,28 +61,118 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
-        "title": "【混合马里奥】吞食天地2：长坂之战",
-        "href": "/games/mario-mix-changban/",
-        "date": "2026-11-29",
-        "cover": "/games/mario-mix-changban/cover.webp?v=0b70897115fc06b3",
+        "title": "【AI娘MMD】热爱105℃的你",
+        "href": "/notes/lab/docs/ai-girls-105c/",
+        "date": "2026-12-01",
+        "cover": "/assets/lab/ai-girls-105c-cover.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【杂交游戏】黑神话 · 只狼 （搞笑版）",
-        "href": "/games/black-myth-sekiro/",
-        "date": "2026-11-28",
-        "cover": "/assets/previews/black-myth-sekiro-video-cover.webp",
-        "linkLabel": "查看视频"
+        "title": "【反向混合马里奥】马里奥大战洛克人剪刀人",
+        "href": "/games/mario-world-hop-cut-man/",
+        "date": "2026-11-30",
+        "cover": "/assets/previews/mario-world-hop-cut-man.jpg",
+        "linkLabel": "查看作品"
       },
       {
-        "title": "【小小梦魇混剪】别松手",
-        "href": "/notes/lab/docs/little-nightmares-dont-let-go/",
-        "date": "2026-11-27",
-        "cover": "/assets/lab/little-nightmares-dont-let-go-cover.webp"
+        "title": "【反向混合马里奥】红帽子大叔入侵魂斗罗",
+        "href": "/games/mario-world-hop-contra/",
+        "date": "2026-11-30",
+        "cover": "/assets/previews/mario-world-hop-contra.jpg",
+        "linkLabel": "查看作品"
       }
     ]
   },
   "items": [
+    {
+      "id": "game-mario-world-hop-cut-man",
+      "slug": "mario-world-hop-cut-man",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】马里奥大战洛克人剪刀人",
+      "summary": "马里奥闯进初代《洛克人》的工厂。剪刀人掷出回力剪，头顶便露出了空当。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "publishedTime": "21:40",
+      "displayOrder": 133,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "剪刀人",
+        "回力剪"
+      ],
+      "cover": "assets/previews/mario-world-hop-cut-man.jpg",
+      "detailUrl": "/games/mario-world-hop-cut-man/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1rT1Xz7Ece/",
+      "searchTags": [
+        "游戏视频",
+        "反向混合马里奥",
+        "马里奥混合",
+        "洛克人",
+        "Mega Man",
+        "Rockman",
+        "Cut Man",
+        "Reverse Mario Mix",
+        "BV1rT1Xz7Ece"
+      ],
+      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html?v=2766217b629d7db5",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "用浏览器打开下载的《反向混合马里奥》HTML，就能离线玩魂斗罗丛林和洛克人剪刀人这两关。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "马里奥沿梯塔往上爬，穿过剪刃发射台，再从尖刺井下到首领房。除了用手炮还击，他还可以等回力剪飞离剪刀人头顶，跳上去踩中对手。",
+      "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=d7d6495e18d88caf#rockman",
+      "playNote": "《反向混合马里奥》会选中剪刀人机台。点「进入游戏」或按回车开局。上下爬梯，跳跃松开梯子。"
+    },
+    {
+      "id": "game-mario-world-hop-contra",
+      "slug": "mario-world-hop-contra",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】红帽子大叔入侵魂斗罗",
+      "summary": "戴红帽的马里奥来到《魂斗罗》第一关，沿丛林里的断桥和水路攻向基地。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "publishedTime": "20:39",
+      "displayOrder": 132,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "魂斗罗",
+        "丛林要塞"
+      ],
+      "cover": "assets/previews/mario-world-hop-contra.jpg",
+      "detailUrl": "/games/mario-world-hop-contra/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1Wk1XzWEqH/",
+      "searchTags": [
+        "游戏视频",
+        "反向混合马里奥",
+        "马里奥混合",
+        "丛林",
+        "Contra",
+        "Jungle",
+        "Reverse Mario Mix",
+        "BV1Wk1XzWEqH"
+      ],
+      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html?v=2766217b629d7db5",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "用浏览器打开下载的《反向混合马里奥》HTML，就能离线玩魂斗罗丛林和洛克人剪刀人这两关。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "马里奥可以踩着跑兵弹起，也能潜进水里躲开岸上的火力。越过会炸断的桥，关底还有一面装着炮口和感应器的墙。打掉感应器，他就能走进基地。",
+      "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=d7d6495e18d88caf#contra",
+      "playNote": "《反向混合马里奥》会选中魂斗罗机台。点「进入游戏」或按回车开局。按下可伏地，在水里可潜水。"
+    },
     {
       "id": "game-mario-mix-changban",
       "slug": "mario-mix-changban",
@@ -243,12 +333,18 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-kunio/cover.jpg",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-kunio/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=a2b295b07326b69d",
-      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-classic-adventure-20261121/MarioMix-Classic-Adventure.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=53b2c771c4626593",
+      "downloadUrl": "/downloads/games/MarioMix-Classic-Adventure.zip",
+      "downloadLabel": "下载离线版",
+      "downloadInstructions": "下载后用浏览器打开 HTML 即可离线游玩。如果下载的是 ZIP，请先解压。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1uNyazKE4m/"
+      "videoUrl": "https://www.bilibili.com/video/BV1uNyazKE4m/",
+      "offlineDocument": {
+        "name": "MarioMix-Classic-Adventure.html",
+        "start": 61,
+        "deflated": 91745328,
+        "bytes": 143366474
+      }
     },
     {
       "id": "game-mario-mix-tmnt3",
@@ -273,12 +369,18 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-tmnt3/cover.jpg",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-tmnt3/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=a2b295b07326b69d",
-      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-classic-adventure-20261121/MarioMix-Classic-Adventure.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=53b2c771c4626593",
+      "downloadUrl": "/downloads/games/MarioMix-Classic-Adventure.zip",
+      "downloadLabel": "下载离线版",
+      "downloadInstructions": "下载后用浏览器打开 HTML 即可离线游玩。如果下载的是 ZIP，请先解压。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1hFyazBEXX/"
+      "videoUrl": "https://www.bilibili.com/video/BV1hFyazBEXX/",
+      "offlineDocument": {
+        "name": "MarioMix-Classic-Adventure.html",
+        "start": 61,
+        "deflated": 91745328,
+        "bytes": 143366474
+      }
     },
     {
       "id": "game-mario-mix-isaac",
@@ -604,19 +706,19 @@ globalThis.SITE_DATA = {
       "primaryType": "project",
       "relatedIds": [],
       "title": "小Q工作流 · v1.1-beta",
-      "summary": "给 AI 编程助手用的项目工作流：用文件记录任务状态，把恢复进度、检查与复盘接起来。开源测试版，附安装指南。",
+      "summary": "给 AI 编程助手用的项目工作流。用文件记下任务和进度，下次可以从上次的工作继续。",
       "lifecycleStatus": "released",
       "visibility": "public",
       "createdAt": "2026-09-06",
       "updatedAt": "2026-09-06",
       "categories": [],
       "tags": [
-        "开源",
         "AI 工作流",
         "Beta"
       ],
       "evidenceIds": [],
-      "detailUrl": "https://github.com/Aha-xiaoQ/q-workflow-hub"
+      "detailUrl": "/projects/#q-workflow",
+      "usage": "开始工作时记录目标和项目位置，结束时记下已完成的事项。下次打开项目，即可按记录继续。"
     },
     {
       "id": "game-pipebound",
@@ -704,8 +806,8 @@ globalThis.SITE_DATA = {
       "preview": "assets/illustrations/mario-map-workshop.png",
       "previewAlt": "马里奥地图工坊：地块画板、地图画布与试玩设置",
       "title": "马里奥地图工坊",
-      "status": "1.11.0 · 地图编辑 · AI 辅助制图",
-      "summary": "绘制地图，放置地形、敌人与奖励，边编辑边试玩。用 AI 辅助制图，保存工程并导出自己的关卡。",
+      "status": "地图编辑与试玩",
+      "summary": "绘制地图，放置地形、敌人与奖励。随时试玩，保存工程，或导出可离线玩的关卡。",
       "url": "/tools/mario-map-workshop-2-0/",
       "linkLabel": "在线制图",
       "videoSlot": true,
@@ -713,15 +815,13 @@ globalThis.SITE_DATA = {
       "detailUrl": "/tools/mario-map-workshop-2-0/",
       "guide": {
         "heading": "开始制图",
-        "intro": "使用在线编辑器绘制地图，放置地形、敌人与奖励，并随时试玩。源码包暂不提供下载。",
+        "intro": "选择一张底图，放置地形、敌人与奖励，再进入试玩。",
         "usageHeading": "如何使用",
         "steps": [
           "打开下方在线地图工坊。",
           "选择参考底图或创建地图，编辑地形、敌人与奖励。",
           "试玩检查关卡，保存工程，或导出 HTML 离线试玩。"
         ],
-        "skillHeading": "用 AI 辅助制图",
-        "skillIntro": "AI 辅助制图相关源码与 Skill 随源码包暂停提供；当前可使用在线编辑和试玩功能。",
         "onlineHeading": "在线地图工坊",
         "onlineIntro": "直接体验地图编辑、试玩和 HTML 离线导出。",
         "onlineLabel": "打开在线地图工坊",
@@ -730,7 +830,7 @@ globalThis.SITE_DATA = {
         "exampleIntro": "用地图工坊制作的独立关卡，包含五种机关挑战。可试玩、下载单文件 HTML，并观看完整通关实况。",
         "exampleLabel": "查看自制马里奥1：我们一起打蜜蜂",
         "exampleUrl": "/games/five-regions/",
-        "licenseNote": "试玩与离线 HTML 中的第三方内容不因此获得统一开源许可。"
+        "licenseNote": "角色、图像与音乐的权利归各自权利人。"
       },
       "videoLabel": "旧版演示视频",
       "updatedAt": "2026-10-19"
