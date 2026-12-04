@@ -2,6 +2,61 @@ export const EXPERIMENTS = [
   {
     "schemaVersion": 1,
     "kind": "video",
+    "id": "six-mono-mixue",
+    "title": "【小六 x Mono】小小梦魇版蜜雪冰城甜蜜蜜",
+    "subtitle": "小六穿着黄雨衣，Mono 戴着纸袋。两人在蜜雪冰城门口，跟着《蜜雪冰城甜蜜蜜》跳了一支双人舞。",
+    "visibility": "public",
+    "createdAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "medium": "VIDEO",
+    "format": "MMD 舞蹈短片",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV17GkCzGEWE"
+    },
+    "cover": {
+      "src": "/assets/lab/six-mono-mixue-cover.jpg",
+      "alt": "蜜雪冰城的红色招牌下，小六和 Mono 站在店门口，身旁是雪王。"
+    },
+    "provenance": "音乐为《蜜雪冰城主题曲》。奶茶中毒火柴柴编舞，兰若_Ruo 制作动作、表情与镜头。",
+    "verification": "小六和 Mono 出自《小小梦魇》系列。角色模型使用 Tripo 制作，本片由 Codex 制作。"
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
+    "id": "ai-girls-shin-takarajima",
+    "title": "【国产AI版】新宝岛",
+    "subtitle": "MiniMax、豆包、Kimi、GLM、Qwen 和 DeepSeek 六人登台，跟着《新宝岛》的鼓点重现猛男版舞步。",
+    "visibility": "public",
+    "createdAt": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "medium": "VIDEO",
+    "format": "MMD 舞蹈短片",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1A8kqziEid"
+    },
+    "cover": {
+      "src": "/assets/lab/ai-girls-shin-takarajima-cover.jpg",
+      "alt": "六位身穿不同颜色服装的 AI 娘在舞台上排成前后两排。"
+    },
+    "provenance": "原曲是サカナクション的《新宝島》。本片采用果厨果厨果《【猛男版】新 宝 岛》的音源与舞蹈参考，小の某制作六人动作、表情与原始镜头。",
+    "verification": "角色原造型来自 @ZipZipPipe。本片使用 Codex、Blender 和 Tripo 制作。",
+    "sourceCreditLabel": "音乐与舞蹈参考",
+    "sourceVideos": [
+      {
+        "label": "果厨果厨果的舞蹈参考",
+        "bvid": "BV1j4411W7F7"
+      },
+      {
+        "label": "小の某的六人动作",
+        "bvid": "BV13J411N7ws"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
     "id": "ai-girls-105c",
     "title": "【AI娘MMD】热爱105℃的你",
     "subtitle": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",

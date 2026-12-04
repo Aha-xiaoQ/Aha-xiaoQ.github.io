@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "ai-girls-105c",
-      "title": "【AI娘MMD】热爱105℃的你",
-      "summary": "大肥鱼、豆包和 Claude 在海风站的月台上并排起舞，长椅上的奶蛙陪她们听完阿肆的《热爱105℃的你》。",
-      "updatedAt": "2026-12-01",
-      "href": "/notes/lab/docs/ai-girls-105c/",
-      "entryLabel": "【AI娘MMD】热爱105℃的你",
+      "sourceId": "game-mario-world-hop-battle-city",
+      "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
+      "summary": "敌车从地图上方开进砖阵。马里奥要踩爆坦克，守住下方的鹰旗。",
+      "updatedAt": "2026-12-04",
+      "href": "/games/mario-world-hop-battle-city/",
+      "entryLabel": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
       "items": []
     },
     "copy": {
@@ -61,29 +61,117 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
-        "title": "【AI娘MMD】热爱105℃的你",
-        "href": "/notes/lab/docs/ai-girls-105c/",
-        "date": "2026-12-01",
-        "cover": "/assets/lab/ai-girls-105c-cover.jpg",
+        "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
+        "href": "/games/mario-world-hop-battle-city/",
+        "date": "2026-12-04",
+        "cover": "/assets/previews/mario-world-hop-battle-city.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【反向混合马里奥】马里奥大战洛克人剪刀人",
-        "href": "/games/mario-world-hop-cut-man/",
-        "date": "2026-11-30",
-        "cover": "/assets/previews/mario-world-hop-cut-man.jpg",
+        "title": "【反向混合马里奥】马里奥挑战忍者龙剑传",
+        "href": "/games/mario-world-hop-ninja-gaiden/",
+        "date": "2026-12-04",
+        "cover": "/assets/previews/mario-world-hop-ninja-gaiden.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【反向混合马里奥】红帽子大叔入侵魂斗罗",
-        "href": "/games/mario-world-hop-contra/",
-        "date": "2026-11-30",
-        "cover": "/assets/previews/mario-world-hop-contra.jpg",
+        "title": "【小六 x Mono】小小梦魇版蜜雪冰城甜蜜蜜",
+        "href": "/notes/lab/docs/six-mono-mixue/",
+        "date": "2026-12-03",
+        "cover": "/assets/lab/six-mono-mixue-cover.jpg",
         "linkLabel": "查看作品"
       }
     ]
   },
   "items": [
+    {
+      "id": "game-mario-world-hop-battle-city",
+      "slug": "mario-world-hop-battle-city",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
+      "summary": "敌车从地图上方开进砖阵。马里奥要踩爆坦克，守住下方的鹰旗。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "publishedTime": "20:51",
+      "displayOrder": 135,
+      "categories": [
+        "top-down-action"
+      ],
+      "tags": [
+        "坦克大战",
+        "守护鹰旗"
+      ],
+      "cover": "assets/previews/mario-world-hop-battle-city.jpg",
+      "detailUrl": "/games/mario-world-hop-battle-city/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1gDkWzyERc/",
+      "searchTags": [
+        "游戏视频",
+        "反向混合马里奥",
+        "马里奥混合",
+        "坦克大战",
+        "脚踩坦克",
+        "Battle City",
+        "Reverse Mario Mix",
+        "BV1gDkWzyERc"
+      ],
+      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html?v=4e61c435f635ed1c",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "下载后用浏览器打开《反向混合马里奥》HTML。游戏厅有魂斗罗、洛克人、忍者龙剑传和坦克大战四台机，均可离线游玩。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "马里奥徒步穿过第一战区，跳上砖墙和钢墙，从高处踩中车顶。标准难度下，第一辆闪光坦克会掉火力星。吃到星就能扔出弹跳火球，挡住赶往鹰旗的敌车。",
+      "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/reverse-mario-mix/through-tank.html?v=575f90c2ca3ebcfb#tank",
+      "playNote": "进入坦克大战机台，可选「标准」或「简单 · 开局火球」。方向键移动，空格跳踩，拾星后按 X 或 J 投火球。"
+    },
+    {
+      "id": "game-mario-world-hop-ninja-gaiden",
+      "slug": "mario-world-hop-ninja-gaiden",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】马里奥挑战忍者龙剑传",
+      "summary": "马里奥在《忍者龙剑传》第一幕挥刀打碎路灯，沿街攀墙，闯进蛮族把守的酒吧。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "publishedTime": "20:33",
+      "displayOrder": 134,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "忍者龙剑传",
+        "街头与酒吧"
+      ],
+      "cover": "assets/previews/mario-world-hop-ninja-gaiden.jpg",
+      "detailUrl": "/games/mario-world-hop-ninja-gaiden/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1TfkWzuE3s/",
+      "searchTags": [
+        "游戏视频",
+        "反向混合马里奥",
+        "马里奥混合",
+        "忍龙",
+        "手里剑",
+        "Ninja Gaiden",
+        "Reverse Mario Mix",
+        "BV1TfkWzuE3s"
+      ],
+      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html?v=4e61c435f635ed1c",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "下载后用浏览器打开《反向混合马里奥》HTML。游戏厅有魂斗罗、洛克人、忍者龙剑传和坦克大战四台机，均可离线游玩。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "从仓库街出发，马里奥能跳斩路灯收集忍力，也能蹬墙跃上屋檐拿手里剑。穿过街道就是酒吧，等蛮族的斧头从身侧挥过，再跳到他头顶反弹。",
+      "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/reverse-mario-mix/through-tank.html?v=575f90c2ca3ebcfb#ninja",
+      "playNote": "进入忍者龙剑传机台，按 X 或 J 挥刀。贴墙后按住跳跃，再按离开墙面的方向，可以蹬墙上房。"
+    },
     {
       "id": "game-mario-world-hop-cut-man",
       "slug": "mario-world-hop-cut-man",

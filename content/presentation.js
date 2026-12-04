@@ -228,6 +228,20 @@ globalThis.SITE_PRESENTATION = {
       "src": "assets/previews/mario-world-hop-contra.jpg",
       "alt": "马里奥跃过丛林里的士兵，河岸下方露出武器箱。",
       "fit": "contain"
+    },
+    "game-mario-world-hop-battle-city": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-battle-city.jpg",
+      "alt": "坦克大战的红砖地图上，马里奥站在右侧砖墙上方，鹰旗位于下方中央。",
+      "fit": "contain"
+    },
+    "game-mario-world-hop-ninja-gaiden": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-ninja-gaiden.jpg",
+      "alt": "马里奥和一名敌人站在砖楼招牌上方的平台上，两盏路灯悬在头顶。",
+      "fit": "contain"
     }
   }
 };
