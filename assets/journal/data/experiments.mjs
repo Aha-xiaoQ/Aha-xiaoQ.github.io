@@ -2,6 +2,34 @@ export const EXPERIMENTS = [
   {
     "schemaVersion": 1,
     "kind": "video",
+    "id": "bad-apple-stop-motion",
+    "title": "Bad Apple!! 但是真人定格版",
+    "subtitle": "灵梦抛起苹果，魔理沙骑着扫帚入画。左上角的黑白影绘和画面中的真人造型做着同一套动作。",
+    "visibility": "public",
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "medium": "VIDEO",
+    "format": "定格动画 MV",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1x1k4z1E9Q"
+    },
+    "cover": {
+      "src": "/assets/lab/bad-apple-stop-motion-cover.jpg",
+      "alt": "芙兰朵露双手摊开，身后的翅膀垂着彩色水晶。"
+    },
+    "provenance": "音乐为 Alstroemeria Records 的《Bad Apple!! feat. nomico》。画面参照东方 Project 的经典黑白影绘。",
+    "verification": "生图、制作：GPT。全片约 3 分 40 秒。",
+    "sourceVideos": [
+      {
+        "label": "黑白影绘原片",
+        "bvid": "BV1Wx411c7JT"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
     "id": "six-mono-mixue",
     "title": "【小六 x Mono】小小梦魇版蜜雪冰城甜蜜蜜",
     "subtitle": "小六穿着黄雨衣，Mono 戴着纸袋。两人在蜜雪冰城门口，跟着《蜜雪冰城甜蜜蜜》跳了一支双人舞。",

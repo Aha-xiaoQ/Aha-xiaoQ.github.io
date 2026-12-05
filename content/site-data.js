@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "game-mario-world-hop-battle-city",
-      "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
-      "summary": "敌车从地图上方开进砖阵。马里奥要踩爆坦克，守住下方的鹰旗。",
-      "updatedAt": "2026-12-04",
-      "href": "/games/mario-world-hop-battle-city/",
-      "entryLabel": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
+      "sourceId": "bad-apple-stop-motion",
+      "title": "Bad Apple!! 但是真人定格版",
+      "summary": "灵梦抛起苹果，魔理沙骑着扫帚入画。左上角的黑白影绘和画面中的真人造型做着同一套动作。",
+      "updatedAt": "2026-12-05",
+      "href": "/notes/lab/docs/bad-apple-stop-motion/",
+      "entryLabel": "Bad Apple!! 但是真人定格版",
       "items": []
     },
     "copy": {
@@ -61,6 +61,13 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
+        "title": "Bad Apple!! 但是真人定格版",
+        "href": "/notes/lab/docs/bad-apple-stop-motion/",
+        "date": "2026-12-05",
+        "cover": "/assets/lab/bad-apple-stop-motion-cover.jpg",
+        "linkLabel": "查看作品"
+      },
+      {
         "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
         "href": "/games/mario-world-hop-battle-city/",
         "date": "2026-12-04",
@@ -72,13 +79,6 @@ globalThis.SITE_DATA = {
         "href": "/games/mario-world-hop-ninja-gaiden/",
         "date": "2026-12-04",
         "cover": "/assets/previews/mario-world-hop-ninja-gaiden.jpg",
-        "linkLabel": "查看作品"
-      },
-      {
-        "title": "【小六 x Mono】小小梦魇版蜜雪冰城甜蜜蜜",
-        "href": "/notes/lab/docs/six-mono-mixue/",
-        "date": "2026-12-03",
-        "cover": "/assets/lab/six-mono-mixue-cover.jpg",
         "linkLabel": "查看作品"
       }
     ]
