@@ -242,6 +242,20 @@ globalThis.SITE_PRESENTATION = {
       "src": "assets/previews/mario-world-hop-ninja-gaiden.jpg",
       "alt": "马里奥和一名敌人站在砖楼招牌上方的平台上，两盏路灯悬在头顶。",
       "fit": "contain"
+    },
+    "game-mario-mix-metal-slug": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-mix-metal-slug.jpg",
+      "alt": "马可在两根绿管之间跃起，前方有一名士兵。",
+      "fit": "contain"
+    },
+    "game-mario-mix-excitebike": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-mix-excitebike.jpg",
+      "alt": "越野机车手驶过砖块下方，前面有一颗蘑菇和一根绿管。",
+      "fit": "contain"
     }
   }
 };

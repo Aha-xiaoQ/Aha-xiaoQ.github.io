@@ -23,3 +23,4 @@
 @media(max-width:600px){#app .q-intent-grid{grid-template-columns:1fr;gap:20px}#app .q-intent-grid>section{padding:22px}#app .q-launch-panel .button{font-size:16px;padding-inline:16px}#app .q-guide-intro{font-size:18px}#app .q-visitor-reading>section p{font-size:17px}}
 @media(forced-colors:active){#app .q-game-media,#app .q-intent-grid>section{box-shadow:none;border:1px solid CanvasText}#app .q-launch-links>button{color:ButtonText;border:1px solid ButtonText}}
 body[data-page="detail"]:has(#game-about) .page-head h1{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+@media(max-width:600px){html:lang(zh) body:has(#game-about):is([data-item-slug="mario-mix-excitebike"],[data-item-slug="mario-mix-metal-slug"]) .page-head h1{font-size:clamp(20px,5.8vw,30px);word-break:keep-all;text-wrap:balance}}

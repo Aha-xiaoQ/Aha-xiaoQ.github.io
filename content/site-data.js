@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "bad-apple-stop-motion",
-      "title": "Bad Apple!! 但是真人定格版",
-      "summary": "灵梦抛起苹果，魔理沙骑着扫帚入画。左上角的黑白影绘和画面中的真人造型做着同一套动作。",
-      "updatedAt": "2026-12-05",
-      "href": "/notes/lab/docs/bad-apple-stop-motion/",
-      "entryLabel": "Bad Apple!! 但是真人定格版",
+      "sourceId": "game-mario-mix-metal-slug",
+      "title": "【混合马里奥】合金弹头表示马里奥地图太简单",
+      "summary": "马可和塔尔马闯进蘑菇王国。钻进第四根绿管，穿过水上村庄，开上战车迎战铁雪。",
+      "updatedAt": "2026-12-06",
+      "href": "/games/mario-mix-metal-slug/",
+      "entryLabel": "【混合马里奥】合金弹头表示马里奥地图太简单",
       "items": []
     },
     "copy": {
@@ -61,29 +61,124 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
+        "title": "【混合马里奥】合金弹头表示马里奥地图太简单",
+        "href": "/games/mario-mix-metal-slug/",
+        "date": "2026-12-06",
+        "cover": "/assets/previews/mario-mix-metal-slug.jpg",
+        "linkLabel": "查看作品"
+      },
+      {
+        "title": "【混合马里奥】越野摩托车也要挑战马里奥",
+        "href": "/games/mario-mix-excitebike/",
+        "date": "2026-12-06",
+        "cover": "/assets/previews/mario-mix-excitebike.jpg",
+        "linkLabel": "查看作品"
+      },
+      {
         "title": "Bad Apple!! 但是真人定格版",
         "href": "/notes/lab/docs/bad-apple-stop-motion/",
         "date": "2026-12-05",
         "cover": "/assets/lab/bad-apple-stop-motion-cover.jpg",
         "linkLabel": "查看作品"
-      },
-      {
-        "title": "【反向混合马里奥】坦克大战之马里奥脚踩坦克",
-        "href": "/games/mario-world-hop-battle-city/",
-        "date": "2026-12-04",
-        "cover": "/assets/previews/mario-world-hop-battle-city.jpg",
-        "linkLabel": "查看作品"
-      },
-      {
-        "title": "【反向混合马里奥】马里奥挑战忍者龙剑传",
-        "href": "/games/mario-world-hop-ninja-gaiden/",
-        "date": "2026-12-04",
-        "cover": "/assets/previews/mario-world-hop-ninja-gaiden.jpg",
-        "linkLabel": "查看作品"
       }
     ]
   },
   "items": [
+    {
+      "id": "game-mario-mix-metal-slug",
+      "slug": "mario-mix-metal-slug",
+      "primaryType": "game",
+      "title": "【混合马里奥】合金弹头表示马里奥地图太简单",
+      "summary": "马可和塔尔马闯进蘑菇王国。钻进第四根绿管，穿过水上村庄，开上战车迎战铁雪。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publishedTime": "15:09",
+      "displayOrder": 137,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "合金弹头",
+        "密林营救"
+      ],
+      "cover": "assets/previews/mario-mix-metal-slug.jpg",
+      "detailUrl": "/games/mario-mix-metal-slug/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1SoCuzTEL6/",
+      "searchTags": [
+        "游戏视频",
+        "混合马里奥",
+        "马里奥混合",
+        "合金弹头",
+        "马可",
+        "塔尔马",
+        "铁雪",
+        "密林营救",
+        "Metal Slug",
+        "Marco",
+        "Tarma",
+        "Mario Mix",
+        "BV1SoCuzTEL6"
+      ],
+      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-MetalSlug.html",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "问号砖里藏着不同的补给。到了密林，沿栈桥爬上屋顶，或从水里穿过村子。别急着打倒铁雪，机翼上有两名战俘，翼下还吊着一名。带着战车过关还能多拿十万分。",
+      "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/mario-mix-classic-adventure/metal-slug.html?v=642ecb5fffee1e9c",
+      "playNote": "在选人第二页选「合金弹头」，再选马可或塔尔马。在 1-1 第四根绿管上按下，进入密林营救。"
+    },
+    {
+      "id": "game-mario-mix-excitebike",
+      "slug": "mario-mix-excitebike",
+      "primaryType": "game",
+      "title": "【混合马里奥】越野摩托车也要挑战马里奥",
+      "summary": "抬起前轮越过栗宝宝，借土坡飞过水管。钻进隐藏赛道，和另外三名骑手比两圈。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "publishedTime": "15:00",
+      "displayOrder": 136,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "越野机车",
+        "四人竞速"
+      ],
+      "cover": "assets/previews/mario-mix-excitebike.jpg",
+      "detailUrl": "/games/mario-mix-excitebike/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1h9CuzgEed/",
+      "searchTags": [
+        "游戏视频",
+        "混合马里奥",
+        "马里奥混合",
+        "越野机车",
+        "越野摩托车",
+        "摩托",
+        "赛车",
+        "Excitebike",
+        "Mario Mix",
+        "BV1h9CuzgEed"
+      ],
+      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-Excitebike.html",
+      "downloadLabel": "下载 HTML",
+      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "第一颗蘑菇给车头装上尖刺，第二颗给车尾装上氮气。到了赛道，起跳后调整车头，让两轮顺着坡面落地。涡轮开得太久会过热，路上的双箭头能帮引擎降温。",
+      "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
+      "localUrl": "/games/mario-mix-classic-adventure/excitebike.html?v=a4713471a16ac9b5",
+      "playNote": "在选人第二页选越野机车手。在 1-1 第四根绿管上按下进入比赛。空格给油，J 开涡轮，上下换道。"
+    },
     {
       "id": "game-mario-world-hop-battle-city",
       "slug": "mario-world-hop-battle-city",
