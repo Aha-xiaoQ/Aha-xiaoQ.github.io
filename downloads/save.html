@@ -16,6 +16,12 @@ if (english) {
   save.textContent = 'Save HTML'; retry.textContent = 'Retry';
   document.querySelector('a[href="/games/"]').textContent = 'Game shelf';
 }
+if (new URLSearchParams(location.search).get('game')==='MarioMix-Classic-Adventure') {
+  const link=document.createElement('a');
+  link.href='?game=MarioMix-Classic-Adventure-first'+(english?'&lang=en':'');
+  link.textContent=t('下载首发版','Download the original release');
+  const row=document.createElement('p');row.append(link);document.querySelector('main').append(row);
+}
 async function get(url) {
   const response = await fetch(url);
   if (!response.ok) throw Error('HTTP '+response.status);

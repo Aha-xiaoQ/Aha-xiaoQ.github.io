@@ -77,3 +77,8 @@ When installed, use `q-html-interface-design` for targeted rendered checks and
 `q-code-lifecycle` website release checks. Video-related updates also use
 `q-video-publishing`. These supplement this repository contract; they do not
 replace it or grant publishing authorization.
+
+For a site-wide width change, use the shared page shell, including the home
+stylesheet. Measure header and main content on all six navigation routes at
+desktop and mobile widths. Before retiring a Release or tag, verify the
+same-site downloads against the original asset hashes on the public build.

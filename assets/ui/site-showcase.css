@@ -6,7 +6,7 @@
 #app .pw-game-card .media-row__body{container-type:inline-size;container-name:game-actions}
 #app .pw-game-card .actions [data-action-variant]{flex:1 1 100px;min-width:0;text-align:center}
 #app .q-about{padding-block:56px 20px}
-#app .q-about-layout{display:grid;grid-template-columns:minmax(230px,310px) minmax(0,1fr);gap:54px 76px;max-width:1150px;align-items:center}
+#app .q-about-layout{display:grid;grid-template-columns:minmax(230px,310px) minmax(0,1fr);gap:54px 76px;align-items:center}
 #app .q-identity-card{position:relative;isolation:isolate;margin:0;background:var(--paper);color:var(--bg);padding:20px 14px 16px;border:1px solid var(--paper);box-shadow:8px 8px 0 var(--accent);transform:rotate(-2deg);max-width:310px;width:100%}
 #app .q-identity-card::before{content:"";position:absolute;width:66px;height:24px;top:-13px;left:40%;background:var(--accent);border:2px solid var(--bg);transform:rotate(6deg);pointer-events:none}
 #app .q-identity-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;font-size:15px;line-height:1.5}

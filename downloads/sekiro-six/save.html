@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>下载小六与巨大旧钥匙 MOD</title>
+<style>html{color-scheme:dark;background:#121218;font:18px/1.6 system-ui}main{max-width:34rem;margin:12vh auto;padding:24px}progress{width:100%}a,button{font:inherit;color:inherit}</style>
+<main><h1>小六与巨大旧钥匙 MOD</h1><p id="status" role="status">正在准备 ZIP…</p><progress id="progress"></progress><p><a id="save" hidden>保存 ZIP</a> <button id="retry" hidden>重试</button></p></main>
+<script type="module">
+const status=document.querySelector('#status'),progress=document.querySelector('#progress'),save=document.querySelector('#save'),retry=document.querySelector('#retry');
+const english=new URLSearchParams(location.search).get('lang')==='en'||document.referrer.includes('lang=en')||localStorage.getItem('xiaoq-site-language')==='en';
+const t=(zh,en)=>english?en:zh;
+if(english){document.documentElement.lang='en';document.title=document.querySelector('h1').textContent='Little Six and the Giant Old Key MOD';save.textContent='Save ZIP';retry.textContent='Retry'}
+async function get(file){const r=await fetch(file);if(!r.ok)throw Error(r.status);return r}
+async function prepare(){
+ retry.hidden=true;progress.value=0;status.textContent=t('正在准备 ZIP…','Preparing ZIP…');
+ try{
+  const pack=await (await get('manifest.json')).json();
+  progress.max=pack.bytes;
+  const pieces=[];
+  for(const part of pack.parts){
+   const bytes=await (await get(part.file)).arrayBuffer();
+   const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+   if(bytes.byteLength!==part.bytes||Array.from(digest,x=>x.toString(16).padStart(2,'0')).join('')!==part.sha256)throw Error('checksum');
+   pieces.push(new Blob([bytes]));progress.value+=part.bytes;
+  }
+  const zip=new Blob(pieces,{type:'application/zip'});if(zip.size!==pack.bytes)throw Error('size');
+  save.href=URL.createObjectURL(zip);save.download=pack.file;save.hidden=false;save.click();
+  status.textContent=t('ZIP 已就绪。如果下载没有自动开始，请点「保存 ZIP」。','Ready. If the download did not start, select Save ZIP.');
+ }catch{status.textContent=t('未能完成下载，请重试。','Download failed. Please retry.');retry.hidden=false}
+}
+retry.onclick=prepare;prepare();
+</script></html>

@@ -42,8 +42,8 @@
   const assetHref = (name) => {
     const url = new URL(name, routerURL);
     url.search = routerURL.search;
-    if (name === "promo.css") url.search = "?v=5a89d0bee689cd43";
-    if (name === "site-shell.css") url.search = "?v=ba96e22ba16be52f";
+    if (name === "promo.css") url.search = "?v=8d0bb4ecbb6d535b";
+    if (name === "site-shell.css") url.search = "?v=ff060f6c3b24f74b";
     return url.href;
   };
   let experienceModule;
