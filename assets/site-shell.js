@@ -86,7 +86,6 @@
   const itemCategories = (item) => (item.categories || []).map((id) => gameCategoryById.get(id)).filter(Boolean);
   const tags = (item) => { const categories = itemCategories(item); return `<div class="meta" aria-label="补充标签">${item.tags.filter((tag) => !categories.some((category) => category.label === tag)).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("")}</div>`; };
   const localEvidence = (item) => data.evidence.find((entry) => item.evidenceIds.includes(entry.id));
-  const gameDownload = item => item.downloadUrl ? A.link('下载游戏',href(item.downloadUrl),{className:'button button--quiet',variant:'quiet',download:true}) : "";
   // WORKSHOP-R07: one pure renderer is used for both static and dynamic lists.
   const feature = (item, index = 0) => globalThis.SITE_WORKSHOP.projectCard(item, index, {base});
   const collection = name => globalThis.SITE_WORKSHOP.renderCollection(name, data, taxonomy, {base});
@@ -107,7 +106,7 @@
     const proof = (data.evidence || []).find(entry => (item.evidenceIds || []).includes(entry.id));
     return head(item.accessMode === 'video' ? 'VIDEO' : 'GAME',item.title,item.summary) + globalThis.SITE_JOURNEY.gameMain(item, proof);
   };
-  const renderVisitorHelp = () => head('GET STARTED','试玩帮助','查看游戏操作、离线游玩与常见问题。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.helpPage()+'</div></main>';
+  const renderVisitorHelp = () => head('GET STARTED','试玩帮助','查看游戏操作与常见问题。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.helpPage()+'</div></main>';
   const renderNotFound = () => head('NOT FOUND','页面未找到','这个地址没有对应的公开页面。') + '<main id="main" tabindex="-1"><div class="shell">'+globalThis.SITE_JOURNEY.notFound()+'</div></main>';
   // JOURNAL-R04: data-driven content, shared header/head/footer stay authoritative.
   const renderJournal = routeMeta => {

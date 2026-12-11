@@ -20,8 +20,7 @@
   // Large ZIPs use this site's repository at an immutable commit. A remote link
   // keeps native HTTP download behavior; the download attribute is same-origin only.
   const ownedArchive=/^https:\/\/raw\.githubusercontent\.com\/Aha-xiaoQ\/Aha-xiaoQ\.github\.io\/[a-f0-9]{40}\/release-assets\/[A-Za-z0-9][A-Za-z0-9._-]*\/[A-Za-z0-9][A-Za-z0-9._-]*\.zip$/.test(href);
-  const gameRelease=/^https:\/\/github\.com\/Aha-xiaoQ\/Aha-xiaoQ\.github\.io\/releases\/download\/mario-mix-classic-adventure-\d{8}\/MarioMix-Classic-Adventure\.html$/.test(href) || href === "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-changban-20261129/MarioMix-Changban.html" || href === "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-MetalSlug.html" || href === "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-Excitebike.html";
-  const info=inspect(href),isDownload=download&&(info.kind==='internal'||ownedArchive||gameRelease),blank=newTab&&info.kind==='external';
+  const info=inspect(href),isDownload=download&&(info.kind==='internal'||ownedArchive),blank=newTab&&info.kind==='external';
   if(download&&!isDownload)throw Error('Unsupported download location');
   const kind=isDownload?'download':info.kind;
   let result=`class="${esc(className)}" href="${esc(href)}" data-action-kind="${kind}"`;

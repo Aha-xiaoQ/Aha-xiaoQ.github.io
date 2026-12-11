@@ -256,6 +256,34 @@ globalThis.SITE_PRESENTATION = {
       "src": "assets/previews/mario-mix-excitebike.jpg",
       "alt": "越野机车手驶过砖块下方，前面有一颗蘑菇和一根绿管。",
       "fit": "contain"
+    },
+    "game-double-dragon-kunio-riki": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/double-dragon-kunio-riki.jpg",
+      "alt": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
+      "fit": "contain"
+    },
+    "game-mario-world-hop-ori": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-ori.jpg",
+      "alt": "【反向混合马里奥】奥日：马里奥是我兄弟",
+      "fit": "contain"
+    },
+    "game-mario-world-hop-sonic": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-sonic.jpg",
+      "alt": "【反向混合马里奥】马里奥和索尼克谁更快呢",
+      "fit": "contain"
+    },
+    "game-mario-world-hop-terraria": {
+      "kind": "image",
+      "preset": "poster",
+      "src": "assets/previews/mario-world-hop-terraria.jpg",
+      "alt": "【反向混合马里奥】泰拉瑞亚大陆迎来了一位红帽子",
+      "fit": "contain"
     }
   }
 };

@@ -35,7 +35,7 @@ async function prepareGuide(project,id){
   Object.assign(guide,candidate.docs.find(d=>d.id===id));delete guide.deferredGuide;
  })();guideLoads.set(key,pending);try{await pending;}finally{guideLoads.delete(key);}
 }
-async function prepareLegacy(){throw Error('管理工具仅在源码工作区提供。');}
+async function prepareLegacy(){throw Error('此页面无法使用管理工具。');}
 const legacyByProject=new Map();
 export async function prepare(info){
  let data;

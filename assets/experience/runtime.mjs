@@ -1,7 +1,7 @@
 /** Progressive site tools: search is loaded only on the search page. No analytics or persistent query history. */
 import {mountNavigation,disposeNavigation,headerMutation} from '../ui/site-refinement.mjs?v=source-boundary-ab7d295ba272';
 import {searchState,stateURL,validateIndex,search,searchMarkup,resultsMarkup} from './model.mjs?v=source-boundary-ab7d295ba272';
-const rootURL=new URL('../../',import.meta.url),indexURL=new URL('content/search-index.json?v=6e530a9291f6e126',rootURL);
+const rootURL=new URL('../../',import.meta.url),indexURL=new URL('content/search-index.json?v=eb56b45ba213553e',rootURL);
 let indexPromise,current=null,queryTimer=0,generation=0;
 const attached=new WeakMap();
 export async function loadIndex(){

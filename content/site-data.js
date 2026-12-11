@@ -7,12 +7,12 @@ globalThis.SITE_DATA = {
     "interests": [],
     "now": {
       "label": "重点作品",
-      "sourceId": "game-mario-mix-metal-slug",
-      "title": "【混合马里奥】合金弹头表示马里奥地图太简单",
-      "summary": "马可和塔尔马闯进蘑菇王国。钻进第四根绿管，穿过水上村庄，开上战车迎战铁雪。",
-      "updatedAt": "2026-12-06",
-      "href": "/games/mario-mix-metal-slug/",
-      "entryLabel": "【混合马里奥】合金弹头表示马里奥地图太简单",
+      "sourceId": "game-double-dragon-kunio-riki",
+      "title": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
+      "summary": "国夫和阿力联手挑战双截龙。导入自己持有的美版《双截龙 III》卡带文件后即可游玩。",
+      "updatedAt": "2026-12-10",
+      "href": "/games/double-dragon-kunio-riki/",
+      "entryLabel": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
       "items": []
     },
     "copy": {
@@ -61,29 +61,173 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
-        "title": "【混合马里奥】合金弹头表示马里奥地图太简单",
-        "href": "/games/mario-mix-metal-slug/",
-        "date": "2026-12-06",
-        "cover": "/assets/previews/mario-mix-metal-slug.jpg",
+        "title": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
+        "href": "/games/double-dragon-kunio-riki/",
+        "date": "2026-12-10",
+        "cover": "/assets/previews/double-dragon-kunio-riki.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【混合马里奥】越野摩托车也要挑战马里奥",
-        "href": "/games/mario-mix-excitebike/",
-        "date": "2026-12-06",
-        "cover": "/assets/previews/mario-mix-excitebike.jpg",
+        "title": "【反向混合马里奥】奥日：马里奥是我兄弟",
+        "href": "/games/mario-world-hop-ori/",
+        "date": "2026-12-07",
+        "cover": "/assets/previews/mario-world-hop-ori.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "Bad Apple!! 但是真人定格版",
-        "href": "/notes/lab/docs/bad-apple-stop-motion/",
-        "date": "2026-12-05",
-        "cover": "/assets/lab/bad-apple-stop-motion-cover.jpg",
+        "title": "【反向混合马里奥】马里奥和索尼克谁更快呢",
+        "href": "/games/mario-world-hop-sonic/",
+        "date": "2026-12-07",
+        "cover": "/assets/previews/mario-world-hop-sonic.jpg",
         "linkLabel": "查看作品"
       }
     ]
   },
   "items": [
+    {
+      "id": "game-double-dragon-kunio-riki",
+      "slug": "double-dragon-kunio-riki",
+      "primaryType": "game",
+      "title": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
+      "summary": "国夫和阿力联手挑战双截龙。导入自己持有的美版《双截龙 III》卡带文件后即可游玩。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "publishedTime": "19:55",
+      "displayOrder": 150,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "热血双截龙"
+      ],
+      "cover": "assets/previews/double-dragon-kunio-riki.jpg",
+      "detailUrl": "/games/double-dragon-kunio-riki/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1kTCJzHERh/",
+      "searchTags": [
+        "热血双截龙",
+        "Kunio and Riki Team Up in Double Dragon",
+        "BV1kTCJzHERh"
+      ],
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "国夫和阿力联手挑战双截龙。导入自己持有的美版《双截龙 III》卡带文件后即可游玩。",
+      "credits": "在下_小Q 策划，GPT-6.2 Astra 制作。",
+      "localUrl": "/games/double-dragon-kunio-riki/play.html",
+      "downloadUrl": "/games/double-dragon-kunio-riki/play.html",
+      "downloadLabel": "下载 HTML"
+    },
+    {
+      "id": "game-mario-world-hop-ori",
+      "slug": "mario-world-hop-ori",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】奥日：马里奥是我兄弟",
+      "summary": "马里奥闯入奥日的森林，挑战银之树。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "publishedTime": "23:10",
+      "displayOrder": 149,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "奥日"
+      ],
+      "cover": "assets/previews/mario-world-hop-ori.jpg",
+      "detailUrl": "/games/mario-world-hop-ori/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1gkkQz9EiV/",
+      "searchTags": [
+        "奥日",
+        "Mario Visits Ori",
+        "BV1gkkQz9EiV"
+      ],
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "马里奥闯入奥日的森林，挑战银之树。",
+      "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
+      "localUrl": "/games/reverse-mario-mix/through-ori.html?v=e55e7c7fec85f564#ori",
+      "downloadUrl": "/downloads/reverse-mario-mix/through-ori/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
+    },
+    {
+      "id": "game-mario-world-hop-sonic",
+      "slug": "mario-world-hop-sonic",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】马里奥和索尼克谁更快呢",
+      "summary": "马里奥来到索尼克的世界，沿着赛道冲刺。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "publishedTime": "21:05",
+      "displayOrder": 148,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "索尼克"
+      ],
+      "cover": "assets/previews/mario-world-hop-sonic.jpg",
+      "detailUrl": "/games/mario-world-hop-sonic/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1ExkQzvE8w/",
+      "searchTags": [
+        "索尼克",
+        "Mario Races Sonic",
+        "BV1ExkQzvE8w"
+      ],
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "马里奥来到索尼克的世界，沿着赛道冲刺。",
+      "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
+      "localUrl": "/games/reverse-mario-mix/through-ori.html?v=e55e7c7fec85f564#sonic",
+      "downloadUrl": "/downloads/reverse-mario-mix/through-ori/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
+    },
+    {
+      "id": "game-mario-world-hop-terraria",
+      "slug": "mario-world-hop-terraria",
+      "primaryType": "game",
+      "title": "【反向混合马里奥】泰拉瑞亚大陆迎来了一位红帽子",
+      "summary": "红帽子的马里奥来到泰拉瑞亚大陆。",
+      "lifecycleStatus": "released",
+      "visibility": "public",
+      "accessMode": "online",
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "publishedTime": "19:00",
+      "displayOrder": 147,
+      "categories": [
+        "side-scrolling"
+      ],
+      "tags": [
+        "泰拉瑞亚"
+      ],
+      "cover": "assets/previews/mario-world-hop-terraria.jpg",
+      "detailUrl": "/games/mario-world-hop-terraria/",
+      "videoSlot": true,
+      "videoUrl": "https://www.bilibili.com/video/BV1P9kQzjEoY/",
+      "searchTags": [
+        "泰拉瑞亚",
+        "Mario Enters Terraria",
+        "BV1P9kQzjEoY"
+      ],
+      "videoLabel": "观看视频",
+      "videoRelease": true,
+      "intro": "红帽子的马里奥来到泰拉瑞亚大陆。",
+      "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
+      "localUrl": "/games/reverse-mario-mix/through-ori.html?v=e55e7c7fec85f564#terra",
+      "downloadUrl": "/downloads/reverse-mario-mix/through-ori/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
+    },
     {
       "id": "game-mario-mix-metal-slug",
       "slug": "mario-mix-metal-slug",
@@ -123,15 +267,14 @@ globalThis.SITE_DATA = {
         "Mario Mix",
         "BV1SoCuzTEL6"
       ],
-      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-MetalSlug.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "问号砖里藏着不同的补给。到了密林，沿栈桥爬上屋顶，或从水里穿过村子。别急着打倒铁雪，机翼上有两名战俘，翼下还吊着一名。带着战车过关还能多拿十万分。",
       "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/mario-mix-classic-adventure/metal-slug.html?v=642ecb5fffee1e9c",
-      "playNote": "在选人第二页选「合金弹头」，再选马可或塔尔马。在 1-1 第四根绿管上按下，进入密林营救。"
+      "playNote": "在选人第二页选「合金弹头」，再选马可或塔尔马。在 1-1 第四根绿管上按下，进入密林营救。",
+      "downloadUrl": "/downloads/save.html?game=MarioMix-MetalSlug",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-excitebike",
@@ -169,15 +312,14 @@ globalThis.SITE_DATA = {
         "Mario Mix",
         "BV1h9CuzgEed"
       ],
-      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-20261206/MarioMix-Excitebike.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "第一颗蘑菇给车头装上尖刺，第二颗给车尾装上氮气。到了赛道，起跳后调整车头，让两轮顺着坡面落地。涡轮开得太久会过热，路上的双箭头能帮引擎降温。",
       "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/mario-mix-classic-adventure/excitebike.html?v=a4713471a16ac9b5",
-      "playNote": "在选人第二页选越野机车手。在 1-1 第四根绿管上按下进入比赛。空格给油，J 开涡轮，上下换道。"
+      "playNote": "在选人第二页选越野机车手。在 1-1 第四根绿管上按下进入比赛。空格给油，J 开涡轮，上下换道。",
+      "downloadUrl": "/downloads/save.html?game=MarioMix-Excitebike",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-world-hop-battle-city",
@@ -213,15 +355,14 @@ globalThis.SITE_DATA = {
         "Reverse Mario Mix",
         "BV1gDkWzyERc"
       ],
-      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html?v=4e61c435f635ed1c",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用浏览器打开《反向混合马里奥》HTML。游戏厅有魂斗罗、洛克人、忍者龙剑传和坦克大战四台机，均可离线游玩。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "马里奥徒步穿过第一战区，跳上砖墙和钢墙，从高处踩中车顶。标准难度下，第一辆闪光坦克会掉火力星。吃到星就能扔出弹跳火球，挡住赶往鹰旗的敌车。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/reverse-mario-mix/through-tank.html?v=575f90c2ca3ebcfb#tank",
-      "playNote": "进入坦克大战机台，可选「标准」或「简单 · 开局火球」。方向键移动，空格跳踩，拾星后按 X 或 J 投火球。"
+      "playNote": "进入坦克大战机台，可选「标准」或「简单 · 开局火球」。方向键移动，空格跳踩，拾星后按 X 或 J 投火球。",
+      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-world-hop-ninja-gaiden",
@@ -257,15 +398,14 @@ globalThis.SITE_DATA = {
         "Reverse Mario Mix",
         "BV1TfkWzuE3s"
       ],
-      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html?v=4e61c435f635ed1c",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用浏览器打开《反向混合马里奥》HTML。游戏厅有魂斗罗、洛克人、忍者龙剑传和坦克大战四台机，均可离线游玩。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "从仓库街出发，马里奥能跳斩路灯收集忍力，也能蹬墙跃上屋檐拿手里剑。穿过街道就是酒吧，等蛮族的斧头从身侧挥过，再跳到他头顶反弹。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/reverse-mario-mix/through-tank.html?v=575f90c2ca3ebcfb#ninja",
-      "playNote": "进入忍者龙剑传机台，按 X 或 J 挥刀。贴墙后按住跳跃，再按离开墙面的方向，可以蹬墙上房。"
+      "playNote": "进入忍者龙剑传机台，按 X 或 J 挥刀。贴墙后按住跳跃，再按离开墙面的方向，可以蹬墙上房。",
+      "downloadUrl": "/downloads/reverse-mario-mix/through-tank/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-world-hop-cut-man",
@@ -302,15 +442,14 @@ globalThis.SITE_DATA = {
         "Reverse Mario Mix",
         "BV1rT1Xz7Ece"
       ],
-      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html?v=2766217b629d7db5",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "用浏览器打开下载的《反向混合马里奥》HTML，就能离线玩魂斗罗丛林和洛克人剪刀人这两关。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "马里奥沿梯塔往上爬，穿过剪刃发射台，再从尖刺井下到首领房。除了用手炮还击，他还可以等回力剪飞离剪刀人头顶，跳上去踩中对手。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/reverse-mario-mix/play.html?v=d7d6495e18d88caf#rockman",
-      "playNote": "《反向混合马里奥》会选中剪刀人机台。点「进入游戏」或按回车开局。上下爬梯，跳跃松开梯子。"
+      "playNote": "《反向混合马里奥》会选中剪刀人机台。点「进入游戏」或按回车开局。上下爬梯，跳跃松开梯子。",
+      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-world-hop-contra",
@@ -346,15 +485,14 @@ globalThis.SITE_DATA = {
         "Reverse Mario Mix",
         "BV1Wk1XzWEqH"
       ],
-      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html?v=2766217b629d7db5",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "用浏览器打开下载的《反向混合马里奥》HTML，就能离线玩魂斗罗丛林和洛克人剪刀人这两关。",
       "videoLabel": "观看视频",
       "videoRelease": true,
       "intro": "马里奥可以踩着跑兵弹起，也能潜进水里躲开岸上的火力。越过会炸断的桥，关底还有一面装着炮口和感应器的墙。打掉感应器，他就能走进基地。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
       "localUrl": "/games/reverse-mario-mix/play.html?v=d7d6495e18d88caf#contra",
-      "playNote": "《反向混合马里奥》会选中魂斗罗机台。点「进入游戏」或按回车开局。按下可伏地，在水里可潜水。"
+      "playNote": "《反向混合马里奥》会选中魂斗罗机台。点「进入游戏」或按回车开局。按下可伏地，在水里可潜水。",
+      "downloadUrl": "/downloads/reverse-mario-mix/反向混合马里奥.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-changban",
@@ -381,9 +519,6 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-changban/",
       "localUrl": "/games/mario-mix-classic-adventure/changban.html?v=bfbcb1c34a0d63d5",
-      "downloadUrl": "https://github.com/Aha-xiaoQ/Aha-xiaoQ.github.io/releases/download/mario-mix-changban-20261129/MarioMix-Changban.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用 Chrome 或 Edge 打开 HTML 文件，即可离线试玩。",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1xP11zTE4y/",
       "searchTags": [
@@ -398,7 +533,9 @@ globalThis.SITE_DATA = {
         "Warriors of Fate",
         "Changban"
       ],
-      "publishedTime": "19:00"
+      "publishedTime": "19:00",
+      "downloadUrl": "/downloads/save.html?game=MarioMix-Changban",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "project-ai-character-atlas",
@@ -517,17 +654,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-kunio/",
       "localUrl": "/games/mario-mix-classic-adventure/play.html?v=53b2c771c4626593",
-      "downloadUrl": "/downloads/games/MarioMix-Classic-Adventure.zip",
-      "downloadLabel": "下载离线版",
-      "downloadInstructions": "下载后用浏览器打开 HTML 即可离线游玩。如果下载的是 ZIP，请先解压。",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1uNyazKE4m/",
-      "offlineDocument": {
-        "name": "MarioMix-Classic-Adventure.html",
-        "start": 61,
-        "deflated": 91745328,
-        "bytes": 143366474
-      }
+      "downloadUrl": "/downloads/save.html?game=MarioMix-Classic-Adventure",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-tmnt3",
@@ -553,17 +683,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-tmnt3/",
       "localUrl": "/games/mario-mix-classic-adventure/play.html?v=53b2c771c4626593",
-      "downloadUrl": "/downloads/games/MarioMix-Classic-Adventure.zip",
-      "downloadLabel": "下载离线版",
-      "downloadInstructions": "下载后用浏览器打开 HTML 即可离线游玩。如果下载的是 ZIP，请先解压。",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1hFyazBEXX/",
-      "offlineDocument": {
-        "name": "MarioMix-Classic-Adventure.html",
-        "start": 61,
-        "deflated": 91745328,
-        "bytes": 143366474
-      }
+      "downloadUrl": "/downloads/save.html?game=MarioMix-Classic-Adventure",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-isaac",
@@ -590,11 +713,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-isaac/",
       "localUrl": "games/mario-mix-isaac/play.html",
-      "downloadUrl": "/release-assets/mario-mix-isaac-0.9.13/MarioMix_Isaac_0.9.13_Game.zip",
-      "downloadLabel": "下载离线游戏（0.9.13）",
-      "downloadInstructions": "下载后解压，用近期版本 Chrome 或 Edge 打开 play.html。在线与离线均为 0.9.13。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1NvnU6KEWn/"
+      "videoUrl": "https://www.bilibili.com/video/BV1NvnU6KEWn/",
+      "downloadUrl": "/downloads/save.html?game=MarioMix_Isaac_0.9.13_Game",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-xiaoq",
@@ -621,11 +743,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-xiaoq/",
       "localUrl": "games/mario-mix-xiaoq/play.html",
-      "downloadUrl": "/release-assets/mario-mix-xiaoq-0.8.14/MarioMix_XiaoQ_0.8.14_Game.zip",
-      "downloadLabel": "下载离线游戏（0.8.14）",
-      "downloadInstructions": "下载后解压，用近期版本 Chrome 或 Edge 打开 play.html。离线下载为 0.8.14；本次修复请使用在线试玩。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1gNpj6WE32/"
+      "videoUrl": "https://www.bilibili.com/video/BV1gNpj6WE32/",
+      "downloadUrl": "/downloads/save.html?game=MarioMix_XiaoQ_0.8.14_Game",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-minecraft",
@@ -652,11 +773,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-minecraft/",
       "localUrl": "/experiments/releases/mario-minecraft/game.html",
-      "downloadUrl": "/experiments/releases/mario-minecraft/game.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载 HTML 后，用近期版本 Chrome 或 Edge 打开。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1fknG69EZL/"
+      "videoUrl": "https://www.bilibili.com/video/BV1fknG69EZL/",
+      "downloadUrl": "/experiments/releases/mario-minecraft/game.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-badapple-mario",
@@ -682,11 +802,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/badapple-mario/",
       "localUrl": "/experiments/releases/badapple-mario/game.html",
-      "downloadUrl": "/experiments/releases/badapple-mario/game.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载 HTML 后，用近期版本 Chrome 或 Edge 打开。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1L1p36DETJ/"
+      "videoUrl": "https://www.bilibili.com/video/BV1L1p36DETJ/",
+      "downloadUrl": "/experiments/releases/badapple-mario/game.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-midnight-kitchen",
@@ -712,11 +831,10 @@ globalThis.SITE_DATA = {
       "evidenceIds": [],
       "detailUrl": "/games/mario-midnight-kitchen/",
       "localUrl": "/experiments/releases/mario-midnight-kitchen/game.html",
-      "downloadUrl": "/experiments/releases/mario-midnight-kitchen/game.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载 HTML 后，用近期版本 Chrome 或 Edge 打开。",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV18BpG6LEaF/"
+      "videoUrl": "https://www.bilibili.com/video/BV18BpG6LEaF/",
+      "downloadUrl": "/experiments/releases/mario-midnight-kitchen/game.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-five-regions",
@@ -744,12 +862,11 @@ globalThis.SITE_DATA = {
       ],
       "detailUrl": "/games/five-regions/",
       "localUrl": "games/five-regions/play.html",
-      "downloadUrl": "downloads/games/Five_Regions_1.10.36.html",
-      "downloadLabel": "下载 HTML",
-      "downloadInstructions": "下载后用浏览器打开 HTML 文件，即可离线游玩。",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1cHH965ECn/",
-      "videoLabel": "B站观看"
+      "videoLabel": "B站观看",
+      "downloadUrl": "/games/five-regions/play.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-4",
@@ -777,9 +894,10 @@ globalThis.SITE_DATA = {
       ],
       "detailUrl": "games/mario-mix-4/",
       "localUrl": "games/mario-mix-4/play.html",
-      "downloadUrl": "downloads/games/mario-mix-4.zip",
       "videoSlot": true,
-      "videoUrl": "https://www.bilibili.com/video/BV1JBhh6iEXS/"
+      "videoUrl": "https://www.bilibili.com/video/BV1JBhh6iEXS/",
+      "downloadUrl": "/downloads/games/mario-mix-4.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-3",
@@ -808,7 +926,8 @@ globalThis.SITE_DATA = {
       "detailUrl": "games/mario-mix-3/",
       "localUrl": "games/mario-mix-3/play.html",
       "videoUrl": "https://www.bilibili.com/video/BV1cCYi6xEPz/",
-      "downloadUrl": "downloads/games/mario-mix-3.zip"
+      "downloadUrl": "/downloads/games/mario-mix-3.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix-2",
@@ -835,7 +954,8 @@ globalThis.SITE_DATA = {
       "detailUrl": "games/mario-mix-2/",
       "localUrl": "games/mario-mix-2/play.html",
       "videoUrl": "https://www.bilibili.com/video/BV1erYt69EFP/",
-      "downloadUrl": "downloads/games/mario-mix-2.zip"
+      "downloadUrl": "/downloads/games/mario-mix-2.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-mix",
@@ -862,7 +982,8 @@ globalThis.SITE_DATA = {
       "detailUrl": "games/mario-mix/",
       "localUrl": "games/mario-mix/play.html",
       "videoUrl": "https://www.bilibili.com/video/BV1g9bx6PEwL/",
-      "downloadUrl": "downloads/games/mario-mix.zip"
+      "downloadUrl": "/downloads/games/mario-mix.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "project-q-mimi",
@@ -930,7 +1051,8 @@ globalThis.SITE_DATA = {
       "detailUrl": "games/pipebound/",
       "localUrl": "games/pipebound/play.html",
       "videoUrl": "https://www.bilibili.com/video/BV1A3t166EKH/",
-      "downloadUrl": "downloads/games/pipebound.zip"
+      "downloadUrl": "/downloads/games/pipebound.html",
+      "downloadLabel": "下载 HTML"
     },
     {
       "id": "game-mario-classic",
@@ -960,7 +1082,8 @@ globalThis.SITE_DATA = {
       "detailUrl": "games/mario-classic/",
       "localUrl": "games/mario-classic/play.html",
       "videoUrl": "https://www.bilibili.com/video/BV1Ujbj6qEeh/",
-      "downloadUrl": "downloads/games/mario-classic.zip"
+      "downloadUrl": "/downloads/games/mario-classic.html",
+      "downloadLabel": "下载 HTML"
     }
   ],
   "notes": [],

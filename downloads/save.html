@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载 HTML · 在下_小Q</title>
+<style>html{color-scheme:dark;font:18px/1.7 system-ui;background:#121218}main{max-width:36rem;margin:12vh auto;padding:24px}a,button{color:inherit;font:inherit}progress{width:100%}</style>
+<main><h1>下载 HTML</h1><p role="status">正在准备离线游戏…</p><progress></progress><p><a id="save" hidden>保存 HTML</a> <button id="retry" hidden>重试</button></p><a href="/games/">返回游戏架</a></main>
+<script type="module">
+const status = document.querySelector('[role=status]');
+const progress = document.querySelector('progress');
+const save = document.querySelector('#save');
+const retry = document.querySelector('#retry');
+const english = new URLSearchParams(location.search).get('lang') === 'en' || document.referrer.includes('lang=en') || localStorage.getItem('xiaoq-site-language') === 'en';
+const t = (zh,en) => english ? en : zh;
+if (english) {
+  document.documentElement.lang = 'en';
+  document.title = document.querySelector('h1').textContent = 'Download HTML';
+  save.textContent = 'Save HTML'; retry.textContent = 'Retry';
+  document.querySelector('a[href="/games/"]').textContent = 'Game shelf';
+}
+async function get(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw Error('HTTP '+response.status);
+  return response;
+}
+function asBase64(blob) {
+  return new Promise((resolve,reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result.split(',')[1]);
+    reader.onerror = () => reject(reader.error);
+    reader.readAsDataURL(blob);
+  });
+}
+async function prepare() {
+  retry.hidden = true;
+  try {
+    const game = new URLSearchParams(location.search).get('game');
+    if (!/^[\w.-]+$/.test(game || '')) throw Error('Invalid game');
+    const recipe = await (await get('./games/'+game+'.json')).json();
+    const chunks = [];
+    for (const url of recipe.parts) chunks.push(await (await get(url)).blob());
+    const stream = new Blob(chunks).stream().pipeThrough(new DecompressionStream('gzip'));
+    const template = await new Response(stream).text();
+    const media = [];
+    let next = 0;
+    progress.max = recipe.media.length; progress.value = 0;
+    status.textContent = t('正在准备离线游戏…','Preparing offline game…');
+    async function collect() {
+      while (next < recipe.media.length) {
+        const i = next++;
+        media[i] = await asBase64(await (await get(recipe.media[i])).blob());
+        progress.value++;
+      }
+    }
+    await Promise.all(Array.from({length:8},collect));
+    const pieces = []; let offset = 0;
+    for (const match of template.matchAll(/@@QOFFLINE_(\d+)@@/g)) {
+      pieces.push(template.slice(offset,match.index),media[Number(match[1])]);
+      offset = match.index + match[0].length;
+    }
+    pieces.push(template.slice(offset));
+    const blob = new Blob(pieces,{type:'text/html;charset=utf-8'});
+    const digest = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer())), b=>b.toString(16).padStart(2,'0')).join('');
+    if (digest !== recipe.sha256) throw Error('Incomplete download');
+    save.href = URL.createObjectURL(blob); save.download = recipe.name; save.hidden = false; save.click();
+    status.textContent = t('文件已就绪。如果下载没有自动开始，请点「保存 HTML」。','Your file is ready. If the download did not start, select Save HTML.');
+  } catch (err) {
+    status.textContent = t('未能准备下载。请检查网络后重试。','Could not prepare download. Check your connection and retry.'); retry.hidden = false;
+  }
+}
+retry.onclick = prepare; prepare();
+</script></html>

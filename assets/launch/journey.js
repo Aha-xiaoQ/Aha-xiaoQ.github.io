@@ -20,8 +20,8 @@
       <div class="q-game-media">${item.videoSlot===true ? root.SITE_ACTIONS.videoPanel(item,{cover,eager:true}) : cover ? `<img src="${escape(cover)}" alt="${title}游戏预览" width="1600" height="900" loading="eager" decoding="async" data-work-preview>` : ''}<p data-preview-fallback ${cover ? 'hidden' : ''}>预览图暂时无法显示，仍可开始试玩。</p></div>
       <section class="q-launch-panel" aria-labelledby="q-play-heading"><p class="eyebrow">PLAY IN YOUR BROWSER</p><h2 id="q-play-heading">开始游玩</h2>
         <p>${escape(item.playNote || proof?.accessNote || '在浏览器中打开，按游戏内提示开始。')}</p>
-        <div class="actions">${action('开始试玩', play, true)}${item.videoUrl ? action(item.videoLabel || '观看演示', item.videoUrl) : root.SITE_ACTIONS.videoPending(item)}${item.downloadUrl ? action(item.downloadLabel||'下载游戏', local(item.downloadUrl), false, true) : ''}</div>
-        <details class="q-launch-help"><summary>操作与常见问题</summary><p>按键说明、声音和暂停选项请查看游戏内菜单。浏览器未播放声音时，先与游戏页面交互，再检查音量；也可以先静音体验。</p><p>${item.downloadUrl ? escape(item.downloadInstructions||'下载后解压，再打开其中的 index.html。') : ''}浏览器游戏与可下载文件的可用内容，以该版本说明为准。</p><a href="/play-guide/">查看试玩帮助</a></details>
+        <div class="actions">${action('开始试玩', play, true)}${item.videoUrl ? action(item.videoLabel || '观看演示', item.videoUrl) : root.SITE_ACTIONS.videoPending(item)}${item.downloadUrl ? action('下载 HTML',local(item.downloadUrl),false,!item.downloadUrl.startsWith('/downloads/save.html?')) : ''}</div>
+        <details class="q-launch-help"><summary>操作与常见问题</summary><p>按键说明、声音和暂停选项请查看游戏内菜单。浏览器未播放声音时，先与游戏页面交互，再检查音量；也可以先静音体验。</p><a href="/play-guide/">查看试玩帮助</a></details>
         <div class="q-launch-links"><a href="/games/">全部游戏</a><button type="button" data-copy-page>复制本页链接</button><span role="status" data-page-copy-status></span></div>
       </section></div></section>`;
   }
@@ -49,7 +49,7 @@
       <div class="q-intent-grid"><section><span class="eyebrow">01 / PLAY</span><h2>先体验作品</h2><p>查看游戏封面和简介，选择一款开始。操作方式和支持的设备以游戏内说明为准。</p>${action('浏览游戏', '/games/', true)}</section><section><span class="eyebrow">02 / BUILD</span><h2>看看如何制作</h2><p>到开发栏目查看地图工坊的用法、游戏操作和各期更新。</p>${action('查看开发资料','/notes/')}</section></div>
       <section><h2>声音没有播放</h2><p>先点击游戏的开始或声音按钮，再检查浏览器标签页和系统音量。音频仍未就绪时，可以先静音试玩；具体加载与重试方式见游戏内设置。</p></section>
       <section><h2>键盘、手柄与手机</h2><p>先让游戏获得焦点，再按当前显示的按键操作。手柄、触屏和改键支持因作品而异；手机上的操作支持请看各作品说明；没有触屏按钮时，请在电脑上体验。</p></section>
-      <section><h2>页面或素材没有加载</h2><p>检查网络后重试。返回作品介绍页可以确认版本和下载入口。不要为恢复加载而先删除存档或重置全部浏览器数据。</p></section>
+      <section><h2>页面或素材没有加载</h2><p>检查网络后重试。返回作品介绍页可以确认版本和试玩入口。不要为恢复加载而先删除存档或重置全部浏览器数据。</p></section>
       <section><h2>反馈一个问题</h2><p>记录作品名称、版本、浏览器、输入设备与复现步骤。在相应项目的任务或参与页面提交反馈；避免附带密码、个人存档等敏感信息。</p><p><a href="/notes/">选择项目并反馈</a></p></section>
       <p class="q-guide-bottom"><a href="/">返回首页</a><a href="/search/">搜索作品与资料</a></p></article>`;
   }

@@ -53,7 +53,7 @@ to content additions, generated pages, layout repairs and publishing work.
 
 - Add one shelf card and one detail route for each game video. Preserve earlier
   episode records, covers and video destinations. Sibling releases can share a
-  playable HTML and its download. A game recording offered as video only belongs
+  online playable build. A game recording offered as video only belongs
   in the standard game-card list and in video search. Keep its Game overview
   and Watch video actions, write its own introduction, and include the dated
   release once in the combined updates feed. All cards share the responsive
@@ -66,14 +66,11 @@ to content additions, generated pages, layout repairs and publishing work.
   home latest/featured links, search and both prerendered and hydrated routes.
 
 For a game video, check the game project's playable deliveries as well as the
-Bilibili post. For an episode with an approved web game, wire Play and Download
-HTML on both the shelf and the detail page, then enter its own level and open the
-saved download offline. Keep the video-only choice for works delivered that way.
-Reverse Mario Mix follows Mario Mix's two-edition practice. The website and HTML
-download use the ordinary Mario edition, titled 反向混合马里奥. The separate Bilibili
+Bilibili post. For an episode with an approved web game, wire online Play on the shelf and detail page and enter its own level. Offer verified standalone playable HTML on the shelf and detail page. Use same-site delivery, verify the saved file offline, and exclude source projects, source archives and game Releases. Keep the video-only choice for works delivered that way.
+Reverse Mario Mix follows Mario Mix's two-edition practice. The website uses the ordinary Mario edition, titled 反向混合马里奥. The separate Bilibili
 Toy package is titled 红帽子大战街机厅. Preserve the models from each source package.
 Bind each episode to the archived build that matches the footage. For the first
-two Reverse Mario Mix videos, both the live game and offline download must list
+two Reverse Mario Mix videos, the online game must list
 exactly the Contra and Cut Man cabinets, in that order.
 
 When installed, use `q-html-interface-design` for targeted rendered checks and
