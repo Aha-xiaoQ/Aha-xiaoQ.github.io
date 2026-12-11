@@ -61,24 +61,24 @@ globalThis.SITE_DATA = {
     "visibility": "public",
     "latestVideos": [
       {
-        "title": "【双截龙改版】热血双截龙——国夫和阿力热血沸腾的组合技",
-        "href": "/games/double-dragon-kunio-riki/",
-        "date": "2026-12-10",
-        "cover": "/assets/previews/double-dragon-kunio-riki.jpg",
+        "title": "【MiniMaxM4】千本樱初音版",
+        "href": "/notes/lab/docs/senbonzakura-miku/",
+        "date": "2026-12-12",
+        "cover": "/assets/lab/senbonzakura-miku-cover.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【反向混合马里奥】奥日：马里奥是我兄弟",
-        "href": "/games/mario-world-hop-ori/",
-        "date": "2026-12-07",
-        "cover": "/assets/previews/mario-world-hop-ori.jpg",
+        "title": "【MiniMax M4】千本樱3D版",
+        "href": "/notes/lab/docs/senbonzakura-3d/",
+        "date": "2026-12-11",
+        "cover": "/assets/lab/senbonzakura-3d-cover.jpg",
         "linkLabel": "查看作品"
       },
       {
-        "title": "【反向混合马里奥】马里奥和索尼克谁更快呢",
-        "href": "/games/mario-world-hop-sonic/",
-        "date": "2026-12-07",
-        "cover": "/assets/previews/mario-world-hop-sonic.jpg",
+        "title": "【MiniMax M4】千本樱2D版",
+        "href": "/notes/lab/docs/senbonzakura-2d/",
+        "date": "2026-12-11",
+        "cover": "/assets/lab/senbonzakura-2d-cover.jpg",
         "linkLabel": "查看作品"
       }
     ]

@@ -2,6 +2,72 @@ export const EXPERIMENTS = [
   {
     "schemaVersion": 1,
     "kind": "video",
+    "id": "senbonzakura-miku",
+    "title": "【MiniMaxM4】千本樱初音版",
+    "subtitle": "初音未来的歌声响起，红色铁路桥横跨夜空。画面上浮现了《千本樱》的歌词。",
+    "visibility": "public",
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "medium": "VIDEO",
+    "format": "初音未来同人 MV",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1gnCozME8M"
+    },
+    "cover": {
+      "src": "/assets/lab/senbonzakura-miku-cover.jpg",
+      "alt": "月光下的红色铁路桥旁写着日文歌词「環状線」。"
+    },
+    "provenance": "原曲《千本桜》由黒うさP作词、作曲，初音未来演唱。本片为同人 MV，歌曲版权归原作者所有。",
+    "verification": "MV 由 MiniMax M4 制作，图像由 GPT 生成。片长 4 分 13 秒。"
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
+    "id": "senbonzakura-3d",
+    "title": "【MiniMax M4】千本樱3D版",
+    "subtitle": "MiniMax 娘走过一条挂满灯笼的街道。3D 场景里，盛开的樱花一路延伸到街的尽头。",
+    "visibility": "public",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "medium": "VIDEO",
+    "format": "3D 动画 MV",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1yhCoz8E1E"
+    },
+    "cover": {
+      "src": "/assets/lab/senbonzakura-3d-cover.jpg",
+      "alt": "MiniMax 娘走在夜晚的街道上，两旁是樱花和成排的灯笼。"
+    },
+    "provenance": "原曲《千本桜》由黒うさP作词、作曲，初音未来演唱。本片为同人 MV，歌曲版权归原作者所有。",
+    "verification": "MV 由 MiniMax M4 制作，图像由 GPT 生成。MiniMax 娘的角色设计来自 @ZipZipPipe。片长 4 分 13 秒。"
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
+    "id": "senbonzakura-2d",
+    "title": "【MiniMax M4】千本樱2D版",
+    "subtitle": "MiniMax 娘在满月下奔跑，花瓣从身边飘过。2D 插画把她的侧影和竖排歌词放在同一幅画里。",
+    "visibility": "public",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "medium": "VIDEO",
+    "format": "2D 动画 MV",
+    "video": {
+      "provider": "bilibili",
+      "bvid": "BV1U7CnzYEHU"
+    },
+    "cover": {
+      "src": "/assets/lab/senbonzakura-2d-cover.jpg",
+      "alt": "MiniMax 娘跑过樱花树下的围栏，满月旁写着「東奔西走」。"
+    },
+    "provenance": "原曲《千本桜》由黒うさP作词、作曲，初音未来演唱。本片为同人 MV，歌曲版权归原作者所有。",
+    "verification": "MV 由 MiniMax M4 制作，图像由 GPT 生成。MiniMax 娘的角色设计来自 @ZipZipPipe。片长 4 分 13 秒。"
+  },
+  {
+    "schemaVersion": 1,
+    "kind": "video",
     "id": "bad-apple-stop-motion",
     "title": "Bad Apple!! 但是真人定格版",
     "subtitle": "灵梦抛起苹果，魔理沙骑着扫帚入画。左上角的黑白影绘和画面中的真人造型做着同一套动作。",

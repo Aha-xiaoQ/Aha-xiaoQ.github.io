@@ -5,7 +5,7 @@
   "category": "experiment",
   "visibility": "public",
   "stage": "交互动画与视频作品",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-12",
   "summary": "交互动画、音乐影像与主题节目。看作品，也看创作记录。",
   "intro": "在这里观看音乐影像、主题节目，也可以直接体验交互动画。",
   "highlights": [
@@ -13,6 +13,18 @@
     "音乐动画与主题节目在哔哩哔哩观看。"
   ],
   "links": [
+    {
+      "label": "【MiniMaxM4】千本樱初音版",
+      "href": "/notes/lab/docs/senbonzakura-miku/"
+    },
+    {
+      "label": "【MiniMax M4】千本樱3D版",
+      "href": "/notes/lab/docs/senbonzakura-3d/"
+    },
+    {
+      "label": "【MiniMax M4】千本樱2D版",
+      "href": "/notes/lab/docs/senbonzakura-2d/"
+    },
     {
       "label": "Bad Apple!! 但是真人定格版",
       "href": "/notes/lab/docs/bad-apple-stop-motion/"
@@ -148,6 +160,36 @@
     "path": "content/development/states/lab-public.json"
   },
   "updates": [
+    {
+      "id": "senbonzakura-miku",
+      "date": "2026-12-12",
+      "publishedTime": "00:10",
+      "href": "/notes/lab/docs/senbonzakura-miku/",
+      "title": "【MiniMaxM4】千本樱初音版",
+      "status": "released",
+      "summary": "初音未来的歌声响起，红色铁路桥横跨夜空。画面上浮现了《千本樱》的歌词。",
+      "public": true
+    },
+    {
+      "id": "senbonzakura-3d",
+      "date": "2026-12-11",
+      "publishedTime": "22:09",
+      "href": "/notes/lab/docs/senbonzakura-3d/",
+      "title": "【MiniMax M4】千本樱3D版",
+      "status": "released",
+      "summary": "MiniMax 娘走过一条挂满灯笼的街道。3D 场景里，盛开的樱花一路延伸到街的尽头。",
+      "public": true
+    },
+    {
+      "id": "senbonzakura-2d",
+      "date": "2026-12-11",
+      "publishedTime": "08:00",
+      "href": "/notes/lab/docs/senbonzakura-2d/",
+      "title": "【MiniMax M4】千本樱2D版",
+      "status": "released",
+      "summary": "MiniMax 娘在满月下奔跑，花瓣从身边飘过。2D 插画把她的侧影和竖排歌词放在同一幅画里。",
+      "public": true
+    },
     {
       "id": "bad-apple-stop-motion",
       "date": "2026-12-05",
@@ -383,6 +425,91 @@
     }
   ],
   "docs": [
+    {
+      "id": "senbonzakura-miku",
+      "title": "【MiniMaxM4】千本樱初音版",
+      "summary": "初音未来的歌声响起，红色铁路桥横跨夜空。画面上浮现了《千本樱》的歌词。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1gnCozME8M/"
+      },
+      "searchType": "video",
+      "searchTags": [
+        "千本樱",
+        "千本桜",
+        "Senbonzakura",
+        "MiniMax M4",
+        "黒うさP",
+        "Kurousa-P",
+        "初音版",
+        "初音未来版",
+        "初音ミク",
+        "Hatsune Miku",
+        "BV1gnCozME8M"
+      ]
+    },
+    {
+      "id": "senbonzakura-3d",
+      "title": "【MiniMax M4】千本樱3D版",
+      "summary": "MiniMax 娘走过一条挂满灯笼的街道。3D 场景里，盛开的樱花一路延伸到街的尽头。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1yhCoz8E1E/"
+      },
+      "searchType": "video",
+      "searchTags": [
+        "千本樱",
+        "千本桜",
+        "Senbonzakura",
+        "MiniMax M4",
+        "黒うさP",
+        "Kurousa-P",
+        "3D版",
+        "3D 动画",
+        "三维",
+        "MiniMax娘",
+        "MiniMax Girl",
+        "ZipZipPipe",
+        "BV1yhCoz8E1E"
+      ]
+    },
+    {
+      "id": "senbonzakura-2d",
+      "title": "【MiniMax M4】千本樱2D版",
+      "summary": "MiniMax 娘在满月下奔跑，花瓣从身边飘过。2D 插画把她的侧影和竖排歌词放在同一幅画里。",
+      "sections": [],
+      "sources": [],
+      "archived": false,
+      "kind": "lab-video",
+      "action": {
+        "label": "观看视频",
+        "href": "https://www.bilibili.com/video/BV1U7CnzYEHU/"
+      },
+      "searchType": "video",
+      "searchTags": [
+        "千本樱",
+        "千本桜",
+        "Senbonzakura",
+        "MiniMax M4",
+        "黒うさP",
+        "Kurousa-P",
+        "2D版",
+        "2D 动画",
+        "二维",
+        "MiniMax娘",
+        "MiniMax Girl",
+        "ZipZipPipe",
+        "BV1U7CnzYEHU"
+      ]
+    },
     {
       "id": "bad-apple-stop-motion",
       "title": "Bad Apple!! 但是真人定格版",
