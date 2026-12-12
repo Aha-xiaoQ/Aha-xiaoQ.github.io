@@ -65,6 +65,8 @@ to content additions, generated pages, layout repairs and publishing work.
   recent-updates page list each title once and link to its own work. Check the
   home latest/featured links, search and both prerendered and hydrated routes.
 
+For video works, use the verified Bilibili watch link and a local poster. Keep movie files and embedded film data out of both Pages and the material store. Public artwork and MOD packages use the dedicated site-downloads repository with immutable asset URLs; verify anonymous downloads and the assembled MOD hash before switching the site.
+
 For a game video, check the game project's playable deliveries as well as the
 Bilibili post. For an episode with an approved web game, wire online Play on the shelf and detail page and enter its own level. Offer verified standalone playable HTML on the shelf and detail page. Use same-site delivery, verify the saved file offline, and exclude source projects, source archives and game Releases. Keep the video-only choice for works delivered that way.
 Reverse Mario Mix follows Mario Mix's two-edition practice. The website uses the ordinary Mario edition, titled 反向混合马里奥. The separate Bilibili

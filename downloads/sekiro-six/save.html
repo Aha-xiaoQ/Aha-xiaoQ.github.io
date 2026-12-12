@@ -8,23 +8,48 @@ const status=document.querySelector('#status'),progress=document.querySelector('
 const english=new URLSearchParams(location.search).get('lang')==='en'||document.referrer.includes('lang=en')||localStorage.getItem('xiaoq-site-language')==='en';
 const t=(zh,en)=>english?en:zh;
 if(english){document.documentElement.lang='en';document.title=document.querySelector('h1').textContent='Little Six and the Giant Old Key MOD';save.textContent='Save ZIP';retry.textContent='Retry'}
-async function get(file){const r=await fetch(file);if(!r.ok)throw Error(r.status);return r}
+async function read(file,signal,cache='default'){
+ const response=await fetch(file,{signal,cache,credentials:'omit'});
+ if(!response.ok)throw Error(String(response.status));
+ return response;
+}
+async function verifiedPart(part,signal){
+ for(let attempt=0;attempt<3;attempt++){
+  try{
+   const response=await read(part.file,signal,attempt?'reload':'default');
+   const bytes=await response.arrayBuffer();
+   const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+   const hex=Array.from(digest,b=>b.toString(16).padStart(2,'0')).join('');
+   if(bytes.byteLength!==part.bytes||hex!==part.sha256)throw Error('checksum');
+   return new Blob([bytes]);
+  }catch(error){
+   if(signal.aborted||attempt===2)throw error;
+   await new Promise(resolve=>setTimeout(resolve,600*(attempt+1)));
+  }
+ }
+}
 async function prepare(){
+ const controller=new AbortController();
  retry.hidden=true;progress.value=0;status.textContent=t('正在准备 ZIP…','Preparing ZIP…');
  try{
-  const pack=await (await get('manifest.json')).json();
+  const pack=await (await read('manifest.json?v=e54624eac6c57ae8',controller.signal)).json();
   progress.max=pack.bytes;
-  const pieces=[];
-  for(const part of pack.parts){
-   const bytes=await (await get(part.file)).arrayBuffer();
-   const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
-   if(bytes.byteLength!==part.bytes||Array.from(digest,x=>x.toString(16).padStart(2,'0')).join('')!==part.sha256)throw Error('checksum');
-   pieces.push(new Blob([bytes]));progress.value+=part.bytes;
+  const pieces=new Array(pack.parts.length);
+  let next=0;
+  async function worker(){
+   while(next<pack.parts.length && !controller.signal.aborted){
+    const i=next++;
+    const piece=await verifiedPart(pack.parts[i],controller.signal);
+    if(controller.signal.aborted)return;
+    pieces[i]=piece;
+    progress.value+=piece.size;
+   }
   }
+  await Promise.all(Array.from({length:Math.min(3,pack.parts.length)},worker));
   const zip=new Blob(pieces,{type:'application/zip'});if(zip.size!==pack.bytes)throw Error('size');
   save.href=URL.createObjectURL(zip);save.download=pack.file;save.hidden=false;save.click();
   status.textContent=t('ZIP 已就绪。如果下载没有自动开始，请点「保存 ZIP」。','Ready. If the download did not start, select Save ZIP.');
- }catch{status.textContent=t('未能完成下载，请重试。','Download failed. Please retry.');retry.hidden=false}
+ }catch{controller.abort();status.textContent=t('未能完成下载，请重试。','Download failed. Please retry.');retry.hidden=false}
 }
 retry.onclick=prepare;prepare();
 </script></html>

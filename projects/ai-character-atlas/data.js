@@ -17,7 +17,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "claude-q-v1-main.webp",
-          "original": "originals/claude-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-q-v1-main.png",
           "dimensions": [
             1199,
             1312
@@ -27,14 +27,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "claude-q-v1-views-expressions.webp",
-            "original": "originals/claude-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/claude-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/claude-q-v1.zip",
         "bundleBytes": 4518587,
         "note": ""
       },
@@ -43,7 +43,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "claude-normal-v1-main.webp",
-          "original": "originals/claude-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-normal-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -53,14 +53,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "claude-normal-v1-views-expressions.webp",
-            "original": "originals/claude-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/claude-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/claude-normal-v1.zip",
         "bundleBytes": 4204722,
         "note": ""
       },
@@ -69,7 +69,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "claude-real-v10-main.webp",
-          "original": "originals/claude-real-v10-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-real-v10-main.png",
           "dimensions": [
             1312,
             1199
@@ -79,7 +79,7 @@ window.CAST = [
           {
             "label": "全身与服装",
             "preview": "claude-real-v10-fullbody.webp",
-            "original": "originals/claude-real-v10-fullbody.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-real-v10-fullbody.png",
             "dimensions": [
               1024,
               1536
@@ -88,7 +88,7 @@ window.CAST = [
           {
             "label": "正侧背视图",
             "preview": "claude-real-v10-views.webp",
-            "original": "originals/claude-real-v10-views.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-real-v10-views.png",
             "dimensions": [
               1536,
               1024
@@ -97,14 +97,14 @@ window.CAST = [
           {
             "label": "面部表情",
             "preview": "claude-real-v10-expressions.webp",
-            "original": "originals/claude-real-v10-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/claude-real-v10-expressions.png",
             "dimensions": [
               1448,
               1086
             ]
           }
         ],
-        "bundle": "downloads/claude-real-v10.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/claude-real-v10.zip",
         "bundleBytes": 9757459,
         "note": ""
       }
@@ -146,7 +146,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gpt-q-v1-main.webp",
-          "original": "originals/gpt-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-q-v1-main.png",
           "dimensions": [
             1254,
             1254
@@ -156,14 +156,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "gpt-q-v1-views-expressions.webp",
-            "original": "originals/gpt-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gpt-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gpt-q-v1.zip",
         "bundleBytes": 4649949,
         "note": ""
       },
@@ -172,7 +172,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gpt-normal-v2-main.webp",
-          "original": "originals/gpt-normal-v2-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-normal-v2-main.png",
           "dimensions": [
             1024,
             1536
@@ -182,14 +182,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "gpt-normal-v2-views-expressions.webp",
-            "original": "originals/gpt-normal-v2-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-normal-v2-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gpt-normal-v2.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gpt-normal-v2.zip",
         "bundleBytes": 4494396,
         "note": ""
       },
@@ -198,7 +198,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gpt-real-v2-main.webp",
-          "original": "originals/gpt-real-v2-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-real-v2-main.png",
           "dimensions": [
             1536,
             1024
@@ -208,14 +208,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "gpt-real-v2-views-expressions.webp",
-            "original": "originals/gpt-real-v2-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gpt-real-v2-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gpt-real-v2.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gpt-real-v2.zip",
         "bundleBytes": 5209560,
         "note": ""
       }
@@ -257,7 +257,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "deepseek-q-v1-main.webp",
-          "original": "originals/deepseek-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-q-v1-main.png",
           "dimensions": [
             1149,
             1369
@@ -267,14 +267,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "deepseek-q-v1-views-expressions.webp",
-            "original": "originals/deepseek-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/deepseek-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/deepseek-q-v1.zip",
         "bundleBytes": 4224041,
         "note": ""
       },
@@ -283,7 +283,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "deepseek-normal-v1-main.webp",
-          "original": "originals/deepseek-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-normal-v1-main.png",
           "dimensions": [
             941,
             1672
@@ -293,14 +293,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "deepseek-normal-v1-views-expressions.webp",
-            "original": "originals/deepseek-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/deepseek-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/deepseek-normal-v1.zip",
         "bundleBytes": 4112175,
         "note": ""
       },
@@ -309,7 +309,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "deepseek-real-v1-main.webp",
-          "original": "originals/deepseek-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-real-v1-main.png",
           "dimensions": [
             941,
             1672
@@ -319,7 +319,7 @@ window.CAST = [
           {
             "label": "多视角设定",
             "preview": "deepseek-real-v1-views.webp",
-            "original": "originals/deepseek-real-v1-views.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-real-v1-views.png",
             "dimensions": [
               1086,
               1448
@@ -328,14 +328,14 @@ window.CAST = [
           {
             "label": "背面与表情",
             "preview": "deepseek-real-v1-back-expressions.webp",
-            "original": "originals/deepseek-real-v1-back-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/deepseek-real-v1-back-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/deepseek-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/deepseek-real-v1.zip",
         "bundleBytes": 7012011,
         "note": ""
       }
@@ -380,7 +380,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "doubao-q-v1-main.webp",
-          "original": "originals/doubao-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-q-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -390,14 +390,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "doubao-q-v1-views-expressions.webp",
-            "original": "originals/doubao-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/doubao-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/doubao-q-v1.zip",
         "bundleBytes": 3599207,
         "note": ""
       },
@@ -406,7 +406,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "doubao-normal-v1-main.webp",
-          "original": "originals/doubao-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-normal-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -416,14 +416,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "doubao-normal-v1-views-expressions.webp",
-            "original": "originals/doubao-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/doubao-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/doubao-normal-v1.zip",
         "bundleBytes": 3343130,
         "note": ""
       },
@@ -432,7 +432,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "doubao-real-v4-main.webp",
-          "original": "originals/doubao-real-v4-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-real-v4-main.png",
           "dimensions": [
             1536,
             1024
@@ -442,14 +442,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "doubao-real-v4-views-expressions.webp",
-            "original": "originals/doubao-real-v4-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/doubao-real-v4-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/doubao-real-v4.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/doubao-real-v4.zip",
         "bundleBytes": 4327328,
         "note": ""
       }
@@ -492,7 +492,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gemini-q-v1-main.webp",
-          "original": "originals/gemini-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-q-v1-main.png",
           "dimensions": [
             1254,
             1254
@@ -502,14 +502,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "gemini-q-v1-views-expressions.webp",
-            "original": "originals/gemini-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gemini-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gemini-q-v1.zip",
         "bundleBytes": 4682149,
         "note": ""
       },
@@ -518,7 +518,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gemini-normal-v1-main.webp",
-          "original": "originals/gemini-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-normal-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -528,14 +528,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "gemini-normal-v1-views-expressions.webp",
-            "original": "originals/gemini-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gemini-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gemini-normal-v1.zip",
         "bundleBytes": 3992354,
         "note": ""
       },
@@ -544,7 +544,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "gemini-real-v1-main.webp",
-          "original": "originals/gemini-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-real-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -554,7 +554,7 @@ window.CAST = [
           {
             "label": "多视角设定",
             "preview": "gemini-real-v1-views.webp",
-            "original": "originals/gemini-real-v1-views.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-real-v1-views.png",
             "dimensions": [
               1024,
               1536
@@ -563,14 +563,14 @@ window.CAST = [
           {
             "label": "背面与表情",
             "preview": "gemini-real-v1-back-expressions.webp",
-            "original": "originals/gemini-real-v1-back-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/gemini-real-v1-back-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/gemini-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/gemini-real-v1.zip",
         "bundleBytes": 7662314,
         "note": ""
       }
@@ -612,7 +612,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "kimi-q-v1-main.webp",
-          "original": "originals/kimi-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-q-v1-main.png",
           "dimensions": [
             1254,
             1254
@@ -622,14 +622,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "kimi-q-v1-views-expressions.webp",
-            "original": "originals/kimi-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/kimi-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/kimi-q-v1.zip",
         "bundleBytes": 4719828,
         "note": ""
       },
@@ -638,7 +638,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "kimi-normal-v1-main.webp",
-          "original": "originals/kimi-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-normal-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -648,14 +648,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "kimi-normal-v1-views-expressions.webp",
-            "original": "originals/kimi-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/kimi-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/kimi-normal-v1.zip",
         "bundleBytes": 4454168,
         "note": "多视角页展示未持笛状态；长笛外观与握持请参考主图。"
       },
@@ -664,7 +664,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "kimi-real-v1-main.webp",
-          "original": "originals/kimi-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-real-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -674,7 +674,7 @@ window.CAST = [
           {
             "label": "多视角设定",
             "preview": "kimi-real-v1-views.webp",
-            "original": "originals/kimi-real-v1-views.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-real-v1-views.png",
             "dimensions": [
               1024,
               1536
@@ -683,14 +683,14 @@ window.CAST = [
           {
             "label": "背面与表情",
             "preview": "kimi-real-v1-back-expressions.webp",
-            "original": "originals/kimi-real-v1-back-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/kimi-real-v1-back-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/kimi-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/kimi-real-v1.zip",
         "bundleBytes": 7634893,
         "note": ""
       }
@@ -732,7 +732,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "grok-q-v1-main.webp",
-          "original": "originals/grok-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-q-v1-main.png",
           "dimensions": [
             1086,
             1448
@@ -742,14 +742,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "grok-q-v1-views-expressions.webp",
-            "original": "originals/grok-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/grok-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/grok-q-v1.zip",
         "bundleBytes": 4356930,
         "note": ""
       },
@@ -758,7 +758,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "grok-normal-v1-main.webp",
-          "original": "originals/grok-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-normal-v1-main.png",
           "dimensions": [
             937,
             1678
@@ -768,14 +768,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "grok-normal-v1-views-expressions.webp",
-            "original": "originals/grok-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/grok-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/grok-normal-v1.zip",
         "bundleBytes": 4599196,
         "note": ""
       },
@@ -784,7 +784,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "grok-real-v4-main.webp",
-          "original": "originals/grok-real-v4-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-real-v4-main.png",
           "dimensions": [
             1199,
             1312
@@ -794,7 +794,7 @@ window.CAST = [
           {
             "label": "全身与服装",
             "preview": "grok-real-v4-fullbody.webp",
-            "original": "originals/grok-real-v4-fullbody.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-real-v4-fullbody.png",
             "dimensions": [
               1024,
               1536
@@ -803,14 +803,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "grok-real-v4-views-expressions.webp",
-            "original": "originals/grok-real-v4-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/grok-real-v4-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/grok-real-v4.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/grok-real-v4.zip",
         "bundleBytes": 7484293,
         "note": ""
       }
@@ -852,7 +852,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "glm-q-v1-main.webp",
-          "original": "originals/glm-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-q-v1-main.png",
           "dimensions": [
             1090,
             1443
@@ -862,14 +862,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "glm-q-v1-views-expressions.webp",
-            "original": "originals/glm-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/glm-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/glm-q-v1.zip",
         "bundleBytes": 4258423,
         "note": ""
       },
@@ -878,7 +878,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "glm-normal-v1-main.webp",
-          "original": "originals/glm-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-normal-v1-main.png",
           "dimensions": [
             941,
             1672
@@ -888,14 +888,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "glm-normal-v1-views-expressions.webp",
-            "original": "originals/glm-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/glm-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/glm-normal-v1.zip",
         "bundleBytes": 4136505,
         "note": ""
       },
@@ -904,7 +904,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "glm-real-v1-main.webp",
-          "original": "originals/glm-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-real-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -914,14 +914,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "glm-real-v1-views-expressions.webp",
-            "original": "originals/glm-real-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/glm-real-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/glm-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/glm-real-v1.zip",
         "bundleBytes": 4569129,
         "note": ""
       }
@@ -963,7 +963,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "qwen-q-v1-main.webp",
-          "original": "originals/qwen-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-q-v1-main.png",
           "dimensions": [
             1074,
             1464
@@ -973,14 +973,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "qwen-q-v1-views-expressions.webp",
-            "original": "originals/qwen-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/qwen-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/qwen-q-v1.zip",
         "bundleBytes": 4261259,
         "note": ""
       },
@@ -989,7 +989,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "qwen-normal-v1-main.webp",
-          "original": "originals/qwen-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-normal-v1-main.png",
           "dimensions": [
             937,
             1678
@@ -999,14 +999,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "qwen-normal-v1-views-expressions.webp",
-            "original": "originals/qwen-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/qwen-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/qwen-normal-v1.zip",
         "bundleBytes": 4330521,
         "note": ""
       },
@@ -1015,7 +1015,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "qwen-real-v1-main.webp",
-          "original": "originals/qwen-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-real-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -1025,14 +1025,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "qwen-real-v1-views-expressions.webp",
-            "original": "originals/qwen-real-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/qwen-real-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/qwen-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/qwen-real-v1.zip",
         "bundleBytes": 4872547,
         "note": ""
       }
@@ -1074,7 +1074,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "minimax-q-v1-main.webp",
-          "original": "originals/minimax-q-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-q-v1-main.png",
           "dimensions": [
             1086,
             1448
@@ -1084,14 +1084,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "minimax-q-v1-views-expressions.webp",
-            "original": "originals/minimax-q-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-q-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/minimax-q-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/minimax-q-v1.zip",
         "bundleBytes": 3853094,
         "note": ""
       },
@@ -1100,7 +1100,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "minimax-normal-v1-main.webp",
-          "original": "originals/minimax-normal-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-normal-v1-main.png",
           "dimensions": [
             937,
             1678
@@ -1110,14 +1110,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "minimax-normal-v1-views-expressions.webp",
-            "original": "originals/minimax-normal-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-normal-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/minimax-normal-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/minimax-normal-v1.zip",
         "bundleBytes": 3706845,
         "note": ""
       },
@@ -1126,7 +1126,7 @@ window.CAST = [
         "main": {
           "label": "主形象",
           "preview": "minimax-real-v1-main.webp",
-          "original": "originals/minimax-real-v1-main.png",
+          "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-real-v1-main.png",
           "dimensions": [
             1024,
             1536
@@ -1136,14 +1136,14 @@ window.CAST = [
           {
             "label": "多视角与表情",
             "preview": "minimax-real-v1-views-expressions.webp",
-            "original": "originals/minimax-real-v1-views-expressions.png",
+            "original": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/originals/minimax-real-v1-views-expressions.png",
             "dimensions": [
               1536,
               1024
             ]
           }
         ],
-        "bundle": "downloads/minimax-real-v1.zip",
+        "bundle": "https://raw.githubusercontent.com/Aha-xiaoQ/site-downloads/501d1aff6e9e03fd483954c3f419284592a10384/ai-character-atlas/downloads/minimax-real-v1.zip",
         "bundleBytes": 4285494,
         "note": ""
       }

@@ -24,6 +24,7 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
 .reference-panel>div{font-size:10px;letter-spacing:.06em}.drawer{z-index:20;border-radius:10px}.dock{border-radius:10px;box-shadow:0 12px 50px #0008}.intro{left:5vw;bottom:180px;background:#10100ee8;border:1px solid #fff2;border-radius:10px;padding:24px;max-width:305px}.intro h2{font-size:30px}.intro p{color:#bab6ac}
 @media(max-width:650px){.reference-panel{display:none!important}.intro{left:20px;right:20px;max-width:none;bottom:190px;padding:18px}.intro h2{font-size:24px}.controlrow{gap:6px}.segmented{width:100%;justify-content:space-between;order:5}.segmented button{font-size:10px;padding:6px 7px}.drawer{bottom:166px}.dock{bottom:12px}.track small{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pixel-inspector{top:auto;bottom:172px;max-height:39vh}}
 
+.film-link{display:inline-block;color:inherit;padding:.6em;text-underline-offset:.22em}[hidden]{display:none!important}
 </style>
 <style>.mode{white-space:nowrap}#track-meta{max-width:100%;overflow:hidden;text-overflow:ellipsis}.modes{flex-wrap:wrap}.reference-panel{z-index:8}
 /* R9 viewing hierarchy: stage on the left, source + controller in one rail. */
@@ -33,14 +34,9 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
 .reference-panel>div{font-size:10px;letter-spacing:.06em}.drawer{z-index:20;border-radius:10px}.dock{border-radius:10px;box-shadow:0 12px 50px #0008}.intro{left:5vw;bottom:180px;background:#10100ee8;border:1px solid #fff2;border-radius:10px;padding:24px;max-width:305px}.intro h2{font-size:30px}.intro p{color:#bab6ac}
 @media(max-width:650px){.reference-panel{display:none!important}.intro{left:20px;right:20px;max-width:none;bottom:190px;padding:18px}.intro h2{font-size:24px}.controlrow{gap:6px}.segmented{width:100%;justify-content:space-between;order:5}.segmented button{font-size:10px;padding:6px 7px}.drawer{bottom:166px}.dock{bottom:12px}.track small{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pixel-inspector{top:auto;bottom:172px;max-height:39vh}}
 
-</style><style>.reference-panel{top:var(--reference-top,110px)!important} .topbar{z-index:20} @media(max-width:650px){.topbar .subtitle{display:none}}</style><link rel="preload" as="fetch" href="spectrum-keys.bin" crossorigin>
-<link rel="preload" as="fetch" href="source.mp4" crossorigin>
-<link rel="preload" as="fetch" href="optics.wasm" crossorigin>
-<link rel="preload" as="fetch" href="lightbox.m4a" crossorigin>
-<link rel="preload" as="fetch" href="chip.flac" crossorigin>
-<link rel="preload" as="fetch" href="eight.flac" crossorigin>
-<link rel="preload" as="fetch" href="evolution.flac" crossorigin>
-<link rel="preload" as="fetch" href="evolution-keys.bin" crossorigin>
+.film-link{display:inline-block;color:inherit;padding:.6em;text-underline-offset:.22em}[hidden]{display:none!important}
+</style><style>.reference-panel{top:var(--reference-top,110px)!important} .topbar{z-index:20} @media(max-width:650px){.topbar .subtitle{display:none}}.film-link{display:inline-block;color:inherit;padding:.6em;text-underline-offset:.22em}[hidden]{display:none!important}
+</style><link rel="preload" as="fetch" href="optics.wasm" crossorigin>
 </head><body>
 <main style="display:contents" aria-label="光场织机交互动画">
 <canvas id="stage" aria-label="光场织机三维画面"></canvas>
@@ -49,7 +45,7 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
   <div class="identity"><svg class="symbol" viewBox="0 0 28 36" fill="none" aria-hidden="true"><path d="M4 4v13l10 14 10-14V4M14 4v27M4 17h20" stroke="currentColor" stroke-width="1.2"/><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="14" cy="4" r="2" fill="currentColor"/><circle cx="24" cy="4" r="2" fill="currentColor"/></svg><div><h1>光场织机</h1><small>LIGHT LOOM</small></div></div>
   <div class="top-actions"><span class="local-badge">仅在本地处理</span><button id="import-video" class="primary"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>导入视频</button><button id="settings" class="icon" aria-label="打开设置" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 4v4M16 10v4M10 16v4"/></svg></button></div>
 </header>
-<section id="intro" class="intro"><div class="eyebrow">影像 × 光路 × 声音</div><h2>把影像，<br>织成光。</h2><p>看一束光落下，看一幅影绘出现。<br>也可以把你自己的视频放进来。</p><button id="start" class="primary">开始播放 <svg viewBox="0 0 24 24"><path d="m9 5 10 7-10 7z"/></svg></button></section>
+<section id="intro" class="intro"><div class="eyebrow">影像 × 光路 × 声音</div><h2>把影像，<br>织成光。</h2><p>探索放映室的光路，或导入本地视频，让微镜跟随画面变化。</p><button id="start" class="primary">探索放映室 <svg viewBox="0 0 24 24"><path d="m9 5 10 7-10 7z"/></svg></button> <a class="film-link" href="https://www.bilibili.com/video/BV15pao6iEzF/" target="_blank" rel="noopener noreferrer">在 B 站观看 MV ↗</a></section>
 <aside id="drawer" class="drawer hidden" aria-label="光场设置">
  <div class="drawerhead"><h2>光场设置</h2><button id="close-settings" aria-label="关闭设置">×</button></div>
  <section class="section"><h3>画面</h3><div class="setting"><label for="evolve-quality">随时间提升像素</label><input id="evolve-quality" type="checkbox" checked></div><div class="setting"><label for="verification-shots">手动光路检查</label><input id="verification-shots" type="checkbox"></div>
@@ -66,7 +62,7 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
   <button id="import-audio" class="wide">替换独立音轨</button><div class="source-name" id="audio-name">使用视频内音轨</div>
   <div id="external-audio-settings" class="hidden"><div class="setting"><label for="offset">音轨偏移 / 毫秒</label><input id="offset" type="number" min="-600000" max="600000" step="10" value="0"></div><p class="note">正值跳过音轨开头；负值让音轨延后。只保留与视频对应的时段。</p><button id="clear-audio" class="wide">恢复视频原音轨</button></div>
  </section>
- <section class="section"><h3>媒体</h3><button id="restore-builtin" class="wide">恢复内置 Bad Apple</button></section>
+ <section class="section"><h3>媒体</h3><button id="restore-builtin" class="wide">恢复已导入的 Bad Apple</button></section>
  <section class="section"><h3>放映光束</h3><div class="setting"><label for="beam-style">显影方式</label><select id="beam-style"><option value="cinema">薄雾放映 · 丁达尔感</option><option value="lines">精简白线</option></select></div><div class="setting"><label for="haze">薄雾可见度</label><output id="haze-value">100%</output></div><input id="haze" type="range" min="0" max="1.8" step=".05" value="1" aria-label="薄雾可见度"><p class="note">沿已求解光路绘制连续散射感；位置和亮暗受实际像素控制。软晕是近似可视化，并非全场景体积光追。小窗传输像素数据，不发射成像光。白光经准直照明、微镜调制、投影透镜和折转镜到达幕面。</p></section><section class="section"><h3>导出</h3><div class="actionline"><button id="snapshot">保存画面</button><button id="record">录制画面</button></div><p class="note">导出不含界面。录制是实时录制，格式和帧率取决于当前浏览器与设备。</p></section>
  <section class="section"><h3>固定像素 · 单点追踪</h3><button id="pattern-test" class="wide">13 点十字 · 光路验证</button><button id="inspect-center" class="wide">打开像素检查器</button><p class="note">直接点击大画面，追踪该源像素的微镜、孔径和落点。选中地址不会随亮区重新分配。</p></section>
 <section class="section"><h3>投影光学</h3><div class="setting"><label for="focus-control">焦距偏移 / 相对单位</label></div><input id="focus-control" type="range" min="-.12" max=".12" step=".002" value="0"><div class="setting"><label for="aperture-control">投影孔径半径</label></div><input id="aperture-control" type="range" min=".20" max=".50" step=".01" value=".50"><p class="note">调焦与孔径改变光线方向和入光范围。零偏移对应 10 倍的共轭投影。</p></section>
@@ -77,7 +73,7 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
 <footer class="dock">
  <div class="seekline"><input id="seek" type="range" min="0" max="219" step=".01" value="0" aria-label="播放进度"><span id="audio-epoch" style="font-size:11px;white-space:nowrap;color:#bababa"></span><span id="time" class="time">00:00 / 03:39</span></div>
  <div class="controlrow"><button id="play" class="primary play" aria-label="播放"><svg viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z"/></svg></button><button id="back" class="icon secondary" aria-label="后退五秒"><svg viewBox="0 0 24 24"><path d="M5 7a8 8 0 1 1-1 9M5 3v5h5"/></svg></button>
-  <div class="track"><strong id="track-name">Bad Apple!!</strong><small id="track-meta">高清原片 · 等待载入</small></div>
+  <div class="track"><strong id="track-name">Bad Apple!!</strong><small id="track-meta">微镜光路</small></div>
   <div class="segmented" aria-label="声音模式"><button id="original-mode" class="active">原音</button><button id="piano-mode">旧光匣</button><button id="evolution-mode" class="mode">进化演出</button><button id="eight-mode" class="mode">8-bit 复音</button><button id="chip-mode">单音</button></div>
   <select id="speed" class="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select><span class="divider"></span>
   <button id="toggle-comparison" class="minor active secondary">小窗</button><span class="spacer-mobile"></span><button id="clean" class="minor clean-button">纯净<span class="optional">画面</span></button><button id="fullscreen" class="icon full-button" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
@@ -86,7 +82,7 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
 <button id="exit-clean" class="exit-clean">显示控制 · H</button>
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 <div id="dropzone" class="dropzone hidden"><b>放入你的影像</b><p>视频与独立音轨都在本地处理</p></div>
-<div id="loader" class="loader"><div class="spinner"></div><h2>光场织机</h2><p id="load-status">正在载入内置高清原片…</p></div>
+<div id="loader" class="loader"><div class="spinner"></div><h2>光场织机</h2><p id="load-status">正在打开放映室…</p></div>
 <dialog id="about-dialog"><h2>R9.1 · 放映室进化</h2>
 <h3>六个阶段，一条歌曲时钟</h3><p>48×36、96×72、180×135、360×270、540×405、720×540，各 36.5 秒。黑白影绘经灰度重绘进入彩色，最后换为 MMD 渲染视频。MMD 是普通二维显示，不是双目立体，也不需要眼镜。16:9 片源完整居中保留，不裁切人物。</p>
 <h3>转场与中段观察</h3><p>108.7–110.3 秒为黑白到灰度重绘交接，145–147 秒逐渐恢复颜色，181.7–183.3 秒切换 MMD。90–109 秒可以观察微镜特写。手动光路检查位于设置中。</p>
@@ -98,7 +94,6 @@ body{background:#0b0b0a}.identity h1{letter-spacing:.12em}.identity small{color:
 <input id="video-file" type="file" accept="video/*,.mkv,.avi,.mov,.mp4,.m4v,.webm,.ogv" hidden><input id="audio-file" type="file" accept="audio/*,.m4a,.mp3,.wav,.flac,.ogg,.aac" hidden>
 <video id="media" playsinline preload="auto" aria-hidden="true" style="position:fixed;width:2px;height:2px;left:0;top:0;opacity:.001;pointer-events:none;z-index:-1"></video><audio id="synth-audio" preload="auto" style="display:none"></audio><audio id="external-audio" preload="auto" style="display:none"></audio>
 <script id="spectrum-keyframes" type="application/octet-stream"></script>
-<script id="builtin-media" type="application/octet-stream"></script>
 <script id="builtin-wasm" type="application/octet-stream"></script>
 <script id="eight-audio" type="application/octet-stream"></script>
 <script id="evolution-audio" type="application/octet-stream"></script>
@@ -895,8 +890,8 @@ LoomScene.prototype.drawMacro=function(f,t,opts){
 </script><script>'use strict';
 (()=>{
 const $=id=>document.getElementById(id),video=$('media'),external=$('external-audio'),synthMedia=$('synth-audio'),scene=new LoomScene($('stage'));
-let field={N:0,fw:0,fh:0,rw:0,rh:0,ready:false},ready=false,playing=false,firstPlay=true,isBuiltin=true,duration=219,sourceName='Bad Apple · 放映室进化',videoURL=null,audioURL=null,builtinURL=null;
-let hasExternal=false,offset=0,mode='evolution',fault=0,lamp=true,clean=false,quality='e48',followColor=true,showReference=false,showRays=true,camera='stage',showIncident=true,showNormals=true,beamStyle='cinema',cutaway=true,haze=1;
+let field={N:0,fw:0,fh:0,rw:0,rh:0,ready:false},ready=false,playing=false,firstPlay=true,isBuiltin=false,duration=0,sourceName='微镜光路',videoURL=null,audioURL=null,builtinURL=null;
+let hasExternal=false,offset=0,mode='original',fault=0,lamp=true,clean=false,quality='e48',followColor=true,showReference=false,showRays=true,camera='stage',showIncident=true,showNormals=true,beamStyle='cinema',cutaway=true,haze=1;
 let pixelEvolution=true,verificationShots=false,showArrayPanel=true,eightURL=null,evolutionURL=null,eightEvents=[],evolutionKeys=null,timeline=null,proofLast=null,proofSelection=null;
 let stoppedAt=0,ending=false,endingClock=0,dirty=true,lastCaptureClock=-1e6,sourceTime=0,lastPaint=0,fps=60,draws=0,performanceStart=performance.now(),toastTimer;
 const audioSettings=JSON.parse(document.getElementById('audio-settings').textContent);
@@ -922,7 +917,7 @@ function setDrawer(v){$('drawer').classList.toggle('hidden',!v);$('settings').se
 function positionReference(){const h=document.querySelector('.topbar').getBoundingClientRect();document.documentElement.style.setProperty('--reference-top',Math.ceil(h.bottom+16)+'px');$('reference-panel').classList.toggle('hidden',!showReference||!ready||camera==='macro');}
 function updateLabels(){positionReference();if(field.ready){$('mirror-count-note').textContent=`${field.fw} × ${field.fh} = ${field.N.toLocaleString()} 个真实控制地址。每镜 5 条采样线不增加分辨率。右下角为全阵列曝光平均；M 键进入局部特写。`;$('reference-size').textContent=`${reference.width}×${reference.height}`;}const t=mediaTime();if(timeline&&mode==='evolution'){$('audio-epoch').textContent=timeline.audio.find(a=>t>=a.start&&t<a.end)?.label||'熄灯';}else $('audio-epoch').textContent='';$('time').textContent=`${timecode(Math.min(t,duration))} / ${timecode(duration)}`;if(!scrubbing)$('seek').value=Math.min(t,duration);
  $('play').innerHTML=playing?'<svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>':'<svg viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z"/></svg>';$('play').setAttribute('aria-label',playing?'暂停':'播放');
- $('track-name').textContent=sourceName;$('track-meta').textContent=ready?`${video.videoWidth} × ${video.videoHeight} · ${isBuiltin?'内置高清原片':'本地视频'} · ${mode==='evolution'?'像素与声音逐段进化':mode==='eight'?'8-bit·脉冲与三角波':mode==='piano'?'光匣·事件联动':mode==='chip'?'芯片·同一乐谱':'原音·不伪造键谱'}`:'正在载入…';
+ $('track-name').textContent=sourceName;$('track-meta').textContent=ready?`${video.videoWidth} × ${video.videoHeight} · ${isBuiltin?'Bad Apple!!':'本地视频'} · ${mode==='evolution'?'像素与声音逐段进化':mode==='eight'?'8-bit·脉冲与三角波':mode==='piano'?'光匣·事件联动':mode==='chip'?'芯片·同一乐谱':'原音·不伪造键谱'}`:'导入本地视频即可播放';
  $('details').textContent=`${field.N.toLocaleString()} 个固定地址微镜 × 5 条孔径采样光线；${field.rw} × ${field.rh} 光斑缓冲。几何只在调焦、调光圈、偏转或换尺寸时更新；每个新解码帧重新累积光斑。`;
 }
 function decode64(text,type){const bin=atob(text.trim()),parts=[];for(let pos=0;pos<bin.length;pos+=1024*1024){const s=bin.slice(pos,pos+1024*1024),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);parts.push(a);}return new Blob(parts,{type});}
@@ -1031,7 +1026,7 @@ function updateNotes(t){
  if(!playing){notes.fill(0);return;}
  if(analyser&&mode==='piano'){analyser.getFloatFrequencyData(audioData);let peak=.01;const temp=new Float32Array(72),df=context.sampleRate/analyser.fftSize;for(let n=0;n<61;n++){const f=440*2**((n+36-69)/12),bin=f/df;let sum=0,w=0;for(let j=Math.max(1,Math.floor(bin-1));j<=Math.min(audioData.length-1,Math.ceil(bin+1));j++){let ww=Math.exp(-.5*((j-bin)/.70)**2);sum+=Math.pow(10,audioData[j]/20)*ww;w+=ww;}temp[n]=sum/(w||1);peak=Math.max(peak,temp[n]);}liveScale=Math.max(.01,peak,liveScale*.996);for(let n=0;n<61;n++)temp[n]=Math.min(1,temp[n]/liveScale);livePlucks(temp);}}
 let playEpoch=0;
-async function play(){if(!ready)return;const ticket=++playEpoch;playing=true;updateLabels();try{await ensureAudio();if(ticket!==playEpoch)return;if(firstPlay||ending||stoppedAt>=duration||video.currentTime>=duration-.03){stoppedAt=0;video.currentTime=0;ending=false;firstPlay=false;lamp=true;$('lamp').textContent='熄灭光场';}
+async function play(){if(!ready){$('video-file').click();return;}const ticket=++playEpoch;playing=true;updateLabels();try{await ensureAudio();if(ticket!==playEpoch)return;if(firstPlay||ending||stoppedAt>=duration||video.currentTime>=duration-.03){stoppedAt=0;video.currentTime=0;ending=false;firstPlay=false;lamp=true;$('lamp').textContent='熄灭光场';}
  playing=true;await prepareBuiltinSynth();if(ticket!==playEpoch||!playing)return;$('intro').classList.add('hidden');applyAudioRouting();await Promise.all([video.play(),...(usingBuiltinSynth()?[synthMedia.play()]:[])]);if(ticket!==playEpoch||!playing){video.pause();synthMedia.pause();return;}syncExternal(true);syncSynth(false);dirty=true;updateLabels();
  }catch(e){if(ticket!==playEpoch)return;playing=false;applyAudioRouting();notify('播放未启动，请再点击一次播放；也可以重新导入兼容格式。');console.error(e);}}
 function pause(){playEpoch++;invalidateWorker();playing=false;video.pause();external.pause();synthMedia.pause();if(ready&&!ending&&stoppedAt<duration)captureFrame(video.currentTime);applyAudioRouting();for(let n=0;n<72;n++)if(context)targetParam(oscillators[n].gain.gain,0);dirty=true;updateLabels();}
@@ -1040,14 +1035,30 @@ function finish(){if(ending||stoppedAt>=duration)return;playEpoch++;invalidateWo
 video.addEventListener('ended',finish);video.addEventListener('seeked',()=>{captureFrame(video.currentTime);syncExternal(true);syncSynth(true);dirty=true;});video.addEventListener('error',()=>{if(ready){pause();notify('媒体读取中断，请重新选择文件。',6000);}});
 async function validateFile(file,kind){if(!file||file.size===0)throw new Error('文件为空。');const url=URL.createObjectURL(file),probe=document.createElement(kind);probe.preload='auto';const p=onceMedia(probe,'loadeddata',20000);probe.src=url;
  try{await p;if(!Number.isFinite(probe.duration)||probe.duration<=0)throw new Error('无法读取有效的媒体时长。');if(kind==='video'&&(!probe.videoWidth||!probe.videoHeight))throw new Error('该文件没有可用的视频轨道。');return url;}catch(e){URL.revokeObjectURL(url);throw e;}finally{probe.removeAttribute('src');probe.load();}}
-async function importVideo(file){if(!file)return;notify('正在读取本地视频…',18000);let url;
+async function importVideo(file){if(!file || !await roomLoaded)return;notify('正在读取本地视频…',18000);let url;
  try{url=await validateFile(file,'video');if(recording)stopRecording();pause();ready=false;const old=videoURL;const p=onceMedia(video,'loadeddata');video.src=url;await p;videoURL=url;isBuiltin=false;if(['chip','eight','evolution'].includes(mode)){mode='original';for(const kind of ['chip','eight','evolution','piano'])$(kind+'-mode').classList.remove('active');$('original-mode').classList.add('active');}duration=video.duration;sourceName=file.name;ending=false;stoppedAt=0;firstPlay=false;lamp=true;fault=0;$('fault').value=0;$('fault-label').textContent='0.00°';$('lamp').textContent='熄灭光场';resetBuffers();ready=true;$('loader').classList.add('hidden');
-  if(old&&old!==builtinURL)URL.revokeObjectURL(old);clearAudio(false);$('seek').max=duration;$('intro').classList.add('hidden');captureFrame(0);updateLabels();notify(`已载入：${file.name}。文件不会上传。`);dirty=true;
+  if(old&&old!==builtinURL)URL.revokeObjectURL(old);clearAudio(false);$('seek').disabled=false;$('back').disabled=false;$('seek').max=duration;$('intro').classList.add('hidden');captureFrame(0);updateLabels();dirty=true;
+   setScoreControls(false);
+   if (file.size === 65928474 && crypto.subtle) {
+     const digest = await crypto.subtle.digest('SHA-256', await file.arrayBuffer());
+     const hash = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
+     if (hash === '154c164aae492765b0eb3d896892aac9a520d395d88fe2c4b030780ee61739bf' && url === videoURL) {
+       try {
+         await loadScore();
+         if (url !== videoURL) return;
+         if (builtinURL && builtinURL !== url) URL.revokeObjectURL(builtinURL);
+         builtinURL=url;isBuiltin=true;setScoreControls(true);
+         mode='evolution';$('original-mode').classList.remove('active');$('evolution-mode').classList.add('active');
+         pixelEvolution=true;$('evolve-quality').checked=true;updateEvolutionQuality(0);updateLabels();
+       } catch { notify('配套音轨暂时无法载入，可以继续使用视频原音。'); return; }
+     }
+   }
+   notify(`已载入：${file.name}。文件不会上传。`);
  }catch(e){if(url&&url!==videoURL)URL.revokeObjectURL(url);ready=!!video.videoWidth;notify(e.message||'导入失败，请换用兼容编码。',6500);console.error(e);}}
 async function importAudio(file){if(!file)return;let url;
  try{url=await validateFile(file,'audio');const old=audioURL;const p=onceMedia(external,'loadeddata');external.src=url;await p;audioURL=url;hasExternal=true;if(['chip','eight','evolution'].includes(mode))switchMode('original');offset=0;$('offset').value=0;$('audio-name').textContent=file.name;$('external-audio-settings').classList.remove('hidden');await ensureAudio();syncExternal(true);if(old)URL.revokeObjectURL(old);notify('独立音轨已载入；可在设置中调整毫秒偏移。');
  }catch(e){if(url&&url!==audioURL)URL.revokeObjectURL(url);notify(e.message||'音轨导入失败。',6000);}}
-async function restoreBuiltin(){if(!builtinURL)return;pause();ready=false;const old=videoURL;try{const p=onceMedia(video,'loadeddata');video.src=builtinURL;await p;videoURL=builtinURL;isBuiltin=true;sourceName='Bad Apple · 放映室进化';duration=219;ending=false;stoppedAt=0;firstPlay=false;fault=0;lamp=true;$('fault').value=0;$('fault-label').value='0.00°';$('lamp').textContent='熄灭光场';clearAudio(false);resetBuffers();ready=true;$('seek').max=duration;await prepareBuiltinSynth();captureFrame(0);if(old&&old!==builtinURL)URL.revokeObjectURL(old);updateLabels();dirty=true;notify('已恢复内置高清 Bad Apple。');}catch(e){notify(e.message);ready=!!video.videoWidth;}}
+async function restoreBuiltin(){if(!builtinURL)return;pause();ready=false;const old=videoURL;try{const p=onceMedia(video,'loadeddata');video.src=builtinURL;await p;videoURL=builtinURL;isBuiltin=true;setScoreControls(true);sourceName='Bad Apple · 放映室进化';duration=219;ending=false;stoppedAt=0;firstPlay=false;fault=0;lamp=true;$('fault').value=0;$('fault-label').value='0.00°';$('lamp').textContent='熄灭光场';clearAudio(false);resetBuffers();ready=true;$('seek').max=duration;await prepareBuiltinSynth();captureFrame(0);if(old&&old!==builtinURL)URL.revokeObjectURL(old);updateLabels();dirty=true;notify('已恢复本地 Bad Apple 影像。');}catch(e){notify(e.message);ready=!!video.videoWidth;}}
 function clearAudio(message=true){hasExternal=false;externalEnabled=false;external.pause();external.removeAttribute('src');external.load();if(audioURL)URL.revokeObjectURL(audioURL);audioURL=null;offset=0;$('offset').value=0;$('audio-name').textContent='使用视频内音轨';$('external-audio-settings').classList.add('hidden');applyAudioRouting();if(message)notify('已恢复视频原音轨。');}
 async function switchMode(next){
  if(['chip','eight','evolution'].includes(next)&&(!isBuiltin||hasExternal)){notify('经典芯片是内置 Bad Apple 的原版代码乐谱；导入其他媒体请用光匣或原音。',6000);return false;}
@@ -1074,10 +1085,11 @@ function loop(now){const dt=lastPaint?now-lastPaint:16.7;lastPaint=now;
  if(now-performanceStart>1000){drawFPS=draws*1000/(now-performanceStart);draws=0;performanceStart=now;updateLabels();}
  requestAnimationFrame(loop);
 }
-$('play').onclick=()=>playing?pause():play();$('start').onclick=play;$('back').onclick=()=>seek(video.currentTime-5);$('import-video').onclick=()=>$('video-file').click();$('video-file').onchange=e=>{importVideo(e.target.files[0]);e.target.value='';};$('import-audio').onclick=()=>$('audio-file').click();$('audio-file').onchange=e=>{importAudio(e.target.files[0]);e.target.value='';};$('clear-audio').onclick=()=>clearAudio();$('restore-builtin').onclick=restoreBuiltin;
+$('play').onclick=()=>playing?pause():play();$('start').onclick=()=>$('intro').classList.add('hidden');$('back').onclick=()=>seek(video.currentTime-5);$('import-video').onclick=()=>$('video-file').click();$('video-file').onchange=e=>{importVideo(e.target.files[0]);e.target.value='';};$('import-audio').onclick=()=>$('audio-file').click();$('audio-file').onchange=e=>{importAudio(e.target.files[0]);e.target.value='';};$('clear-audio').onclick=()=>clearAudio();$('restore-builtin').onclick=restoreBuiltin;
 $('settings').onclick=()=>setDrawer($('drawer').classList.contains('hidden'));$('close-settings').onclick=()=>setDrawer(false);$('clean').onclick=()=>setClean(!clean);$('exit-clean').onclick=()=>setClean(false);
 $('original-mode').onclick=()=>switchMode('original');$('piano-mode').onclick=()=>switchMode('piano');$('chip-mode').onclick=()=>switchMode('chip');$('eight-mode').onclick=()=>switchMode('eight');$('evolution-mode').onclick=()=>switchMode('evolution');$('volume').oninput=e=>{$('volume-label').value=`${Math.round(+e.target.value*100)}%`;applyAudioRouting();};$('speed').onchange=e=>{video.playbackRate=+e.target.value;external.playbackRate=video.playbackRate;synthMedia.playbackRate=video.playbackRate;};$('offset').onchange=e=>{offset=clamp(+e.target.value||0,-600000,600000)/1000;syncExternal(true);};
-$('evolve-quality').onchange=e=>{pixelEvolution=e.target.checked;updateEvolutionQuality(video.currentTime);captureFrame(video.currentTime);dirty=true;};$('verification-shots').onchange=e=>{verificationShots=e.target.checked;captureFrame(video.currentTime);dirty=true;};$('pattern-test').onclick=()=>{pause();pixelEvolution=false;$('evolve-quality').checked=false;quality='demo16';$('quality').value=quality;resetBuffers();const a=new Uint8Array(field.N*4);for(let i=0;i<field.N;i++){const x=i%field.fw,y=Math.floor(i/field.fw),on=(x===8&&Math.abs(y-6)<=3)||(y===6&&Math.abs(x-8)<=3);a.set([on?255:0,on?255:0,on?255:0,255],i*4);}field.setFrame(a,false);field.solve(0,0,0,1);dirty=true;notify('13 个亮格、13 条出射光束。点击播放恢复媒体。');};$('housing').onchange=e=>{cutaway=e.target.checked;dirty=true;};$('haze').oninput=e=>{haze=+e.target.value;$('haze-value').textContent=Math.round(haze*100)+'%';dirty=true;};
+$('evolve-quality').onchange=e=>{pixelEvolution=e.target.checked;updateEvolutionQuality(video.currentTime);captureFrame(video.currentTime);dirty=true;};$('verification-shots').onchange=e=>{verificationShots=e.target.checked;captureFrame(video.currentTime);dirty=true;};function showPattern(){pixelEvolution=false;$('evolve-quality').checked=false;quality='demo16';$('quality').value=quality;resetBuffers();const a=new Uint8Array(field.N*4);for(let i=0;i<field.N;i++){const x=i%field.fw,y=Math.floor(i/field.fw),on=(x===8&&Math.abs(y-6)<=3)||(y===6&&Math.abs(x-8)<=3);a.set([on?255:0,on?255:0,on?255:0,255],i*4);}field.setFrame(a,false);field.solve(0,0,0,1);dirty=true;}
+$('pattern-test').onclick=()=>{pause();showPattern();notify('13 个亮格、13 条出射光束。');};$('housing').onchange=e=>{cutaway=e.target.checked;dirty=true;};$('haze').oninput=e=>{haze=+e.target.value;$('haze-value').textContent=Math.round(haze*100)+'%';dirty=true;};
 $('comparison').onchange=e=>{showReference=e.target.checked;positionReference();$('toggle-comparison').classList.toggle('active',showReference);dirty=true;};$('toggle-comparison').onclick=()=>{$('comparison').checked=!showReference;$('comparison').dispatchEvent(new Event('change'));};$('rays').onchange=e=>{showRays=e.target.checked;dirty=true;};
 $('beam-style').onchange=e=>{beamStyle=e.target.value;dirty=true;};
 $('incident').onchange=e=>{showIncident=e.target.checked;dirty=true;};$('normals').onchange=e=>{showNormals=e.target.checked;dirty=true;};
@@ -1102,13 +1114,32 @@ function updateProbe(){const box=$('pixel-inspector');const visible=scene.select
 let dragDepth=0;document.addEventListener('dragenter',e=>{if(e.dataTransfer.types.includes('Files')){e.preventDefault();dragDepth++;$('dropzone').classList.remove('hidden');}});document.addEventListener('dragover',e=>{if(e.dataTransfer.types.includes('Files'))e.preventDefault();});document.addEventListener('dragleave',()=>{if(--dragDepth<=0)$('dropzone').classList.add('hidden');});document.addEventListener('drop',async e=>{e.preventDefault();dragDepth=0;$('dropzone').classList.add('hidden');const a=Array.from(e.dataTransfer.files),v=a.find(f=>f.type.startsWith('video/')||/\.(mp4|webm|mkv|avi|mov|ogv|m4v)$/i.test(f.name)),au=a.find(f=>f.type.startsWith('audio/')||/\.(m4a|mp3|wav|flac|ogg|aac)$/i.test(f.name));if(v)await importVideo(v);if(au)await importAudio(au);if(!v&&!au)notify('请放入视频文件或独立音轨。');});
 window.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea')||$('about-dialog').open)return;const k=e.key.toLowerCase();if(e.code==='Space'){e.preventDefault();playing?pause():play();}else if(k==='h')setClean(!clean);else if(k==='f')$('fullscreen').click();else if(k==='r')$('calibrate').click();else if(k==='m'){camera=camera==='macro'?'stage':'macro';$('camera').value=camera;scene.yaw=0;scene.zoom=1;dirty=true;}else if(e.key==='ArrowLeft')seek(video.currentTime-5);else if(e.key==='ArrowRight')seek(video.currentTime+5);else if(e.key==='Escape'){if(recording)stopRecording();else{setDrawer(false);setClean(false);}}});window.addEventListener('resize',()=>{positionReference();dirty=true;});new ResizeObserver(positionReference).observe(document.querySelector('.topbar'));
 window.LOOM2={get ready(){return ready;},get timeline(){return timeline;},get audioSettings(){return audioSettings;},get arrayPanel(){return scene.arrayPanel||{visible:false};},get beamIDs(){return scene.visibleBeamIDs||[];},get evolutionKeys(){return evolutionKeys;},play,pause,seek,importVideo,importAudio,restoreBuiltin,setClean,paint,switchMode,stats:()=>({ready,playing,engine:field.native?'WebAssembly cached-geometry forward accumulation':'JavaScript forward accumulation',sourceName,sourceTime,mediaTime:video.currentTime,duration,isBuiltin,hasExternal,offset,mode,sampleCount:field.N*5,mirrorCount:field.N,geometryRebuilds:field.rebuilds,analysis:[field.fw,field.fh],receiver:[field.rw,field.rh],source:[video.videoWidth,video.videoHeight],color:field.sourceColor,rms:field.rms,coverageEntries:field.native?field.native.get_coverage_count():field.coverageIndices?.length,coverageOverflow:field.native?field.native.get_coverage_overflow():0,live:field.live,mass:field.mass,sourceFrames,worker:!!opticalWorker,workerFrames,workerBusy,videoCallbacks:window.__rvfcCount||0,drawFPS,captureCost:window.__captureCost||0,drawCost:window.__drawCost||0,costParts:window.__costParts,fault,lamp,recording,camera,showIncident,showNormals,beamStyle,cutaway,haze,canvas:[$('stage').width,$('stage').height]}),energy:()=>{let sum=0;for(let i=0;i<field.image.data.length;i+=4)sum+=field.image.data[i]+field.image.data[i+1]+field.image.data[i+2];return sum;},referencePixels:()=>Array.from(refCtx.getImageData(0,0,reference.width,reference.height).data.slice(0,16)),captureNow:()=>captureFrame(video.currentTime),endForTest:()=>{video.currentTime=duration-.02;finish();},audit:()=>auditOptics(field),audioState:()=>context?({state:context.state,compressor:false,mode,volume:master.gain.value,dry:dry.gain.value,externalEnabled,oscillators:0,pluckBankSize:oscillators.length,triggerCount,peakGain:Math.max(...oscillators.map(o=>o.gain.gain.value)),externalTime:external.currentTime,synthTime:synthMedia.currentTime,synthKind,synthPaused:synthMedia.paused,synthGain:synthGain.gain.value,builtinSynth:usingBuiltinSynth()}):null,get notes(){return Array.from(notes);},get spectra(){return Array.from(spectra);},get spectralMode(){return spectralMix;},get field(){return field;},get scene(){return scene;},scoreKeys:(t,kind='chip')=>{const a=new Float32Array(72);scoreKeys(kind==='chip'?chipEvents:kind==='eight'?eightEvents:lightboxEvents,t,a);return Array.from(a);},trace:(id,k=0,on=true)=>traceRay(field,id,k,on),setOptics:(f,a,t)=>{invalidateWorker();fault=t;field.setOptics(f,a,t);field.solve(sourceTime,0,t,lamp?1:0);dirty=true;},isolate:id=>{invalidateWorker();field.isolate=id;field.solve(sourceTime,0,fault,lamp?1:0);dirty=true;},stopRecording};
-async function hydrateMedia(){const assets=[["spectrum-keyframes", "spectrum-keys.bin"], ["builtin-media", "source.mp4"], ["builtin-wasm", "optics.wasm"], ["crystal-audio", "lightbox.m4a"], ["legacy-audio", "chip.flac"], ["eight-audio", "eight.flac"], ["evolution-audio", "evolution.flac"], ["evolution-keys", "evolution-keys.bin"]];await Promise.all(assets.map(async([id,name])=>{const response=await fetch(name);if(!response.ok)throw Error('Media '+response.status+': '+name);const data=await response.blob();const encoded=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=reject;reader.onload=()=>resolve(reader.result.split(',')[1]);reader.readAsDataURL(data);});document.getElementById(id).textContent=encoded;}));}
-async function boot(){try{await hydrateMedia();const sk=atob($('spectrum-keyframes').textContent.trim());spectrumKeys=Uint8Array.from(sk,c=>c.charCodeAt(0));$('spectrum-keyframes').remove();await setupLoomWasm();opticalWorker=await createOpticalWorker(acceptWorker,workerFailure);timeline=JSON.parse($('timeline-data').textContent);eightEvents=JSON.parse($('eight-events').textContent);const kb=atob($('evolution-keys').textContent.trim());evolutionKeys=Uint8Array.from(kb,c=>c.charCodeAt(0));$('evolution-keys').remove();eightURL=URL.createObjectURL(decode64($('eight-audio').textContent,'audio/flac'));evolutionURL=URL.createObjectURL(decode64($('evolution-audio').textContent,'audio/flac'));$('eight-audio').remove();$('evolution-audio').remove();chipEvents=JSON.parse($('chip-events').textContent);lightboxEvents=JSON.parse($('lightbox-events').textContent);lightboxDrums=JSON.parse($('lightbox-drums').textContent);
+async function hydrateMedia(assets){await Promise.all(assets.map(async([id,name])=>{const response=await fetch(name);if(!response.ok)throw Error('素材暂时无法载入');const blob=await response.blob();const reader=new FileReader();const text=await new Promise((resolve,reject)=>{reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=reject;reader.readAsDataURL(blob);});$(id).textContent=text;}));}
+async function prepareScore(){const assets=[["spectrum-keyframes", "spectrum-keys.bin"], ["crystal-audio", "lightbox.m4a"], ["legacy-audio", "chip.flac"], ["eight-audio", "eight.flac"], ["evolution-audio", "evolution.flac"], ["evolution-keys", "evolution-keys.bin"]];await hydrateMedia(assets);const sk=atob($('spectrum-keyframes').textContent.trim());spectrumKeys=Uint8Array.from(sk,c=>c.charCodeAt(0));$('spectrum-keyframes').remove();timeline=JSON.parse($('timeline-data').textContent);eightEvents=JSON.parse($('eight-events').textContent);const kb=atob($('evolution-keys').textContent.trim());evolutionKeys=Uint8Array.from(kb,c=>c.charCodeAt(0));$('evolution-keys').remove();eightURL=URL.createObjectURL(decode64($('eight-audio').textContent,'audio/flac'));evolutionURL=URL.createObjectURL(decode64($('evolution-audio').textContent,'audio/flac'));$('eight-audio').remove();$('evolution-audio').remove();chipEvents=JSON.parse($('chip-events').textContent);lightboxEvents=JSON.parse($('lightbox-events').textContent);lightboxDrums=JSON.parse($('lightbox-drums').textContent);
  crystalURL=URL.createObjectURL(decode64($('crystal-audio').textContent,'audio/mp4'));$('crystal-audio').remove();legacyURL=URL.createObjectURL(decode64($('legacy-audio').textContent,'audio/flac'));$('legacy-audio').remove();
- const b64=$('builtin-media').textContent.trim();if(!b64||b64==='__MEDIA_BASE64__')throw new Error('视频加载失败，请重新打开作品。');builtinURL=URL.createObjectURL(decode64(b64,'video/mp4'));$('builtin-media').remove();videoURL=builtinURL;
- const p=onceMedia(video,'loadeddata',30000);video.src=builtinURL;await p;resetBuffers();ready=true;duration=219;$('seek').max=duration;video.currentTime=9;await onceMedia(video,'seeked');captureFrame(9);$('loader').classList.add('hidden');$('quality').value=quality;$('housing').checked=cutaway;$('color').checked=followColor;$('comparison').checked=showReference;$('verification-shots').checked=false;$('original-mode').classList.remove('active');$('evolution-mode').classList.add('active');updateLabels();paint();registerFrameCallback();requestAnimationFrame(loop);
+}
+let scoreLoading;
+function loadScore(){
+  if (!scoreLoading) scoreLoading=prepareScore().catch(error=>{scoreLoading=null;throw error;});
+  return scoreLoading;
+}
+function setScoreControls(available){
+  for(const id of ['evolution-mode','eight-mode','chip-mode']) $(id).hidden=!available;
+  $('restore-builtin').parentElement.hidden=!builtinURL;
+}
+async function boot(){try{
+  await hydrateMedia([['builtin-wasm','optics.wasm']]);
+  await setupLoomWasm();
+  opticalWorker=await createOpticalWorker(acceptWorker,workerFailure);
+  setScoreControls(false);
+  $('original-mode').classList.add('active');
+  $('evolution-mode').classList.remove('active');
+  $('seek').disabled=true;$('back').disabled=true;
+  resetBuffers();showPattern();
+  $('loader').classList.add('hidden');updateLabels();paint();registerFrameCallback();requestAnimationFrame(loop);
+  return true;
  }catch(e){$('load-status').textContent=e.message;$('loader').style.pointerEvents='none';$('loader').style.background='#071018b0';$('import-video').style.position='relative';$('import-video').style.zIndex=110;notify(e.message,10000);console.error(e);requestAnimationFrame(loop);}}
-boot();
+const roomLoaded=boot();
 })();
 </script>
 </main></body></html>

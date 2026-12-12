@@ -36,8 +36,7 @@ export function documentDirectory(p){
 }
 const videoAction=e=>!experimentVideoURL(e.video)?'<span class="button q-video-pending" aria-disabled="true">观看视频 · 待发布</span>':a('观看视频',experimentVideoURL(e.video),'button','target="_blank" rel="noopener noreferrer" aria-label="'+esc('观看 '+e.title+' 视频（在新标签页打开）')+'"');
 function releaseAction(resource) {
- const attrs=resource.role==='html'?'target="_blank" rel="noopener noreferrer" data-router-ignore':'download data-router-ignore';
- return a(resource.label,resource.href,'button button--quiet',attrs);
+ return a(resource.label,resource.href,'button button--quiet','target="_blank" rel="noopener noreferrer" data-router-ignore');
 }
 function releaseSection(e) {
  if(!e.resources?.length)return '';

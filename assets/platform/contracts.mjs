@@ -21,7 +21,7 @@ export function validateExperimentResources(record) {
   if (record.resources === undefined) return record;
   if (record.kind !== 'video' || !Array.isArray(record.resources) || record.resources.length < 1 || record.resources.length > 3) throw Error('Invalid experiment resources');
   const roles = new Set(), paths = new Set();
-  const suffixes = {html:'.html',video:'.mp4'};
+  const suffixes = {html:'.html'};
   for (const resource of record.resources) {
     if (!resource || !Object.hasOwn(suffixes,resource.role) || roles.has(resource.role)) throw Error('Duplicate or invalid release role');
     assertText(resource.label,'release label',48);
@@ -36,7 +36,7 @@ export function validateExperimentResources(record) {
 export function validateModDownload(m) {
   if (!m || Object.keys(m).some(k=>!['label','href','version','bytes','sha256','guide'].includes(k))) throw Error('Invalid MOD download');
   assertText(m.label,'MOD label',60); assertText(m.version,'MOD version',24);
-  if(!/^https:\/\/github\.com\/Aha-xiaoQ\/Aha-xiaoQ\.github\.io\/releases\/download\/[a-z0-9-]+\/[A-Za-z0-9_.-]+\.zip$/.test(m.href)||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>1024**3||!(/^[a-f0-9]{64}$/).test(m.sha256)||m.guide!=='/downloads/sekiro-six/README.md')throw Error('Unsafe MOD download');
+  if(m.href!=='/downloads/sekiro-six/save.html'||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>1024**3||!(/^[a-f0-9]{64}$/).test(m.sha256)||m.guide!=='/downloads/sekiro-six/README.md')throw Error('Unsafe MOD download');
   return m;
 }
 export function validateExperiment(input) {

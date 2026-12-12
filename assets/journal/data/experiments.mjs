@@ -758,15 +758,8 @@ export const EXPERIMENTS = [
         "role": "html",
         "label": "完整素材与来源",
         "href": "/experiments/releases/oscilloscope-music/materials.html",
-        "bytes": 5252,
-        "sha256": "9606e7e29b22776fd14a95ae5912d8e5ffb7f8575989c3000ffd08bdcfc2feb1"
-      },
-      {
-        "role": "video",
-        "label": "下载完整 Bad Apple 素材",
-        "href": "/experiments/releases/oscilloscope-music/badapple-source.mp4",
-        "bytes": 65928474,
-        "sha256": "154c164aae492765b0eb3d896892aac9a520d395d88fe2c4b030780ee61739bf"
+        "bytes": 5406,
+        "sha256": "8aa3728c0ccd9c806ab1549f18f3b0a91ca161bc0f5fe6c581ca0a9fbaab2db1"
       }
     ]
   },
@@ -820,14 +813,14 @@ export const EXPERIMENTS = [
       "alt": "横向放映室实景：黑白影绘投在幕布上，光束经过透镜与微镜阵列，下方琴键随音乐亮起。"
     },
     "provenance": "同一首 Bad Apple!!，从合成音色走向原声，从黑白影绘走向灰度、彩色与 MMD。光束穿过放映装置，微镜阵列与琴键随音乐变化。画面里的光学结构是一种艺术化的数值演示。",
-    "verification": "打开 HTML，可以暂停、调节视角，观察放映室里的光路与微镜；完整 MV 的阶段字幕、声音交接与竖屏片尾请在哔哩哔哩观看。原曲：Bad Apple!! feat. nomico / Alstroemeria Records；影绘原作：sm8628149。策划、审校：在下_小Q；视觉、程序与剪辑：GPT-6 · Codex。字体：思源黑体、霞鹜文楷。本片为非官方同人 MV，含 AI 辅助制作内容。音乐、角色及影像权益归相应权利人。",
+    "verification": "在哔哩哔哩观看完整 MV。互动放映室可调节视角、观察光路与微镜，也可以导入本地视频。原曲：Bad Apple!! feat. nomico / Alstroemeria Records；影绘原作：sm8628149。策划、审校：在下_小Q；视觉、程序与剪辑：GPT-6 · Codex。字体：思源黑体、霞鹜文楷。本片为非官方同人 MV，含 AI 辅助制作内容。音乐、角色及影像权益归相应权利人。",
     "resources": [
       {
         "role": "html",
         "label": "打开 HTML 动画",
         "href": "/experiments/releases/bad-apple/animation.html",
-        "bytes": 738062,
-        "sha256": "05c53b114c0d884982a99645cf4e1420c914850eead326fbe62dd599006cd945"
+        "bytes": 738986,
+        "sha256": "4785e4214fa9b3a89c3a80476289aad6fec2de255891aa2e0b1690bb25c41f69"
       }
     ],
     "updatedAt": "2026-09-30",
@@ -926,7 +919,7 @@ export const EXPERIMENTS = [
     "kind": "video",
     "id": "pipa-pelican",
     "title": "琵琶曲 | 鹈鹕骑车",
-    "subtitle": "48 秒原生 WebGL 动画，附最终成片与可直接播放的 HTML。",
+    "subtitle": "48 秒月夜骑行音乐动画。在 B 站观看成片，也可以打开 WebGL 动画。",
     "visibility": "public",
     "createdAt": "2026-09-26",
     "medium": "VIDEO",
@@ -941,7 +934,7 @@ export const EXPERIMENTS = [
     },
     "relatedExperimentId": "pelican-bicycle",
     "provenance": "月夜骑行音乐动画。制作工程包含编舞、角色动作、自行车与命中音效代码；HTML 为原生 JavaScript / WebGL 动画。",
-    "verification": "提供原生动画 HTML 与 1080p60 成片。",
+    "verification": "成片在哔哩哔哩播放，HTML 动画可在浏览器中运行。",
     "resources": [
       {
         "role": "html",
@@ -949,13 +942,6 @@ export const EXPERIMENTS = [
         "href": "/experiments/releases/pipa-pelican/animation.html",
         "bytes": 2152969,
         "sha256": "f050999084eb6f813e44a5b689e6bf8420619d463f9fb1d3fd64f12fd9695e37"
-      },
-      {
-        "role": "video",
-        "label": "下载最终 MP4",
-        "href": "/experiments/releases/pipa-pelican/final.mp4",
-        "bytes": 35371175,
-        "sha256": "be013e1dc34908a5bbbfe817cc65f4bf6e8a34da190bed1b43bb2a5c34df7fe0"
       }
     ]
   },
@@ -964,7 +950,7 @@ export const EXPERIMENTS = [
     "kind": "video",
     "id": "mid-autumn-special",
     "title": "中秋特别节目",
-    "subtitle": "136 秒中秋文化短片，以《彩云追月》为配乐，附可直接播放的 HTML。",
+    "subtitle": "136 秒中秋短片，以《彩云追月》为配乐，讲述月亮、桂花与故乡。",
     "visibility": "public",
     "createdAt": "2026-09-26",
     "medium": "VIDEO",
@@ -977,24 +963,8 @@ export const EXPERIMENTS = [
       "provider": "bilibili",
       "bvid": "BV1rHh16CE3T"
     },
-    "provenance": "以中秋文化为主题，保留完整画面与中文字幕，配乐为《彩云追月》。HTML 可直接播放最终成片。",
-    "verification": "提供彩云追月版 HTML、1080p 成片；B 站视频通过原 BV 号观看。",
-    "resources": [
-      {
-        "role": "html",
-        "label": "HTML 直接播放",
-        "href": "/experiments/releases/mid-autumn-special/index.html",
-        "bytes": 10338,
-        "sha256": "75a6262cb1283633e17c9b17f49df431db35a87bdff8a732c4effa05f30c16ba"
-      },
-      {
-        "role": "video",
-        "label": "下载最终 MP4",
-        "href": "/experiments/releases/mid-autumn-special/final.mp4",
-        "bytes": 29587650,
-        "sha256": "be887d2ca180e2e0b7849d816075b03dc19347eb0b25e627111422d8d00a6da1"
-      }
-    ]
+    "provenance": "月亮、桂花与青绿色山水贯穿全片，中文字幕伴随《彩云追月》的旋律展开。",
+    "verification": "在哔哩哔哩观看完整短片。"
   },
   {
     "schemaVersion": 1,
