@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "pixel-workshop",
+  "title": "作品网站",
+  "category": "web",
+  "visibility": "public",
+  "stage": "持续维护",
+  "updatedAt": "2026-10-02",
+  "summary": "小Q的作品展示网站。这里集中说明网站结构、内容编辑、项目接入与发布方式。",
+  "intro": "浏览网站作品、阅读使用说明，查找素材来源与更新记录。欢迎反馈体验问题和内容建议。",
+  "highlights": [
+    "访客入口与开发资料分开组织，先找到内容，再深入实现。",
+    "各项目共用导航与视觉规范，保留独立的内容与更新记录。",
+    "实验室记录提示词、模型信息与可直接运行的作品。"
+  ],
+  "links": [
+    {
+      "label": "浏览网站",
+      "href": "/"
+    },
+    {
+      "label": "浏览与反馈",
+      "href": "/notes/pixel-workshop/docs/start/"
+    },
+    {
+      "label": "实验室",
+      "href": "/notes/lab/"
+    }
+  ],
+  "participation": {
+    "mode": "open",
+    "summary": "欢迎反馈链接、阅读和移动端体验问题，也欢迎提出作品或内容建议。",
+    "issueUrl": "/guestbook/"
+  },
+  "state": {
+    "adapter": "project-v1",
+    "path": "content/development/states/pixel-workshop-public.json"
+  },
+  "updates": [
+    {
+      "id": "visitor-maintenance-20261001",
+      "date": "2026-10-01",
+      "title": "便签墙与网站浏览体验",
+      "status": "released",
+      "summary": "便签墙迁至新服务，留言审核后公开；新增页面浏览与标签页会话估算。整理作品说明和更新记录，补齐便签墙英文提示。",
+      "public": true
+    }
+  ],
+  "docs": [
+    {
+      "id": "start",
+      "title": "浏览与反馈",
+      "summary": "找到网站作品、地图工坊与问题反馈入口。",
+      "sections": [
+        {
+          "title": "体验作品",
+          "paragraphs": [
+            "游戏、工具和视频作品分别从对应栏目进入。地图工坊可在浏览器中编辑和试玩关卡。"
+          ]
+        },
+        {
+          "title": "反馈问题",
+          "paragraphs": [
+            "请提供页面地址、设备、浏览器以及能够重复问题的操作步骤。涉及账号或安全信息时请私下联系维护者。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "试玩游戏",
+          "href": "/games/"
+        },
+        {
+          "label": "地图工坊",
+          "href": "/tools/mario-map-workshop-2-0/"
+        },
+        {
+          "label": "问题反馈",
+          "href": "/guestbook/"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "title": "内容与资料",
+      "summary": "了解网站作品、说明与素材的组织方式。",
+      "sections": [
+        {
+          "title": "按作品查找",
+          "paragraphs": [
+            "作品页面集中提供简介、玩法或观看入口，以及可用的文件和相关资料。视频与角色素材通过页面链接相互关联。"
+          ]
+        },
+        {
+          "title": "补充与修正",
+          "paragraphs": [
+            "发现文字错误、失效链接或遗漏的素材出处，请附上页面地址与建议内容反馈。"
+          ]
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "architecture",
+      "title": "网站结构",
+      "summary": "从游戏、工具、项目与实验室找到作品，也可查看字体署名。",
+      "sections": [
+        {
+          "title": "按栏目浏览",
+          "paragraphs": [
+            "游戏栏目提供试玩与操作说明，工具栏目可进入地图工坊。实验室收录视频与交互动画。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "字体与许可",
+          "href": "/notes/pixel-workshop/docs/font-licenses/"
+        }
+      ]
+    },
+    {
+      "id": "add-project",
+      "title": "提交作品建议",
+      "summary": "分享你想看到的作品与交互想法。",
+      "sections": [
+        {
+          "title": "描述你的想法",
+          "paragraphs": [
+            "说明想解决的问题、预期体验和可参考的作品。有草图或简短演示时，可以一起提供。"
+          ]
+        },
+        {
+          "title": "提供素材",
+          "paragraphs": [
+            "请附上素材的作者、出处和使用条件。不要提交未获许可的私人文件。"
+          ]
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "publishing",
+      "title": "作品与更新",
+      "summary": "查看已发布作品及相关更新。",
+      "sections": [
+        {
+          "title": "已发布内容",
+          "paragraphs": [
+            "游戏和工具从对应栏目直接进入；视频从作品页观看。可下载素材会在相关作品页面提供入口。"
+          ]
+        },
+        {
+          "title": "了解变化",
+          "paragraphs": [
+            "项目更新记录说明已发布的变化。遇到旧链接或页面内容不一致，请附上地址反馈。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "项目更新",
+          "href": "/notes/updates/"
+        },
+        {
+          "label": "浏览作品",
+          "href": "/projects/"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "公开文案规范",
+      "summary": "统一标题、状态与资料分工，让访客知道可以做什么。",
+      "sections": [
+        {
+          "title": "先写用途",
+          "paragraphs": [
+            "标题写清作品名称，简介说明玩法或用途。按钮标明可进行的操作，如试玩、下载或观看视频。"
+          ]
+        },
+        {
+          "title": "区分事实与计划",
+          "paragraphs": [
+            "已可访问的内容与计划中的功能分开写。开发候选不能写成正式版本；没有数据支持时不标注完成率、性能提升或模型评分。"
+          ]
+        },
+        {
+          "title": "一处维护，多处链接",
+          "paragraphs": [
+            "README 提供总览与启动入口；项目概览解释用途；资料页提供操作步骤；更新页记录变化。维护日志和历史报告留在 docs/，不重复铺到访客页面。"
+          ]
+        },
+        {
+          "title": "保留来源",
+          "paragraphs": [
+            "保留署名、许可、素材来源和历史链接。实验展示说明提示词、模型与已知设置，不将推测写成记录。"
+          ]
+        },
+        {
+          "title": "语言入口与原文",
+          "paragraphs": [
+            "中文 README 的网站页面入口使用 lang=zh，英文 README 使用 lang=en。网页按钮和提示补齐对应译文；原始提示词、代码、许可及未翻译文章保留原文，不把中文隐藏来冒充翻译完成。"
+          ]
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "contributing",
+      "title": "反馈与许可",
+      "summary": "问题反馈、安全联系与素材使用说明。",
+      "sections": [
+        {
+          "title": "反馈与建议",
+          "paragraphs": [
+            "欢迎提交玩法、页面阅读、设备兼容性问题，以及文字修正和素材来源。具体协作请先与维护者确认范围。"
+          ]
+        },
+        {
+          "title": "安全问题",
+          "paragraphs": [
+            "涉及账号、密钥或用户数据的问题，请通过 hfutqdm@163.com 私下联系维护者，不要在公开问题中附上私人数据。"
+          ]
+        },
+        {
+          "title": "素材使用",
+          "paragraphs": [
+            "各作品与素材分别列出来源和使用条件。引用前请查看对应说明，保留作者署名。"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "安全反馈",
+          "href": "/SECURITY.md"
+        },
+        {
+          "label": "AI角色素材使用说明",
+          "href": "/projects/ai-character-atlas/rights.html"
+        }
+      ]
+    },
+    {
+      "id": "font-licenses",
+      "title": "网站字体与许可",
+      "summary": "说明与参考资料。",
+      "sections": [],
+      "readingDocument": true,
+      "parentDoc": "architecture",
+      "versioned": false,
+      "sources": []
+    },
+    {
+      "id": "font-ofl",
+      "title": "LXGW WenKai · SIL Open Font License 1.1",
+      "summary": "说明与参考资料。",
+      "sections": [],
+      "readingDocument": true,
+      "parentDoc": "font-licenses",
+      "versioned": false,
+      "sources": []
+    }
+  ],
+  "layout": "website",
+  "startDocuments": [
+    "start",
+    "content",
+    "publishing"
+  ],
+  "documentationGroups": [
+    {
+      "label": "01 / START",
+      "title": "浏览与说明",
+      "documents": [
+        "start",
+        "architecture",
+        "contributing"
+      ]
+    },
+    {
+      "label": "02 / EDIT",
+      "title": "内容与建议",
+      "documents": [
+        "content",
+        "add-project",
+        "writing"
+      ]
+    },
+    {
+      "label": "03 / PUBLISH",
+      "title": "作品与更新",
+      "documents": [
+        "publishing"
+      ]
+    }
+  ],
+  "publicSite": true
+}

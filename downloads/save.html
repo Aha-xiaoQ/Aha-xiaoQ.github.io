@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>离线版领取方式 · 在下_小Q</title>
+<style>html{color-scheme:dark;font:18px/1.7 system-ui;background:#121218}main{max-width:36rem;margin:12vh auto;padding:24px}a{color:inherit}</style>
+<main><h1>游戏不再提供公开下载</h1><p>想领离线版，请关注 B 站 @在下_小Q，私信注明游戏名。</p><p><a href="https://space.bilibili.com/22673233">打开 @在下_小Q 的 B 站主页</a></p><p><a href="/games/">返回游戏架，直接在线玩</a></p></main>
+<script>
+if (new URLSearchParams(location.search).get('lang') === 'en' || localStorage.getItem('xiaoq-site-language') === 'en') {
+ document.documentElement.lang = 'en';
+ document.title = 'Offline games · XiaoQ';
+ document.querySelector('h1').textContent = 'Public game downloads are no longer available';
+ document.querySelector('main p').textContent = 'For offline play, follow @在下_小Q on Bilibili and message them the game title.';
+ document.querySelector('a[href^="https://space.bilibili.com"]').textContent = 'Open XiaoQ’s Bilibili profile';
+ document.querySelector('a[href="/games/"]').textContent = 'Back to the games shelf to play online';
+}
+</script></html>

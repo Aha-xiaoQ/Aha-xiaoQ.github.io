@@ -1,0 +1,6 @@
+# 版权与素材资料
+
+- [作品版权与使用说明](../../RIGHTS.md)
+- [字体许可](../../assets/FONT_LICENSES.md)
+- [组成部分许可](FILE_MANIFEST.json)
+- [来源记录](PROVENANCE.md)

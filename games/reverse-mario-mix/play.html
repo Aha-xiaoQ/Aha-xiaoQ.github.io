@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-C3s8IVlO/50n7WOCnF0rvhoEFVlhq9mrkmrwq2yosJA=' 'sha256-X9u2+/0jp91Hp+BHNvoehUeeEhWyBtVQGz2kLyNLrH0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; object-src 'none'; base-uri 'none'; script-src-attr 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="preload" as="fetch" href="p-adec01b43795b18f8ffd.bin" crossorigin="anonymous" integrity="sha256-rewBtDeVsY+P/RnI8W8MBGvzblOhHmpk59qNqtFhnvk=">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>反向混合马里奥</title>
+  <style>:root { color-scheme:dark; --ink:#fff1d9; --sub:#c6c6c4; --coral:#ff805b; --amber:#ffd18b; --line:#556168; --signal:#ff9a83; --signal-light:#ffd2aa; --signal-shadow:#92495c; --signal-glow:#f9739630; --room-art:url("media/904c486a07f410c463b77107012aebbeb5463fa43ecde7e155047bd362d51e64.webp"); font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif; color:var(--ink); background:#101820; } * { box-sizing:border-box; } [hidden] { display:none !important; } body,p,h1,h2 { margin:0; } button { color:inherit; font:inherit; cursor:pointer; touch-action:manipulation; } button:focus-visible { outline:3px solid #ffe3a7; outline-offset:4px; } kbd { display:inline-block; padding:1px 5px; border:1px solid #849297; border-bottom-width:2px; border-radius:3px; color:#f9eddb; background:#202b33; font:12px/17px Menlo,monospace; text-align:center; } canvas { display:block; image-rendering:pixelated; } #hall { min-height:100svh; position:relative; isolation:isolate; overflow:hidden; display:grid; grid-template: auto 1fr auto / minmax(0,1fr); background:#182533; } [data-world=rockman] { --signal:#8ce0d9; --signal-light:#d1fff0; --signal-shadow:#38737c; --signal-glow:#74e9e230; } .room-view { position:absolute; inset:0; z-index:-2; pointer-events:none; background:var(--room-art) center 58% / cover no-repeat; image-rendering:pixelated; } #hall::before { content:""; position:absolute; inset:0; pointer-events:none; z-index:-1; background:radial-gradient(ellipse 17% 8% at 93% 5%,#091223bb,transparent 95%), linear-gradient(90deg,rgba(8,15,28,.72) 0%,rgba(14,21,35,.39) 24%,transparent 44%), linear-gradient(0deg,rgba(11,17,30,.72),transparent 23% 81%,rgba(10,16,30,.64)); } .topline,.hall-content,.hall-footer { width:min(1376px,calc(100% - 96px)); margin-inline:auto; } .topline,.hall-footer { display:flex; align-items:center; justify-content:space-between; gap:16px; } .topline { min-height:84px; position:relative; } .topline::after { content:""; position:absolute; inset:auto 0 0; height:1px; background:linear-gradient(90deg,#e5c6a46b,#a3acb642 48%,#8ca1ae12); } .maker { display:inline-flex; align-items:center; gap:10px; white-space:nowrap; } .maker img { display:block; flex:none; object-fit:contain; } .maker b { font-size:17px; font-weight:750; letter-spacing:.025em; color:#fff4df; text-shadow:0 2px 2px #0b151f; } .sister { display:flex; align-items:center; gap:10px; color:#ffead4; font-size:13px; font-weight:650; text-shadow:0 1px 2px #091725,0 0 5px #091725; } .sister i { display:block; width:16px; height:2px; background:#ffb56f; box-shadow:3px -3px 0 -0.5px #f78060; } .hall-content { display:grid; grid-template-columns:minmax(238px,.76fr) minmax(0,1.68fr); grid-template-rows:auto auto; align-content:center; align-items:center; column-gap:clamp(28px,4.4vw,80px); row-gap:28px; padding:48px 0 52px; } .mast { grid-area:1/1; align-self:end; } .episode { display:flex; gap:10px; align-items:center; color:#f9dbad; font-size:14px; font-weight:650; letter-spacing:.075em; text-shadow:0 2px 3px #18212d; } .episode i { width:24px; height:5px; display:block; background:#ff8862; box-shadow:4px -4px 0 -1px #ffc877; } .episode span { color:#db9678; } h1 { display:flex; flex-direction:column; align-items:flex-start; gap:3px; margin:18px 0 0 -3px; width:fit-content; filter:drop-shadow(2px 4px 0 #15202b); } h1 img { height:84px; width:auto; image-rendering:pixelated; } .selection { grid-area:2/1; align-self:start; min-width:0; } .host { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:720; color:var(--signal-light); letter-spacing:.075em; text-shadow:0 2px 2px #111d26; } .host::before { content:""; width:12px; height:2px; background:currentColor; } .selection h2 { margin:4px 0 7px; font-size:34px; line-height:1.25; font-weight:780; text-shadow:0 2px 3px #0a1922; } #world-action { max-width:15em; font-size:15px; line-height:1.65; color:#f3e7d5; text-wrap:balance; text-shadow:0 2px 3px #101b25; } .primary { display:inline-flex; align-items:center; justify-content:center; gap:24px; min-height:44px; padding:9px 17px; font-size:15px; font-weight:750; color:#241b27; background:var(--signal); border:1px solid var(--signal-light); border-bottom:3px solid var(--signal-shadow); border-radius:4px; } .primary:hover { background:var(--signal-light); } .primary:active { transform:translateY(2px); } #enter { margin-top:21px; min-width:159px; min-height:47px; padding:8px 17px 8px 19px; font-size:16px; box-shadow:0 3px 0 #242032, 0 4px 13px var(--signal-glow); } #enter span { padding-left:12px; border-left:1px solid #2b263740; font:700 20px/1 system-ui,sans-serif; } #tank-difficulty { width:max-content; max-width:100%; display:flex; margin-top:13px; border:1px solid #717065; border-radius:4px; background:#202a31; } #tank-difficulty button { min-height:38px; padding:5px 12px; border:0; border-radius:3px; background:transparent; color:#e7e4d9; font-size:14px; font-weight:650; white-space:nowrap; } #tank-difficulty button[aria-pressed=true] { background:#464538; color:var(--signal-light); box-shadow:inset 0 0 0 1px var(--signal),inset 0 -3px var(--signal); } #hall[data-world=tank] #enter { margin-top:12px; } #difficulty-keys { margin-left:8px; } .machine-bay { grid-area:1/2/3/3; min-width:0; width:100%; max-width:866px; justify-self:end; align-self:center; } #rail { --rail-gap:clamp(14px,1.7vw,27px); width:100%; display:flex; align-items:flex-end; gap:var(--rail-gap); overflow:auto hidden; padding:24px 10px 32px; scroll-padding-inline:10px; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; scrollbar-width:none; } #rail::-webkit-scrollbar { display:none; } .cabinet { --case:#523632; --trim:#be7855; --edge:#57382f; --rim:#ffd0a8; --lamp:#ff968b; --floor-light:#f979941f; --deck:#875746; --kick:#3b302f; --print:#a66344; display:block; position:relative; padding:0; isolation:isolate; appearance:none; border:0; background:none; flex:0 0 calc((100% - var(--rail-gap)) / 2); min-width:0; text-align:left; scroll-snap-align:start; transform:translateY(3px); filter:brightness(.83) saturate(.9); transition:filter .18s,transform .18s; -webkit-tap-highlight-color:transparent; } .cabinet.rockman { --case:#284953; --trim:#69aab2; --edge:#28414d; --rim:#c1eee3; --lamp:#83e9e2; --floor-light:#6dedf024; --deck:#4c727e; --kick:#223c47; --print:#568698; } .cabinet[aria-pressed=true] { transform:translateY(-4px); filter:none; } .cabinet:focus-visible { outline-offset:4px; border-radius:5px; } @media (hover:hover) { .cabinet[aria-pressed=false]:hover { filter:brightness(.95); } } .cabinet::after { content:""; pointer-events:none; position:absolute; z-index:-1; left:-3%; right:-3%; bottom:-12px; height:15px; border-radius:50%; background:#070f18cc; filter:blur(4px); box-shadow:0 6px 12px var(--floor-light); } .cab-shell,.monitor,.marquee,.control-deck,.nameplate,.base { display:block; position:relative; } .cab-shell { margin:0 5px; padding:8px 8px 0; border-top:3px solid var(--trim); border-radius:8px 8px 0 0; background:linear-gradient(90deg,var(--edge) 0 2px,var(--trim) 2px 5px,var(--case) 5px calc(100% - 7px),var(--edge) calc(100% - 7px) calc(100% - 3px),var(--trim) calc(100% - 3px)); box-shadow:inset 0 1px var(--rim),2px 2px 0 #111a23; } .cabinet[aria-pressed=true] .cab-shell { border-top-color:var(--rim); } .cabinet[aria-pressed=true] .base::after { content:""; position:absolute; bottom:0; left:12%; right:12%; height:2px; background:var(--lamp); box-shadow:0 -2px 7px var(--floor-light); } .marquee { display:grid; place-items:center; overflow:hidden; margin:0 2px; height:clamp(39px,4.6vw,64px); border:2px solid #211f29; border-radius:3px; box-shadow:inset 0 0 0 1px #eab38575,0 2px #181c24; background:repeating-linear-gradient(124deg,transparent 0 12px,#e3825357 12px 16px,transparent 16px 27px), linear-gradient(98deg,#642e2f,#af513a 42%,#7f3b34 72%,#a84c36); } .rockman .marquee { background:repeating-linear-gradient(-47deg,transparent 0 12px,#6babcc52 12px 16px,transparent 16px 26px), linear-gradient(103deg,#225175,#347ea1 50%,#244469 80%,#356984); } .marquee::before,.marquee::after { content:""; position:absolute; left:1%; right:1%; height:1px; background:var(--rim); opacity:.8; } .marquee::before { top:4px; } .marquee::after { bottom:4px; } .marquee strong { color:#ffebbd; font:italic 900 40px/1 "Arial Black","Helvetica Neue",Arial,sans-serif; transform:skewX(-5deg); text-shadow:1px 1px #965340,2px 2px #59372e,3px 3px #24222b; } .rockman .marquee strong { color:#e1fff2; text-shadow:1px 1px #64959f,2px 2px #315c73,3px 3px #192937; } .monitor { margin:2px 2px 0; padding:12px 10px 10px; border-top:3px solid #151a21; background:linear-gradient(120deg,#252a33,#0c131b 33%,#101823 70%,#26313a); box-shadow:inset 3px 0 #33363a,inset -3px 0 #2d333a; } .monitor canvas { width:100%; height:auto; aspect-ratio:4/3; object-fit:fill; border-radius:5% / 6%; background:#132333; } .monitor::after { content:""; position:absolute; inset:12px 10px 10px; pointer-events:none; border-radius:5% / 6%; box-shadow:inset 0 0 0 1px #c7e6e51c,inset 0 -2px 3px #090f1c4d; } .nameplate { margin:0 2px; padding:5px 11px 7px; display:flex; align-items:center; gap:6px; color:#fff1d7; font-size:15px; line-height:1.35; background:#1c242c; border-top:1px solid #596063; } .player-light { margin-left:auto; display:inline-grid; place-items:center; width:24px; height:16px; border:1px solid #4c5860; border-radius:2px; color:#bec7c8; background:#303840; font:bold 11px/1 Menlo,monospace; } .cabinet[aria-pressed=true] .player-light { color:#24202a; border-color:var(--rim); background:var(--lamp); box-shadow:0 0 6px var(--lamp); } .clear-lamp { margin-left:auto; font-size:10px; color:#b3e7c3; } .clear-lamp:not([hidden]) + .player-light { margin-left:1px; } .control-deck { height:36px; margin-top:-1px; border:2px solid var(--trim); border-bottom:5px solid var(--edge); border-radius:5px 5px 3px 3px; background:linear-gradient(var(--deck),var(--case) 66%,var(--edge) 67%); box-shadow:inset 0 1px var(--rim),inset 0 -2px #17202a,2px 2px 0 #101721; } .stick,.key { position:absolute; border-radius:50%; } .stick { left:18%; bottom:5px; width:14px; height:6px; background:#171b22; box-shadow:1px 1px #a59783; } .stick::before { content:""; position:absolute; left:6px; bottom:2px; width:4px; height:13px; transform:rotate(-7deg); background:linear-gradient(90deg,#8e8790,#ded3b8,#6a6970); } .stick::after { content:""; position:absolute; left:0; bottom:12px; width:14px; height:14px; border-radius:50%; background:radial-gradient(ellipse at 30% 23%,#ffdcad,#ed7857 42%,#9c443d 73%); box-shadow:0 2px 0 #4b3331; } .key { bottom:7px; width:19px; height:7px; box-shadow:0 3px 0 #29252c, inset 0 1px #ffffff80; } .key-a { right:24%; background:#e7b88c; } .key-b { right:14%; bottom:10px; background:#e96755; } .rockman .key-a { background:#a6d7d7; } .rockman .key-b { background:#72adc5; } .base { margin-inline:7px; height:clamp(41px,4.5vw,64px); overflow:hidden; border:3px solid var(--edge); border-top:0; border-bottom:5px solid #17202a; border-radius:0 0 3px 3px; background:linear-gradient(90deg,transparent 0 5%,var(--print) 5% 6%,transparent 6% 7%,var(--print) 7% 8%,transparent 8% 100%), linear-gradient(115deg,var(--kick) 15%,var(--case) 58%,var(--kick) 100%); box-shadow:inset 0 5px #111a23b5,inset 2px 0 var(--trim),inset -2px 0 var(--trim),2px 3px #10151c; } .slot { position:absolute; left:17%; top:22%; width:22px; height:53%; max-height:31px; border:1px solid #81786e; background:#24282c; box-shadow:1px 1px #111922; } .slot::before { content:""; position:absolute; inset:18% 24% auto; height:2px; background:#dfa278; } .slot::after { content:""; position:absolute; inset:auto 26% 15%; height:24%; border:1px solid #a26b55; background:#6b493d; } .vents { position:absolute; right:11%; top:34%; height:13px; width:38px; background:repeating-linear-gradient(0deg,#17202a 0 2px,transparent 2px 4px); } .rail-nav { display:flex; align-items:center; justify-content:flex-end; gap:8px; margin-top:-6px; padding-inline:11px; } .rail-nav span { min-width:42px; text-align:center; color:#fbe6cc; font:600 12px/1 Menlo,monospace; text-shadow:0 2px 2px #18212b; } .rail-nav button { display:grid; place-items:center; min-height:39px; width:45px; font:650 20px/1 system-ui,sans-serif; border:1px solid #9ca3a0; border-bottom:3px solid #555e63; border-radius:3px; color:var(--signal-light); background:#23323de8; } .rail-nav button:not(:disabled):hover { background:#34454f; border-color:var(--signal); } .rail-nav button:disabled { cursor:default; color:#83949b; background:#172630cb; border-color:#4b5960; } .hall-footer { position:relative; min-height:63px; border-top:1px solid #a6b4b637; color:#e3e3d8; font-size:13px; text-shadow:0 2px 3px #101820; } .desktop-hint,.touch-hint { white-space:nowrap; } .desktop-hint kbd:nth-child(3) { margin-left:11px; } .touch-hint { display:none; } @media (min-width:1550px) { .hall-content { row-gap:34px; } h1 img { height:96px; } .marquee strong { font-size:44px; } } @media (min-width:721px) and (max-height:800px) { .topline { min-height:68px; } .hall-footer { min-height:48px; } .hall-content { padding-block:21px; row-gap:24px; } .base { height:46px; } } @media (max-width:1000px) { .topline,.hall-content,.hall-footer { width:calc(100% - 48px); } .hall-content { grid-template-columns:minmax(199px,.69fr) minmax(0,1.6fr); column-gap:22px; } h1 img { height:67px; } .marquee strong { font-size:30px; } .monitor { padding:9px 7px 8px; } .monitor::after { inset:9px 7px 8px; } } @media (max-width:720px) and (min-height:511px), (max-width:499px) { .topline,.hall-content,.hall-footer { width:calc(100% - 36px); } .topline { min-height:62px; } .maker img { width:33px; height:33px; } .maker b { font-size:15px; } .sister { font-size:11px; gap:6px; } .sister i { width:9px; } .room-view { background-image:url("media/e439873172d0d323663b521c3cb79a56a65e716ba2ba9091c0c894a4c3eb3f46.webp"); background-size:cover; background-position:55% top; } #hall::before { background:linear-gradient(0deg,#0b1622d9,transparent 53%,#0d1b2855),linear-gradient(90deg,#0b15277a,transparent 75%); } .hall-content { display:flex; flex-direction:column; align-items:stretch; justify-content:center; gap:0; padding:18px 0 22px; } .mast,.selection,.machine-bay { align-self:stretch; width:100%; } .episode { gap:7px; font-size:12px; } .episode i { width:16px; height:4px; } h1 { flex-direction:row; align-items:center; gap:6px; margin:9px 0 0 -1px; } h1 img { height:47px; } #rail { --rail-gap:13px; padding:20px 10px 20px; } .cabinet { flex:0 0 min(78%,306px); } .marquee { height:36px; } .marquee strong { font-size:27px; } .cab-shell { padding:4px 4px 0; margin-inline:3px; } .monitor { padding:7px 7px 6px; } .monitor::after { inset:7px 7px 6px; } .nameplate { padding:4px 8px; font-size:13px; } .player-light { height:14px; font-size:10px; } .control-deck { height:26px; } .stick { bottom:3px; } .key { width:15px; height:6px; bottom:4px; } .key-b { bottom:7px; } .base { height:38px; margin-inline:5px; } .vents { height:9px; width:27px; } .rail-nav { margin-top:-4px; gap:6px; padding:0 2px 7px; } .rail-nav button { width:40px; min-height:37px; } .selection { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 0 0; border-top:1px solid #bdd2d83b; } .host { font-size:12px; } .selection h2 { font-size:26px; margin:3px 0; } #world-action { font-size:13px; line-height:1.5; text-wrap:balance; } #enter { margin:0; flex:none; min-width:104px; gap:7px; padding:8px 10px 8px 12px; font-size:14px; } #enter span { font-size:16px; padding-left:6px; } #hall[data-world=tank] .selection { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:9px; } #hall[data-world=tank] .selection > div:first-child { grid-column:1/-1; } #hall[data-world=tank] #enter,#tank-difficulty { margin-top:0; } #tank-difficulty button { min-height:42px; padding-inline:10px; } .hall-footer { min-height:46px; gap:8px; font-size:11px; } .desktop-hint { display:none; } .touch-hint { display:inline; color:#f8d2a4; } } @media (max-width:370px) and (min-height:511px) { h1 img { height:38px; } .previous { max-width:180px; } .topline { min-height:53px; } .hall-content { padding-block:12px; } .selection { gap:7px; } .rail-nav { padding-bottom:3px; } } @media (orientation:portrait) and (max-height:680px) and (max-width:720px) { .room-view { top:-40px; background-position:55% bottom; } .topline { min-height:45px; } .hall-content { padding:8px 0 10px; } .episode { font-size:10px; } h1 { margin-top:5px; } h1 img { height:34px; } #rail { padding-block:13px 11px; } .cabinet { flex-basis:min(78%,calc((100svh - 202px)*.61)); } .marquee { height:29px; } .marquee strong { font-size:23px; } .base { height:24px; } .rail-nav button { min-height:34px; } .selection { padding-top:8px; } .selection h2 { font-size:22px; } #enter { min-width:97px; min-height:44px; } .hall-footer { min-height:35px; } } @media (orientation:landscape) and (max-height:575px) and (min-width:500px) { .topline,.hall-footer,.hall-content { width:calc(100% - 36px); } .topline { min-height:41px; } .maker img { width:26px; height:26px; } .maker b { font-size:13px; } .sister,.hall-footer { font-size:11px; } .hall-content { display:grid; grid-template-columns:minmax(150px,.7fr) minmax(0,1.6fr); gap:7px 16px; padding:4px 0; } .mast,.selection,.machine-bay { width:auto; } .machine-bay { width:100%; } .episode { font-size:11px; gap:6px; } .episode i { width:13px; height:3px; } h1 { flex-direction:row; gap:3px; margin:7px 0 0; } h1 img { height:31px; } .selection { display:block; border:0; padding:0; } .selection h2 { font-size:23px; margin:1px 0 2px; } .host { font-size:11px; } #world-action { max-width:11em; font-size:12px; line-height:1.4; } #enter { min-height:35px; min-width:110px; font-size:13px; gap:10px; margin-top:9px; padding:5px 11px; } #enter span { font-size:16px; padding-left:8px; } #tank-difficulty { margin-top:6px; } #tank-difficulty button { min-height:32px; padding:3px 7px; font-size:12px; } #hall[data-world=tank] #enter { margin-top:7px; } #rail { --rail-gap:10px; padding:9px 8px 11px; } .cabinet { flex:0 0 min(calc((100% - var(--rail-gap)) / 2),calc((100svh - 136px)*.78)); } .cab-shell { margin-inline:2px; padding:4px 3px 0; } .marquee { height:29px; } .marquee strong { font-size:21px; } .monitor { padding:4px 4px 3px; border-top-width:2px; } .monitor::after { inset:4px 4px 3px; } .nameplate { padding:2px 6px; font-size:11px; } .player-light { font-size:9px; height:12px; width:19px; } .control-deck { height:21px; } .stick { bottom:3px; } .stick::before { height:8px; } .stick::after { bottom:7px; width:10px; height:10px; } .key { width:13px; height:5px; bottom:4px; } .key-b { bottom:6px; } .base { height:23px; margin-inline:4px; } .slot { width:12px; } .vents { width:20px; height:6px; } .rail-nav { gap:4px; margin-top:-5px; padding:0 8px; } .rail-nav button { width:35px; min-height:29px; font-size:16px; } .rail-nav span { font-size:10px; min-width:33px; } .hall-footer { min-height:29px; } .desktop-hint { display:none; } .touch-hint { display:inline; } } @media (orientation:landscape) and (max-height:350px) and (min-width:500px) { .topline { min-height:34px; } .hall-footer { min-height:24px; } .hall-content { gap:4px 12px; } .marquee { height:24px; } .base { height:18px; } .control-deck { height:18px; } .rail-nav { margin-top:-6px; } } @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } #rail { scroll-behavior:auto; } } [data-world="ninja"] { --signal:#e6aabc; --signal-light:#ffe3ba; } .cabinet.ninja { --case:#4b344e; --trim:#c58da1; --edge:#382a42; --rim:#ffe4bf; --lamp:#f4a2bf; --floor-light:#ff91b72c; --deck:#795367; --kick:#382836; --print:#b97e91; } .ninja .marquee { background:repeating-linear-gradient(135deg,transparent 0 18px,#e6b99a31 18px 21px,transparent 21px 30px),linear-gradient(100deg,#45324c,#874962 52%,#624059); } .ninja .marquee strong { font-size:clamp(16px,2.6vw,36px); white-space:nowrap; color:#fff0cf; text-shadow:1px 1px #a15c60,2px 2px #5a3647,3px 3px #24202d; } .ninja .key-a { background:#ed9aac; } .ninja .key-b { background:#e1ae77; } [data-world="tank"] { --signal:#d4bd74; --signal-light:#fff2b3; } .cabinet.tank { --case:#475241; --trim:#a9ac79; --edge:#28352e; --rim:#f2daa4; --lamp:#f9c95e; --floor-light:#d5c26b26; --deck:#6b7355; --kick:#2d392f; --print:#9a9861; } .tank .marquee { background:repeating-linear-gradient(115deg,transparent 0 20px,#dbc58530 20px 24px,transparent 24px 31px),linear-gradient(105deg,#333b34,#70764c 58%,#424f40); } .tank .marquee strong { color:#fff0ae; font-size:clamp(15px,2.6vw,36px); white-space:nowrap; text-shadow:1px 1px #857b4c,2px 2px #584c32,3px 3px #252e27; } .tank .key-a { background:#e8b66e; } .tank .key-b { background:#a6bc80; } [data-world="terra"] { --signal:#83d3ab; --signal-light:#d7f7bf; } .cabinet.terra { --case:#305447; --trim:#81b58a; --edge:#244337; --rim:#d9edc3; --lamp:#96edb3; --floor-light:#77dda825; --deck:#527860; --kick:#25483d; --print:#71a48b; } .terra .marquee { background:repeating-linear-gradient(65deg,transparent 0 23px,#c3ddb525 23px 25px,transparent 25px 34px),linear-gradient(110deg,#305957,#3e795d 55%,#647448); } .terra .marquee strong { color:#e9f6bb; font-size:clamp(16px,2.7vw,38px); text-shadow:1px 1px #81824b,2px 2px #596039,3px 3px #273c33; } .terra .key-a { background:#88c999; } .terra .key-b { background:#a1c9d9; } [data-world="sonic"] { --signal:#7ed9fb; --signal-light:#ffdf75; } .cabinet.sonic { --case:#275889; --trim:#6daed0; --edge:#243c62; --rim:#f7db8c; --lamp:#ffd561; --floor-light:#66adfd2b; --deck:#467ba5; --kick:#283f5c; --print:#76abc1; } .sonic .marquee { background:repeating-linear-gradient(-33deg,transparent 0 19px,#89d7e329 19px 23px,transparent 23px 30px),linear-gradient(105deg,#23436b,#377fba 55%,#294d7e); } .sonic .marquee strong { color:#ffdc73; font-style:italic; letter-spacing:.04em; text-shadow:1px 1px #d78b47,2px 2px #88464a,3px 3px #243e6c; } .sonic .key-a { background:#eab663; } .sonic .key-b { background:#90d7ee; } [data-world="ori"] { --signal:#a5e5e5; --signal-light:#e2f9ff; } .cabinet.ori { --case:#34445a; --trim:#93b6c4; --edge:#26354b; --rim:#d2e9ec; --lamp:#a8e6e2; --floor-light:#9edac02b; --deck:#546a7a; --kick:#29374c; --print:#91b6b3; } .cabinet.jackal { --case:#49523d; --trim:#c8a969; --edge:#272f29; --rim:#eed59d; --lamp:#ffce68; --floor-light:#f7c16330; --deck:#65704b; --kick:#323d32; --print:#d6bf7e; } .ori .marquee { background:radial-gradient(ellipse at 52% 100%,#54847e 0%,transparent 57%),linear-gradient(105deg,#283953,#374853 54%,#302e4f); } .ori .marquee strong { color:#edffed; font-family:Georgia,serif; letter-spacing:.12em; text-shadow:0 0 5px #a5ded1,1px 2px #597b83,2px 3px #273646; } .ori .key-a { background:#a6d8ce; } .ori .key-b { background:#a9a2d3; } .cabinet.isaac { --case:#664647; --trim:#b38b6d; --edge:#34272f; --rim:#f0d5ab; --lamp:#b3e0e6; --floor-light:#bb7d6f30; --deck:#845e58; --kick:#463337; --print:#cdc1a1; } .isaac .marquee { background:radial-gradient(ellipse at 51% -25%,#eadab6 8%,#c9ad89 59%,#856a5e 100%); } .isaac .marquee strong { color:#512b32; font-family:"Songti SC","Noto Serif CJK SC",serif; letter-spacing:.12em; text-shadow:1px 1px #efdfc4,2px 2px #a17868; } .isaac .key-a { background:#da8b82; } .isaac .key-b { background:#9ed1df; }</style>
+  <style>.system-keys button,.dialog-actions button:not(.primary) { background:#29303c; border:1px solid #697682; border-bottom:3px solid #3b4554; border-radius:4px; color:#f6e7da; min-height:40px; min-width:44px; padding:4px 10px; font-weight:650; } .system-keys button:hover,.dialog-actions button:not(.primary):hover { background:#394454; border-color:var(--signal); } .gamebar,.play-shell,.game-note,.game-place,.system-keys { min-width:0; } #stage.playroom { --field-width:min(calc((100svh - 104px) * 1.06666667),calc(100vw - 36px),890px); min-height:100svh; height:auto; position:relative; isolation:isolate; padding:5px 12px; display:grid; grid-template:auto / minmax(0,1fr); place-items:center; align-content:center; justify-content:stretch; gap:0; background:radial-gradient(ellipse at 50% 45%,#283136,#141a1f 73%); user-select:none; } #stage.playroom[data-world=rockman] { background:radial-gradient(ellipse at 50% 45%,#26313d,#121924 73%); } #stage.playroom::before { content:""; position:absolute; inset:0; z-index:-1; opacity:.14; pointer-events:none; background:var(--room-art) center 58% / cover no-repeat; } .play-shell { display:grid; grid-template-areas:"bar" "game" "note"; grid-template-columns:var(--field-width); } .gamebar { grid-area:bar; display:flex; justify-content:space-between; align-items:center; gap:8px; min-height:45px; } .game-place,.system-keys { display:flex; align-items:center; gap:10px; } .play-heading { display:flex; align-items:center; gap:14px; min-width:0; } .maker.play-maker { gap:6px; } .play-maker img { width:25px; height:25px; } .maker.play-maker b { font-size:12px; } .game-place h2 { font-size:16px; font-weight:720; letter-spacing:.04em; text-wrap:balance; } .world-mark { flex:none; background:var(--signal); width:6px; height:15px; box-shadow:3px -3px var(--signal-shadow); } .system-keys { gap:5px; } .system-keys button { min-height:34px; font-size:12px; padding:3px 9px; } #stage .play-shell .field { grid-area:game; width:100%; min-width:0; align-self:center; justify-self:center; position:relative; overflow:hidden; border:1px solid #574d53; background:#0b1218; } #stage-screen { width:100%; height:auto; aspect-ratio:256 / 240; display:block; image-rendering:pixelated; } .game-note { grid-area:note; min-height:44px; display:flex; justify-content:space-between; align-items:center; gap:8px; color:#d7cbbb; } #hint { font-size:13px; line-height:1.4; } .key-hint { white-space:nowrap; font-size:11px; color:#c4b8ad; margin-left:auto; } .key-hint kbd { font-size:10px; line-height:14px; padding:1px 3px; margin-left:4px; } .dpad,.action-pad { display:none; } .overlay { position:absolute; inset:0; display:grid; place-items:center; padding:8px; background:#0c1018a8; } .dialog-box { width:min(100%,324px); max-height:100%; overflow-y:auto; overscroll-behavior:contain; background:#212732; border:1px solid #81909a; border-top:3px solid var(--signal); padding:16px 18px; box-shadow:4px 4px #121824; } .dialog-box > p:first-child { color:var(--signal-light); font-size:12px; } .dialog-box h2 { margin:4px 0 7px; font-size:23px; color:#fff0d3; } #result-line { font-size:13px; line-height:1.65; color:#e6d3be; } #result-line:empty { display:none; } #score-line { color:var(--amber); font-size:13px; line-height:1.6; } #collection-line { color:#a4ded6; font-size:12px; line-height:1.5; } @font-face { font-family:HopBasementPixel; src:url("media/d17e37c8abe03fb638c5c3dbb92460c65fe29e0bb7bff247e315e7e174970069.woff") format("woff"); font-weight:normal; font-display:swap; } #pause-help { margin-top:7px; color:#ddd2c4; font-size:12px; line-height:1.55; } #pause-objective { margin-bottom:6px; color:#f3d390; } .dialog-actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:13px; } .dialog-actions button,.dialog-actions button:not(.primary) { font-size:13px; padding:7px 10px; min-height:39px; } @media (min-width:1180px) and (min-height:511px) { .play-maker { position:absolute; top:17px; left:clamp(16px,2.5vw,42px); } .play-maker img { width:30px; height:30px; } .maker.play-maker b { font-size:14px; } } @media (max-width:660px) { .play-heading { gap:8px; } .play-maker img { width:21px; height:21px; } .maker.play-maker b { font-size:11px; } .game-note { align-items:start; min-height:41px; padding-top:5px; } } @media (pointer:coarse),(max-width:700px) { #stage.playroom { height:auto; --pad:clamp(37px,10vw,49px); padding:8px max(8px,env(safe-area-inset-right)) 8px max(8px,env(safe-area-inset-left)); } .play-shell { width:min(100%,600px); grid-template-columns:1fr 1fr; grid-template-areas:"bar bar" "game game" "note note" "dpad actions"; } #stage .play-shell .field { max-width:min(100%,calc((100svh - 220px)*1.06666667)); } .gamebar { min-height:43px; } .gamebar h2 { font-size:14px; } .game-note { justify-content:center; min-height:40px; } .key-hint { display:none; } .dpad { grid-area:dpad; display:grid; width:fit-content; align-self:center; justify-self:center; touch-action:none; user-select:none; grid-template-columns:repeat(3,var(--pad)); grid-template-rows:repeat(3,calc(var(--pad) * .90)); gap:1px; } .dpad [data-input=up] { grid-area:1 / 2; } .dpad [data-input=left] { grid-area:2 / 1; } .dpad [data-input=right] { grid-area:2 / 3; } .dpad [data-input=down] { grid-area:3 / 2; } .action-pad { grid-area:actions; display:grid; grid-template-columns:repeat(2,var(--pad)); grid-template-rows:repeat(2,var(--pad)); align-content:center; justify-content:center; align-self:center; gap:5px; } .dpad button,.action-pad button { touch-action:none; -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; appearance:none; border:1px solid #778690; border-bottom:3px solid #41505e; border-radius:5px; background:#313c49; font-size:13px; font-weight:750; color:#fff1d2; padding:0; } .dpad button { font:16px/1 Arial,sans-serif; } .action-pad [data-input=run] { grid-area:1 / 1; } .action-pad [data-input=attack] { grid-area:2 / 1; background:#465263; } .action-pad [data-input=jump] { grid-area:1 / 2 / 3 / 3; align-self:center; height:var(--pad); color:#241c27; background:var(--signal); border-color:var(--signal-light) var(--signal-light) var(--signal-shadow); } .dpad button.pressed,.action-pad button.pressed,.action-pad [aria-pressed=true] { background:var(--signal-light); color:#261a23; transform:translateY(1px); } } @media (orientation:landscape) and (max-height:510px) { #stage.playroom { --pad:clamp(32px,6vw,45px); padding:4px max(5px,env(safe-area-inset-right)) 4px max(5px,env(safe-area-inset-left)); } .play-shell { --pad-lane:clamp(96px,17vw,143px); width:100%; height:calc(100svh - 8px); display:grid; gap:0 5px; grid-template-columns:minmax(0,1fr) min(calc((100svh - 8px)*1.06666667),calc(100% - var(--pad-lane) - var(--pad-lane) - 20px)) minmax(0,1fr); grid-template-rows:1fr auto 1fr; grid-template-areas:"bar game note" "dpad game actions" ". game ."; align-items:center; } .gamebar { align-self:start; flex-direction:column; align-items:center; justify-self:center; gap:6px; min-height:0; padding-top:2px; } .play-heading { flex-direction:column; align-items:center; gap:4px; } .play-maker img { width:18px; height:18px; } .maker.play-maker b { font-size:11px; } .game-place { gap:4px; } .game-place h2 { font-size:12px; } .world-mark { width:3px; height:9px; } .system-keys { gap:3px; } .system-keys button { min-width:39px; min-height:33px; padding:2px 4px; font-size:11px; } #stage .play-shell .field { width:100%; max-width:none; } .game-note { align-self:start; padding:4px 3px; text-align:center; min-height:0; justify-content:center; } #hint { font-size:11px; line-height:1.5; } .key-hint { display:none; } .dialog-box { padding:9px 12px; } .dialog-box h2 { font-size:17px; margin:3px 0; } .dialog-actions { margin-top:8px; } } @media (orientation:landscape) and (max-height:390px) and (max-width:650px) { #stage.playroom { --pad:32px; } } @media (prefers-reduced-motion:reduce) { #rail { scroll-behavior:auto; } }</style>
+  <style>.screen-mode { min-height:36px; padding:4px 12px; border:1px solid #718794; border-bottom:3px solid #3e5160; background:#263441; color:#e7f8ef; border-radius:4px; font:inherit; font-size:13px; } .screen-mode:disabled { opacity:.65; } :root { --screen-height:100vh; --screen-left:max(8px,env(safe-area-inset-left,0px),var(--toy-safe-left,0px)); --screen-right:max(8px,env(safe-area-inset-right,0px),var(--toy-safe-right,0px)); --screen-top:max(5px,env(safe-area-inset-top,0px),var(--toy-safe-top,0px)); --screen-bottom:max(5px,env(safe-area-inset-bottom,0px),var(--toy-safe-bottom,0px)); } @supports (height:100dvh) { :root { --screen-height:100dvh; } } html[data-game-fullscreen] { overflow:hidden; background:#111821; } html[data-game-fullscreen] body { height:var(--screen-height); overflow:auto; } html[data-game-fullscreen] #stage.playroom { min-height:var(--screen-height); } .hall-tools { display:flex; align-items:center; gap:clamp(7px,1.4vw,18px); } .toy-edition .hall-tools { gap:7px; } .hall-tools button { min-height:38px; border-radius:5px; background:#1e2b38df; color:#eee8dc; border:1px solid #778b93; padding:4px 12px; font:600 13px/1.25 system-ui,sans-serif; } .hall-tools button:hover,.system-keys .screen-mode:hover { background:#344752; border-color:#f3c58f; } #screen-status { position:fixed; z-index:6; bottom:var(--screen-bottom); left:50%; transform:translateX(-50%); width:max-content; max-width:calc(100% - 32px); border-radius:4px; padding:6px 12px; color:#fff1da; background:#1b2735f5; font:13px/1.4 system-ui,sans-serif; pointer-events:none; } #screen-status:empty { display:none; } @media (pointer:fine) and (min-width:701px) { html[data-game-fullscreen] #stage.playroom { padding:0; } html[data-game-fullscreen] #stage .play-shell { width:100%; height:var(--screen-height); position:relative; display:grid; grid-template:1fr/1fr; } html[data-game-fullscreen] #stage .play-shell .field { grid-area:1/1; border:0; width:min(100%,calc(var(--screen-height) * 1.06666667)); } html[data-game-fullscreen] .gamebar { position:absolute; inset:var(--screen-top) var(--screen-right) auto var(--screen-left); z-index:2; pointer-events:none; } html[data-game-fullscreen] .gamebar .play-maker { position:static; } html[data-game-fullscreen] .system-keys { pointer-events:auto; } html[data-game-fullscreen] .game-note { position:absolute; bottom:var(--screen-bottom); left:var(--screen-left); right:var(--screen-right); min-height:0; pointer-events:none; text-shadow:0 1px 3px #070c12; } } @media (max-width:450px),(orientation:landscape) and (max-height:450px) { .hall-tools { gap:5px; } .hall-tools button { min-height:30px; padding:3px 8px; font-size:12px; } } @media (pointer:coarse),(max-width:700px) { html:not(.toy-edition)[data-game-fullscreen] #stage.playroom { padding:0; } html:not(.toy-edition)[data-game-fullscreen] #stage .play-shell { position:relative; width:100%; height:var(--screen-height); grid-template:1fr / 1fr; gap:0; } html:not(.toy-edition)[data-game-fullscreen] #stage .play-shell .field { grid-area:1/1; width:min(100%,calc(var(--screen-height) * 1.06666667)); max-width:none; border:0; } html:not(.toy-edition)[data-game-fullscreen] #stage .gamebar { position:absolute; inset:var(--screen-top) var(--screen-right) auto var(--screen-left); z-index:2; min-height:0; flex-direction:row; align-items:center; pointer-events:none; } html:not(.toy-edition)[data-game-fullscreen] #stage .system-keys { flex:none; pointer-events:auto; } html:not(.toy-edition)[data-game-fullscreen] #stage .game-place { min-width:0; } html:not(.toy-edition)[data-game-fullscreen] #stage .game-place h2 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } html:not(.toy-edition)[data-game-fullscreen] #stage .dpad, html:not(.toy-edition)[data-game-fullscreen] #stage .action-pad { grid-area:auto; position:absolute; z-index:1; bottom:var(--screen-bottom); opacity:.87; } html:not(.toy-edition)[data-game-fullscreen] #stage .dpad { left:var(--screen-left); } html:not(.toy-edition)[data-game-fullscreen] #stage .action-pad { right:var(--screen-right); } html:not(.toy-edition)[data-game-fullscreen] #stage .game-note { position:absolute; grid-area:auto; top:max(calc(var(--screen-top) + 41px),calc((var(--screen-height) - 93.75vw) / 2 - 48px)); left:var(--screen-left); right:var(--screen-right); min-height:0; padding:0; text-align:center; pointer-events:none; } } @media (orientation:landscape) and (pointer:coarse), (orientation:landscape) and (max-width:700px) { html:not(.toy-edition)[data-game-fullscreen] #stage .game-note { top:calc(var(--screen-top) + 43px); left:auto; width:clamp(90px,calc((100vw - var(--screen-height) * 1.06666667) / 2 - var(--screen-right) - 4px),230px); } }</style>
+<style>#game-title { max-width: 100%; } #game-title img { max-width: 100%; object-fit: contain; object-position: left center; } .maker[data-site-home] { color: inherit; text-decoration: none; border-radius: 3px; touch-action: manipulation; } .maker[data-site-home]:focus-visible { outline: 2px solid #ffe3a7; outline-offset: 3px; } @media (hover: hover) { .maker[data-site-home]:hover b { text-decoration: underline; text-underline-offset: 3px; } } @media (max-width: 760px), (orientation: landscape) and (max-height: 510px) { #game-title { flex-wrap: wrap; } } @media (max-width: 480px) and (orientation: portrait) { #game-title img { height: clamp(31px, 11vw, 46px); } } @media (pointer: coarse) { .maker[data-site-home] { min-height: 44px; } #stage.playroom { padding-bottom: max(8px, env(safe-area-inset-bottom)); padding-top: max(8px, env(safe-area-inset-top)); } .system-keys button { min-height: 44px; min-width: 44px; } #stage.playroom { --pad: clamp(44px, 10vw, 52px); } .dpad { grid-template-rows: repeat(3, var(--pad)); } .dpad button, .action-pad button { -webkit-tap-highlight-color: transparent; } } @media (pointer: coarse) and (orientation: landscape) and (max-height: 510px) { #stage.playroom { --pad: clamp(38px, 5.5vw, 48px); padding-block: max(4px, env(safe-area-inset-top)) max(4px, env(safe-area-inset-bottom)); } .play-shell { height: calc(100svh - max(4px, env(safe-area-inset-top)) - max(4px, env(safe-area-inset-bottom))); } } @media (pointer: coarse) and (orientation: landscape) and (max-height: 400px) { .play-shell { grid-template-areas: "heading game note" "dpad game actions" "system game ."; } .gamebar { display: contents; } .play-heading { grid-area: heading; justify-self: center; align-self: start; } .system-keys { grid-area: system; justify-self: center; align-self: end; } } #stage .maker[data-site-home] { pointer-events: auto; } @media (orientation: portrait) and (max-width: 390px) { #stage .gamebar { display: grid; grid-template-columns: minmax(0, 1fr) auto; } #stage .system-keys { flex: none; } #stage .system-keys button { white-space: nowrap; padding-inline: 5px; } #stage .game-place h2 { overflow-wrap: anywhere; } } @media (pointer: coarse) and (orientation: landscape) and (max-height: 400px) { html:not([data-game-fullscreen]) #stage .system-keys { display: contents; } html:not([data-game-fullscreen]) #stage .system-keys button { grid-area: system; align-self: end; } html:not([data-game-fullscreen]) #stage #mute { justify-self: start; } html:not([data-game-fullscreen]) #stage #pause { justify-self: end; } html:not([data-game-fullscreen]) #stage .system-keys .screen-mode { grid-column: 3; grid-row: 3; justify-self: end; } } @media (pointer:fine) and (min-width:701px) { html[data-game-fullscreen] #stage .play-shell {--rail-space:calc((100vw - var(--screen-height)*1.06666667)/2 - 22px)} html[data-game-fullscreen] #stage :is(.gamebar,.game-note) {align-items:flex-start;left:11px;right:11px} html[data-game-fullscreen] #stage .gamebar {top:14px} html[data-game-fullscreen] #stage .game-note {bottom:14px;align-items:flex-end} html[data-game-fullscreen] #stage :is(.play-heading,.system-keys,#hint,#key-hint) {width:var(--rail-space);max-width:360px;min-width:0;white-space:normal;line-height:1.85} html[data-game-fullscreen] #stage .play-heading {flex-direction:column;align-items:flex-start} html[data-game-fullscreen] #stage .game-place h2 {font-size:14px;line-height:1.55} html[data-game-fullscreen] #stage .system-keys {justify-content:flex-end;flex-wrap:wrap} html[data-game-fullscreen] #stage #key-hint {text-align:right;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere} } @media (pointer:fine) and (min-width:701px) and (max-width:calc(106.66667vh + 274px)) { html[data-game-fullscreen] #stage .play-shell {display:flex;flex-direction:column;align-items:center;justify-content:center} html[data-game-fullscreen] #stage .play-shell .field {width:min(100%,calc((var(--screen-height) - 128px)*1.06666667))} html[data-game-fullscreen] #stage .play-shell :is(.gamebar,.game-note) {position:static;align-items:center;min-height:60px;width:calc(100% - 28px)} html[data-game-fullscreen] #stage .play-shell :is(.play-heading,.system-keys,#hint,#key-hint) {width:auto;max-width:56%;flex-direction:row;align-items:center} } #preparing,#offline-warning{position:fixed;inset:0;margin:0;z-index:999;background:#091724;color:#fff2d0;display:grid;place-content:center;padding:12vw;font:16px/1.9 system-ui,sans-serif}#free-play{color:#fbd890}</style><link rel="icon" href="/favicon.ico"></head>
+<body>
+<p id="preparing" role="status">正在开启游戏厅…</p>
+  <main id="hall" aria-labelledby="game-title">
+    <div class="room-view" aria-hidden="true"></div>
+    <header class="topline">
+      <a class="maker" data-site-home href="/" aria-label="在下_小Q 的个人网站"><img src="media/e2c38212cefc54b03225cbab319acd97505bf0d1656892f6f653dc7ab3507dbe.svg" width="42" height="42" alt=""><b>在下_小Q</b></a>
+      <div class="hall-tools">
+        <span class="sister" id="free-play">免费游玩</span>
+        <button type="button" class="screen-mode" aria-pressed="false" aria-keyshortcuts="F">全屏游玩</button>
+      </div>
+    </header>
+    <div class="hall-content">
+      <div class="mast">
+        <p class="episode"><i aria-hidden="true"></i>首关游戏厅</p>
+        <h1 id="game-title" aria-label="反向混合马里奥"><img src="media/955121d39dad7d534e0d77fcf6311cc15f91fd61d6f5ff3af8c30be4acbf5376.png" alt="反向混合" width="100" height="27"><img src="media/5f4124c34c7e7eca10cd2b1efe81e92da68a26ccdaba87c7b7705fff366badab.png" alt="马里奥" width="76" height="27"></h1>
+      </div>
+      <section class="machine-bay" aria-label="游戏机台">
+        <div class="lineup" id="rail" role="group" aria-label="沿游戏厅向右选择机台"></div>
+        <nav class="rail-nav" aria-label="选机台">
+          <button type="button" id="previous" aria-label="上一台">←</button>
+          <span id="position" aria-live="off">1 / 8</span>
+          <button type="button" id="next" aria-label="下一台">→</button>
+        </nav>
+      </section>
+      <section class="selection" aria-label="当前机台">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="host" id="host">首关 · 丛林</p>
+          <h2 id="world-name">魂斗罗</h2>
+          <p id="world-action">穿过两座爆破桥，攻下密林尽头的要塞。</p>
+        </div>
+        <div id="tank-difficulty" role="group" aria-label="坦克大战难度" hidden>
+          <button type="button" data-difficulty="standard" aria-pressed="true">标准</button>
+          <button type="button" data-difficulty="easy" aria-pressed="false">简单 · 开局火球</button>
+        </div>
+        <button type="button" id="enter" class="primary" disabled>进入游戏 <span aria-hidden="true">→</span></button>
+      </section>
+    </div>
+    <footer class="hall-footer">
+      <span class="previous">上回，他们来到蘑菇王国。这回，轮到马里奥登门。</span>
+      <span class="desktop-hint"><kbd>←</kbd> <kbd>→</kbd> 选台 <span id="difficulty-keys" hidden><kbd>↑</kbd> <kbd>↓</kbd> 难度 </span><kbd>↵</kbd> 进入</span>
+      <span class="touch-hint">横滑或点按选台</span>
+    </footer>
+  </main>
+
+  <template id="cabinet-template">
+    <button type="button" class="cabinet" aria-pressed="false">
+      <span class="cab-shell">
+        <span class="marquee"><strong lang="en"></strong></span>
+        <span class="monitor"><canvas width="256" height="240" aria-hidden="true"></canvas></span>
+        <span class="nameplate"><b></b><span class="clear-lamp" hidden>已通关</span><span class="player-light" aria-hidden="true">1P</span></span>
+      </span>
+      <span class="control-deck" aria-hidden="true"><i class="stick"></i><i class="key key-a"></i><i class="key key-b"></i></span>
+      <span class="base" aria-hidden="true"><i class="slot"></i><i class="vents"></i></span>
+    </button>
+  </template>
+
+  <main id="stage" class="playroom" hidden aria-labelledby="stage-title">
+    <div class="play-shell">
+      <header class="gamebar">
+        <div class="play-heading">
+          <a class="maker play-maker" data-site-home href="/" aria-label="在下_小Q 的个人网站"><img src="media/e2c38212cefc54b03225cbab319acd97505bf0d1656892f6f653dc7ab3507dbe.svg" width="25" height="25" alt=""><b>在下_小Q</b></a>
+          <div class="game-place"><span class="world-mark" aria-hidden="true"></span><h2 id="stage-title"></h2></div>
+        </div>
+        <div class="system-keys">
+          <button id="mute" type="button" aria-pressed="false">声音开</button>
+          <button type="button" class="screen-mode" aria-pressed="false" aria-keyshortcuts="F">全屏</button>
+          <button id="pause" type="button">暂停</button>
+        </div>
+      </header>
+      <div class="field" id="field">
+        <canvas id="stage-screen" width="256" height="240" role="img" aria-label="游戏画面"></canvas>
+        <section id="dialog" class="overlay" aria-labelledby="dialog-title" role="dialog" aria-modal="true" hidden>
+          <div class="dialog-box">
+            <p id="dialog-world"></p><h2 id="dialog-title"></h2>
+            <p id="result-line"></p>
+            <p id="score-line" hidden></p>
+            <p id="collection-line" hidden></p>
+            <div id="pause-help" hidden>
+              <p id="pause-objective" hidden></p>
+              <p id="pause-move-help">方向键或 WASD 移动。空格、Z 或 K 跳跃，长按跳得更高。</p>
+              <p id="pause-world-help"></p>
+            </div>
+            <div class="dialog-actions">
+              <button type="button" id="resume" class="primary">继续游戏</button>
+              <button type="button" id="restart">重玩本关</button>
+              <button type="button" id="to-hall">回游戏厅</button>
+              <button type="button" class="screen-mode" aria-pressed="false" aria-keyshortcuts="F">全屏游玩</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="game-note"><p id="hint" role="status"></p>
+        <span id="key-hint" class="key-hint"><kbd>方向</kbd> 移动 <kbd>空格</kbd> 跳 <kbd>X</kbd> 攻击 <kbd>Shift</kbd> 跑</span>
+      </div>
+      <div class="dpad" aria-label="移动方向">
+        <button data-input="up" type="button" aria-label="向上">▲</button>
+        <button data-input="left" type="button" aria-label="向左">◀</button>
+        <button data-input="right" type="button" aria-label="向右">▶</button>
+        <button data-input="down" type="button" aria-label="向下">▼</button>
+      </div>
+      <div class="action-pad" aria-label="动作">
+        <button data-input="run" type="button" aria-pressed="false">跑</button>
+        <button data-input="attack" type="button">攻击</button>
+        <button data-input="jump" type="button">跳</button>
+        <button data-input="jumpShot" type="button" hidden>切换</button>
+      </div>
+    </div>
+  </main>
+
+  <p id="screen-status" role="status" aria-live="polite"></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<template id="font-notices"><pre>Fusion Pixel Font
+https://github.com/TakWolf/fusion-pixel-font
+
+Copyright (c) 2022, TakWolf (https://takwolf.com).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Ark Pixel Font
+https://github.com/TakWolf/ark-pixel-font
+
+Copyright (c) 2021, TakWolf (https://takwolf.com).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+[Cubic 11]
+These fonts are free software.
+Unlimited permission is granted to use, copy, and distribute them, with or without modification, either commercially or noncommercially.
+THESE FONTS ARE PROVIDED &quot;AS IS&quot; WITHOUT WARRANTY.
+此字型是免費的。
+無論您是否進行對本字型進行商業或非商業性修改，均可無限制地使用，複製和分發它們。
+本字型的衍生品之授權必須與此字型相同，且不作任何擔保。
+[JF Dot M+H 12]
+Copyright(c) 2005 M+ FONTS PROJECT
+[M+ BITMAP FONTS]
+Copyright (C) 2002-2004 COZ
+These fonts are free software.
+Unlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially.
+THESE FONTS ARE PROVIDED &quot;AS IS&quot; WITHOUT WARRANTY.
+これらのフォントはフリー（自由な）ソフトウエアです。
+あらゆる改変の有無に関わらず、また商業的な利用であっても、自由にご利用、複製、再配布することができますが、全て無保証とさせていただきます。
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright (c) 2019–2025 Lee Minseo (quiple@quiple.dev)
+
+This font software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</pre></template>
+<script>(()=>{(async function(){const e={shared:{},path:"p-adec01b43795b18f8ffd.bin",bytes:518505,code:"C3s8IVlO/50n7WOCnF0rvhoEFVlhq9mrkmrwq2yosJA=",compressed:"rewBtDeVsY+P/RnI8W8MBGvzblOhHmpk59qNqtFhnvk=",signature:"RXg5usl1iBEqKKDJC0vysmNQc7vcQpRkX0px9CMl+WU=",fields:[["title",""],["#game-title","aria-label"],["#free-play",""],["#hall [data-site-home] b",""],["#hall [data-site-home]","href"],["#stage [data-site-home] b",""],["#stage [data-site-home]","href"]],data:{}},f=new TextEncoder,d=o=>document.getElementById(o),s=async o=>btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest("SHA-256",o))));function l(o){const a=document.createElement("main"),i=document.createElement("p"),t=document.createElement("a");a.setAttribute("role","alert"),a.style.cssText="max-width:30em;margin:12vh auto;padding:24px;border-radius:10px;font:16px/1.65 system-ui;background:#152634;color:#fff",i.textContent=o,t.textContent="\u8FD4\u56DE\u6E38\u620F\u67B6",t.href="https://aha-xiaoq.github.io/games/",t.style.color="#ffda88",a.append(i,t),document.body.replaceChildren(a)}const g=["localhost","127.0.0.1","[::1]"].includes(location.hostname)&&/^https?:$/.test(location.protocol);let h=!1;try{h=top.location.origin!==location.origin}catch{h=!0}if(h||!g&&location.origin!=="https://aha-xiaoq.github.io"){l("\u8BF7\u4ECE\u5728\u4E0B_\u5C0FQ \u7684\u7F51\u7AD9\u514D\u8D39\u5728\u7EBF\u6E38\u73A9\u3002\u79BB\u7EBF\u7248\u53EF\u5728 B \u7AD9\u79C1\u4FE1\u4F5C\u8005\u9886\u53D6\u3002");return}if(!globalThis.DecompressionStream||!globalThis.crypto?.subtle){l("\u8BF7\u4F7F\u7528\u65B0\u7248\u6D4F\u89C8\u5668\u6253\u5F00\u6E38\u620F\u3002");return}try{const o=e.fields.map(([r,n])=>{const c=document.querySelector(r);return n?c.getAttribute(n):c.textContent});if(await s(f.encode(JSON.stringify(o)))!==e.signature)throw Error();for(const[r,n]of Object.entries(e.data))if(await s(f.encode(d(r).textContent))!==n)throw Error();const a=async([r,[n,c,b]])=>{const p=d(r);if(p.textContent)throw Error();const u=await fetch(n,{integrity:"sha256-"+c});if(!u.ok)throw Error();const y=await new Response(u.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();if(await s(y)!==b)throw Error();p.textContent=new TextDecoder("utf-8",{fatal:!0}).decode(y)},[i]=await Promise.all([fetch(e.path,{integrity:"sha256-"+e.compressed,mode:"cors",credentials:"same-origin",priority:"high"}),...Object.entries(e.shared).map(a)]);if(!i.ok)throw Error();const t=await new Response(i.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();if(t.byteLength!==e.bytes||await s(t)!==e.code)throw Error();for(const r of Object.keys(e.data))if(!d(r))throw Error();const m=document.createElement("script");if(m.textContent=new TextDecoder("utf-8",{fatal:!0}).decode(t),document.head.append(m),m.remove(),!globalThis.__qEntryReady)throw Error();delete globalThis.__qEntryReady}catch{l("\u6E38\u620F\u6587\u4EF6\u52A0\u8F7D\u5931\u8D25\uFF0C\u8BF7\u5237\u65B0\u540E\u91CD\u8BD5\u3002\u8BF7\u8BA4\u51C6\u5728\u4E0B_\u5C0FQ \u7684\u514D\u8D39\u8BD5\u73A9\u5165\u53E3\u3002")}})();})();</script>
+</body>
+</html>
