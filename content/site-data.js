@@ -130,7 +130,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "在 1-1 顶出白剑，迎着飞石收剑举盾。钻进水管，横版关卡就变成了俯视的回声遗迹。试着让回旋镖在折返途中点亮两盏灯，再把第四颗心带回地面。",
       "credits": "在下_小Q 策划，Codex 和 Claude 制作游戏，GPT-6.3 Astra 制作宣传片。片头选用 Kevin MacLeod 的《Pixelland》片段（CC BY 4.0），片尾提示音由小栖同学制作。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "在选人第三页选择林克，从 1-1 出发。按 Q 切换道具，满心时出剑可以远攻。"
     },
     {
@@ -175,7 +175,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "用炸弹在北墙开路，再去旧库房拿三发泪弹。跳过地沟，试试把追踪、穿透和分裂叠在一起。击败萌死戳后别忘了走进活板门。",
       "credits": "游戏制作、试玩和录制由 GPT-6.3 Astra 完成。本作为非官方同人作品，角色、美术、音乐和音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#isaac",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#isaac",
       "playNote": "已选中第 9 台「以撒的结合」。WASD 移动，方向键瞄准射击，空格跳跃，C 放炸弹。"
     },
     {
@@ -219,7 +219,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "看准写着 HELP 的营房，跳起来踩开屋顶，救出闪光队员给吉普车换上火箭。过桥后在星形停机坪右侧停车，等队员登机，再向北迎战四辆重坦。",
       "credits": "游戏制作、试玩和录制由 GPT-6.3 Astra 完成。本作为非官方同人作品，角色、美术、音乐和音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#jackal",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#jackal",
       "playNote": "已选中第 8 台「赤色要塞」。方向键开车，空格跳踩，X 向上开枪，C 沿车头方向投弹。"
     },
     {
@@ -265,7 +265,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "在地面连按两次下，萨姆斯就能变成球。进了图里安，按一次就行。沿路收集补给，用冰光束冻住敌人，再按 E 或 C 切换导弹。打败母脑后，向右跑回入口，撤离时间只有 60 秒。",
       "credits": "在下_小Q 策划，Codex 和 Claude 制作游戏，GPT-6.3 Astra 制作宣传片。片头节选自 Kevin MacLeod 的《Pixelland》（CC BY 4.0），片尾提示音由小栖同学制作。本作为非官方同人作品，角色、美术、音乐与音效归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "在选人第二页选萨姆斯，进入 1-1。站到第四根水管上按 ↓，进入图里安后往左走。"
     },
     {
@@ -310,7 +310,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "先吃蘑菇长大，再吃火焰花换上武士装。用 J 或 X 挥刀，跳起来也能出招。按 E 或 C 使出回旋斩，第二刀会斩向身后。吃到无敌星后试试居合斩。",
       "credits": "在下_小Q 策划，Codex 和 Claude 制作游戏，GPT-6.3 Astra 制作宣传片。灵感来自 anifi beats 的《Mario Bros in Different Countries》日本篇。片头节选自 Kevin MacLeod 的《Pixelland》（CC BY 4.0）。本作为非官方同人作品，相关权利归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "在选人第三页选择武士马里奥。在 MAP 切到 EDO，选 GO 开始江户祭典。"
     },
     {
@@ -356,7 +356,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "保留熟悉的 1-1，试试 13 套新材质。切到江户祭典，樱花、鲤鱼旗和红色鸟居就在眼前。从地上走到地下，再到拉旗进城，听听音乐怎么变。",
       "credits": "地图更新由 @傑若米6 制作，游戏由 Codex 和 Claude 制作，宣传片由 GPT-6.3 Astra 制作。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "选好角色后，在 MAP 下切换地图。BGM 和 SFX 可单独设置，选 GO 开始。"
     },
     {
@@ -391,7 +391,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "国夫和阿力联手挑战双截龙。导入自己持有的美版《双截龙 III》卡带文件后即可游玩。",
       "credits": "在下_小Q 策划，GPT-6.2 Astra 制作。",
-      "localUrl": "/games/double-dragon-kunio-riki/play.html?v=7bbe0f234bdc6ec3",
+      "localUrl": "/games/double-dragon-kunio-riki/play.html?v=e638240992a36c91",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
     {
@@ -426,7 +426,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "马里奥闯入奥日的森林，挑战银之树。",
       "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#ori",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#ori",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
     {
@@ -461,7 +461,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "马里奥来到索尼克的世界，沿着赛道冲刺。",
       "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#sonic",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#sonic",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
     {
@@ -496,7 +496,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "红帽子的马里奥来到泰拉瑞亚大陆。",
       "credits": "在下_小Q 策划、试玩与录制，Codex 制作。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#terra",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#terra",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
     {
@@ -542,7 +542,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "问号砖里藏着不同的补给。到了密林，沿栈桥爬上屋顶，或从水里穿过村子。别急着打倒铁雪，机翼上有两名战俘，翼下还吊着一名。带着战车过关还能多拿十万分。",
       "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "在选人第二页选「合金弹头」，再选马可或塔尔马。在 1-1 第四根绿管上按下，进入密林营救。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -586,7 +586,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "第一颗蘑菇给车头装上尖刺，第二颗给车尾装上氮气。到了赛道，起跳后调整车头，让两轮顺着坡面落地。涡轮开得太久会过热，路上的双箭头能帮引擎降温。",
       "credits": "在下_小Q 策划并实机演示，游戏由 GPT-6.2 Astra 辅助制作。视频使用缝合像素字体、思源黑体和霞鹜文楷。本作为非官方同人作品，原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "playNote": "在选人第二页选越野机车手。在 1-1 第四根绿管上按下进入比赛。空格给油，J 开涡轮，上下换道。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -628,7 +628,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "马里奥徒步穿过第一战区，跳上砖墙和钢墙，从高处踩中车顶。标准难度下，第一辆闪光坦克会掉火力星。吃到星就能扔出弹跳火球，挡住赶往鹰旗的敌车。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#tank",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#tank",
       "playNote": "进入坦克大战机台，可选「标准」或「简单 · 开局火球」。方向键移动，空格跳踩，拾星后按 X 或 J 投火球。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -670,7 +670,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "从仓库街出发，马里奥能跳斩路灯收集忍力，也能蹬墙跃上屋檐拿手里剑。穿过街道就是酒吧，等蛮族的斧头从身侧挥过，再跳到他头顶反弹。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#ninja",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#ninja",
       "playNote": "进入忍者龙剑传机台，按 X 或 J 挥刀。贴墙后按住跳跃，再按离开墙面的方向，可以蹬墙上房。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -713,7 +713,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "马里奥沿梯塔往上爬，穿过剪刃发射台，再从尖刺井下到首领房。除了用手炮还击，他还可以等回力剪飞离剪刀人头顶，跳上去踩中对手。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#rockman",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#rockman",
       "playNote": "《反向混合马里奥》会选中剪刀人机台。点「进入游戏」或按回车开局。上下爬梯，跳跃松开梯子。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -755,7 +755,7 @@ globalThis.SITE_DATA = {
       "videoRelease": true,
       "intro": "马里奥可以踩着跑兵弹起，也能潜进水里躲开岸上的火力。越过会炸断的桥，关底还有一面装着炮口和感应器的墙。打掉感应器，他就能走进基地。",
       "credits": "在下_小Q 策划、操作并录制，游戏由 Codex 制作。原作角色、美术、音乐及音效归各自权利人所有。",
-      "localUrl": "/games/reverse-mario-mix/play.html?v=df65787443de74c5#contra",
+      "localUrl": "/games/reverse-mario-mix/play.html?v=ac187a9a430e84c1#contra",
       "playNote": "《反向混合马里奥》会选中魂斗罗机台。点「进入游戏」或按回车开局。按下可伏地，在水里可潜水。",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -783,7 +783,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-changban/cover.webp?v=0b70897115fc06b3",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-changban/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1xP11zTE4y/",
       "searchTags": [
@@ -917,7 +917,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-kunio/cover.jpg",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-kunio/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1uNyazKE4m/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -945,7 +945,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-tmnt3/cover.jpg",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-tmnt3/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1hFyazBEXX/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -974,7 +974,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-isaac/cover.png",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-isaac/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1NvnU6KEWn/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1003,7 +1003,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-xiaoq/cover.png",
       "evidenceIds": [],
       "detailUrl": "/games/mario-mix-xiaoq/",
-      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=b2d520f24854fde2",
+      "localUrl": "/games/mario-mix-classic-adventure/play.html?v=dd18541812130bf5",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1gNpj6WE32/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1032,7 +1032,7 @@ globalThis.SITE_DATA = {
       "cover": "/assets/lab/mario-minecraft-cover.png",
       "evidenceIds": [],
       "detailUrl": "/games/mario-minecraft/",
-      "localUrl": "/experiments/releases/mario-minecraft/game.html?v=90f425dd89d657e1",
+      "localUrl": "/experiments/releases/mario-minecraft/game.html?v=eda3bee7e8b4feb4",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1fknG69EZL/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1060,7 +1060,7 @@ globalThis.SITE_DATA = {
       "cover": "/assets/lab/badapple-mario-cover.png",
       "evidenceIds": [],
       "detailUrl": "/games/badapple-mario/",
-      "localUrl": "/experiments/releases/badapple-mario/game.html?v=38552a90fcabd860",
+      "localUrl": "/experiments/releases/badapple-mario/game.html?v=184940a904063c9a",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1L1p36DETJ/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1088,7 +1088,7 @@ globalThis.SITE_DATA = {
       "cover": "/assets/lab/mario-midnight-kitchen-cover.png",
       "evidenceIds": [],
       "detailUrl": "/games/mario-midnight-kitchen/",
-      "localUrl": "/experiments/releases/mario-midnight-kitchen/game.html?v=fff67e4fac43526a",
+      "localUrl": "/experiments/releases/mario-midnight-kitchen/game.html?v=266756c70f885159",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV18BpG6LEaF/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1118,7 +1118,7 @@ globalThis.SITE_DATA = {
         "evidence-five-regions"
       ],
       "detailUrl": "/games/five-regions/",
-      "localUrl": "/games/five-regions/play.html?v=6298d861f4e247a3",
+      "localUrl": "/games/five-regions/play.html?v=6fa230f87753be29",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1cHH965ECn/",
       "videoLabel": "B站观看",
@@ -1149,7 +1149,7 @@ globalThis.SITE_DATA = {
         "evidence-mario-mix-4"
       ],
       "detailUrl": "games/mario-mix-4/",
-      "localUrl": "/games/mario-mix-4/play.html?v=ebdcd7fe65ad4e2a",
+      "localUrl": "/games/mario-mix-4/play.html?v=195132c95411d60f",
       "videoSlot": true,
       "videoUrl": "https://www.bilibili.com/video/BV1JBhh6iEXS/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
@@ -1179,7 +1179,7 @@ globalThis.SITE_DATA = {
         "evidence-mario-mix-3"
       ],
       "detailUrl": "games/mario-mix-3/",
-      "localUrl": "/games/mario-mix-3/play.html?v=79c756602ef21ab9",
+      "localUrl": "/games/mario-mix-3/play.html?v=92ec843380f0b2b6",
       "videoUrl": "https://www.bilibili.com/video/BV1cCYi6xEPz/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -1206,7 +1206,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix-2/cover.jpg?v=dd5b8227f5b3e07a8da6",
       "evidenceIds": [],
       "detailUrl": "games/mario-mix-2/",
-      "localUrl": "/games/mario-mix-2/play.html?v=4f774d8ec09d146d",
+      "localUrl": "/games/mario-mix-2/play.html?v=8ed0fe7ba85dc01b",
       "videoUrl": "https://www.bilibili.com/video/BV1erYt69EFP/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -1233,7 +1233,7 @@ globalThis.SITE_DATA = {
       "cover": "games/mario-mix/cover.jpg?v=dd5b8227f5b3e07a8da6",
       "evidenceIds": [],
       "detailUrl": "games/mario-mix/",
-      "localUrl": "/games/mario-mix/play.html?v=3afc8c1c76d7ed2a",
+      "localUrl": "/games/mario-mix/play.html?v=1330117e6e029670",
       "videoUrl": "https://www.bilibili.com/video/BV1g9bx6PEwL/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -1301,7 +1301,7 @@ globalThis.SITE_DATA = {
         "evidence-pipebound"
       ],
       "detailUrl": "games/pipebound/",
-      "localUrl": "/games/pipebound/play.html?v=ceed4a650d6e7cb4",
+      "localUrl": "/games/pipebound/play.html?v=844e73c4d11ec007",
       "videoUrl": "https://www.bilibili.com/video/BV1A3t166EKH/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     },
@@ -1331,7 +1331,7 @@ globalThis.SITE_DATA = {
         "evidence-mario-classic"
       ],
       "detailUrl": "games/mario-classic/",
-      "localUrl": "/games/mario-classic/play.html?v=13b310799d5b1432",
+      "localUrl": "/games/mario-classic/play.html?v=ecd662f7beba541e",
       "videoUrl": "https://www.bilibili.com/video/BV1Ujbj6qEeh/",
       "offlineRequestUrl": "https://space.bilibili.com/22673233"
     }
